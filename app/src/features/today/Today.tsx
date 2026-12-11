@@ -74,6 +74,9 @@ export function Today() {
         <Button variant="secondary" onClick={() => nav('/session/writing')} disabled={!due.writing} keyHint="3">
           Writing
         </Button>
+        <Button variant="secondary" onClick={() => nav('/practice/sentences')} keyHint="4">
+          Sentences
+        </Button>
       </div>
     </div>
   );

@@ -3,6 +3,7 @@
 import shutil
 
 from . import jsonio
+from .audio import AUDIO_INDEX
 from .paths import APP_PUBLIC, BUILD, CONTENT_VERSION, GENERATED_AT, LOCK, REPORTS, STAGES_IN_V1
 from .plan import load_grammar
 
@@ -34,6 +35,34 @@ def grammar_points(lessons: list[dict], sentences: list[dict]) -> list[dict]:
     return out
 
 
+def attach_audio(words: list[dict], sentences: list[dict]) -> list[dict]:
+    """Add audio paths from the committed audio index and describe the downloadable packs (§11.1)."""
+    if not AUDIO_INDEX.exists():
+        return []
+    idx = jsonio.load(AUDIO_INDEX)
+    out = APP_PUBLIC / f"v{CONTENT_VERSION}"
+    for w in words:
+        if w["id"] in idx["words"]:
+            w["audio"] = idx["words"][w["id"]]
+    for s in sentences:
+        if s["id"] in idx["sentences"]:
+            s["audio"] = idx["sentences"][s["id"]]
+    stage_of = {x["id"]: x["stage"] for x in jsonio.load(BUILD / "lessons.json")}
+    files: dict[str, list[str]] = {"syllables": [f"audio/syllables/{y}.ogg" for y in idx["syllables"]]}
+    for w in words:
+        if "audio" in w:
+            files.setdefault(f"hsk{w['hsk3']}-audio", []).append(w["audio"]["cn"])
+    for s in sentences:
+        if "audio" in s:
+            files.setdefault(f"hsk{stage_of[s['lessonId']]}-audio", []).append(s["audio"]["cn"])
+    packs = []
+    for pid in sorted(files):
+        present = [f for f in sorted(files[pid]) if (out / f).exists()]
+        jsonio.dump(out / "audio" / "packs" / f"{pid}.json", present)
+        packs.append({"id": pid, "files": len(present), "bytes": sum((out / f).stat().st_size for f in present)})
+    return packs
+
+
 def run() -> None:
     planned = (BUILD / "words.planned.json").exists() and (BUILD / "sentences.json").exists()
     words = jsonio.load(BUILD / ("words.planned.json" if planned else "words.json"))
@@ -41,6 +70,7 @@ def run() -> None:
     lessons = jsonio.load(BUILD / "lessons.json") if planned else []
     sentences = jsonio.load(BUILD / "sentences.json") if planned else []
     grammar = grammar_points(lessons, sentences)
+    packs = attach_audio(words, sentences)
     for lesson in lessons:
         lesson.pop("_grammarKey", None)
         if lesson["grammarId"] is None:
@@ -71,7 +101,7 @@ def run() -> None:
         "counts": counts,
         "stages": list(STAGES_IN_V1),
         "sources": [{k: s[k] for k in ("name", "version", "license", "sha256")} for s in lock["sources"]],
-        "packs": [],
+        "packs": packs,
     }
     jsonio.dump(out / "manifest.json", manifest)
     write_coverage(words, chars)

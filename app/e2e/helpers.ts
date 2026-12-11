@@ -59,3 +59,48 @@ export async function onboard(page: Page) {
   if (await welcome.isVisible()) await page.getByRole('button', { name: 'Start studying' }).click();
   await nav.waitFor();
 }
+
+type Sent = { simp: string; en: string; tokens: string[] };
+
+/** Answer whichever sentence exercise is on screen; `wrong` answers a word bank in reverse order. */
+export async function answerSentence(page: Page, sentences: Sent[], opts: { wrong?: boolean } = {}) {
+  const bank = page.getByText('Build the sentence');
+  const fill = page.getByText('Fill the blank');
+  const trans = page.getByText('Translate into English');
+  await bank.or(fill).or(trans).first().waitFor();
+  if (await trans.isVisible()) {
+    await page.getByRole('button', { name: /Show reference/ }).click();
+    await page.getByRole('button', { name: /Matched/ }).click();
+  } else if (await bank.isVisible()) {
+    const en = (await page.locator('div.text-2xl').first().innerText()).trim();
+    const s = sentences.find((x) => x.en === en)!;
+    const tiles = page.locator('button:has(kbd)').filter({ hasText: /\S/ });
+    const texts = (await tiles.allInnerTexts()).map((t) => t.replace(/^\s*\d+\s*/, '').trim());
+    const order = opts.wrong ? [...s.tokens].reverse() : s.tokens;
+    const used = new Set<number>();
+    for (const tok of order) {
+      const i = texts.findIndex((t, j) => t === tok && !used.has(j));
+      used.add(i);
+      await tiles.nth(i).click();
+    }
+    await page.getByRole('button', { name: /^Check/ }).click();
+  } else {
+    const shown = (await page.locator('[lang="zh-CN"].text-3xl').first().innerText()).trim();
+    const en = (await page.locator('div.text-ink-700').filter({ hasNotText: 'Fill' }).first().innerText()).trim();
+    const s =
+      sentences.find((x) => x.en === en) ??
+      sentences.find((x) =>
+        x.tokens.some((t, i) => x.tokens.map((u, j) => (j === i ? '＿＿' : u)).join('') === shown),
+      )!;
+    const answer = s.tokens.find((t, i) => s.tokens.map((u, j) => (j === i ? '＿＿' : u)).join('') === shown)!;
+    await page
+      .locator('button')
+      .filter({ hasText: new RegExp(`^\\s*\\d\\s*${answer}\\s*$`) })
+      .first()
+      .click();
+  }
+  await page
+    .getByRole('status')
+    .getByRole('button', { name: /Continue/ })
+    .click();
+}

@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
-import { enableDev, writeChar } from './helpers';
+import { answerSentence, enableDev, writeChar } from './helpers';
 
 const hsk1 = JSON.parse(readFileSync(new URL('../public/content/v1/hsk1.json', import.meta.url), 'utf8'));
 const words = new Map(hsk1.words.map((w: { id: string }) => [w.id, w]));
@@ -48,6 +48,7 @@ test('onboarding → lesson 1 → a review session (ROADMAP M7)', async ({ page 
     await expect(page.getByRole('status').filter({ hasText: /Correct/ })).toBeVisible();
     await page.keyboard.press('Space');
   }
+  for (let k = 0; k < 4; k++) await answerSentence(page, hsk1.sentences);
   await expect(page.getByText(`Lesson ${lesson.index} complete`)).toBeVisible();
   await page.screenshot({ path: 'screenshots/lesson-complete.png' });
   await page.getByRole('button', { name: 'Back to Today' }).click();

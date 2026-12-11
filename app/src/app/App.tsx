@@ -7,11 +7,13 @@ import { Today } from '../features/today/Today';
 import { Session } from '../features/session/Session';
 import { Lesson } from '../features/lesson/Lesson';
 import { Onboarding } from '../features/onboarding/Onboarding';
+import { SentencePractice } from '../features/practice/SentencePractice';
 
 /** Dev-only pages: on in `npm run dev`, or in a built app after localStorage['hs.dev'] = '1'. */
 export const isDev = () => import.meta.env.DEV || localStorage.getItem('hs.dev') === '1';
 
 const Styleguide = lazy(() => import('../features/dev/Styleguide'));
+const AudioQA = lazy(() => import('../features/dev/AudioQA'));
 
 function Placeholder({ title }: { title: string }) {
   return <PageHeader eyebrow="Hanzi Studio" title={title} />;
@@ -20,6 +22,7 @@ function Placeholder({ title }: { title: string }) {
 const routes = [
   { path: '/welcome', element: <Onboarding /> },
   { path: '/session/:block', element: <Session /> },
+  { path: '/practice/sentences', element: <SentencePractice /> },
   { path: '/lesson/:id', element: <Lesson /> },
   {
     element: <Layout />,
@@ -37,6 +40,14 @@ const routes = [
               element: (
                 <Suspense fallback={null}>
                   <Styleguide />
+                </Suspense>
+              ),
+            },
+            {
+              path: '/dev/audio',
+              element: (
+                <Suspense fallback={null}>
+                  <AudioQA />
                 </Suspense>
               ),
             },

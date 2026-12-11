@@ -33,3 +33,15 @@ ignore = ["E501"]  # the formatter owns line length
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[project.optional-dependencies]
+# Offline TTS for the audio stage only (CPU). Not installed in CI: `uv sync --extra tts`.
+tts = ["kokoro>=0.9.4", "misaki[zh]>=0.9.4", "soundfile>=0.12"]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

@@ -82,6 +82,15 @@ export function applyEvent(s: ProjectionState, e: AppEvent, ctx: ProjectCtx = {}
       break;
     }
     case 'practice.attempt': {
+      // §9.4: a wrong sentence answer marks its words weak (reason `sentence`); FSRS is never touched.
+      if (!e.payload.correct && e.payload.kind.startsWith('sentence'))
+        for (const id of e.payload.wordIds ?? []) {
+          const w = (s.weakItems[id] ??= { itemId: id, reasons: [], since: e.ts });
+          if (!w.reasons.includes('sentence')) w.reasons = [...w.reasons, 'sentence'];
+          w.lastTrigger = e.ts;
+          w.streak = 0;
+          t.add('weakItems', id);
+        }
       const key = e.payload.toneKey;
       if (key) {
         const st = (s.toneStats[key] ??= { key, recent: [] });

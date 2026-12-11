@@ -26,6 +26,15 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,svg,woff2,json}'],
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
         navigateFallbackDenylist: [/^\/content\//],
+        // Audio is not precached: packs are downloaded on request into this cache (Settings → Audio).
+        globIgnores: ['**/content/*/audio/**'],
+        runtimeCaching: [
+          {
+            urlPattern: /\/content\/v\d+\/audio\//,
+            handler: 'CacheFirst',
+            options: { cacheName: 'hs-audio-v1', rangeRequests: true },
+          },
+        ],
       },
     }),
   ],
