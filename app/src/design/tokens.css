@@ -1,1 +1,141 @@
-@import "tailwindcss";
+@import 'tailwindcss';
+
+/* SPEC §17.1 colour tokens. Names match the spec; the @theme block below exposes them to Tailwind. */
+:root {
+  --lacquer-700: #8b1e1e;
+  --lacquer-800: #6e1414;
+  --lacquer-50: #f7e9e4;
+  --paper-50: #fbf7ee;
+  --paper-100: #f4ecda;
+  --paper-200: #e9ddc3;
+  --gold-500: #b08d4c; /* lines and borders only, never text */
+  --gold-300: #d6be8a;
+  --ink-900: #1f1a17;
+  --ink-700: #4a403a;
+  --ink-500: #6b6057;
+  --jade-600: #2f6b4f;
+  --umber-600: #5a3e36;
+  --tone-1: #b5341e;
+  --tone-2: #7f5b17;
+  --tone-3: #2f6b4f;
+  --tone-4: #2e4a7d;
+  --tone-5: #6b6057;
+
+  /* §17.3 shape and motion */
+  --radius-control: 4px;
+  --radius-card: 8px;
+  --elevation-1: 0 1px 2px rgb(31 26 23 / 0.06);
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-fast: 150ms;
+  --dur-base: 250ms;
+
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-lacquer-700: var(--lacquer-700);
+  --color-lacquer-800: var(--lacquer-800);
+  --color-lacquer-50: var(--lacquer-50);
+  --color-paper-50: var(--paper-50);
+  --color-paper-100: var(--paper-100);
+  --color-paper-200: var(--paper-200);
+  --color-gold-500: var(--gold-500);
+  --color-gold-300: var(--gold-300);
+  --color-ink-900: var(--ink-900);
+  --color-ink-700: var(--ink-700);
+  --color-ink-500: var(--ink-500);
+  --color-jade-600: var(--jade-600);
+  --color-umber-600: var(--umber-600);
+  --color-tone-1: var(--tone-1);
+  --color-tone-2: var(--tone-2);
+  --color-tone-3: var(--tone-3);
+  --color-tone-4: var(--tone-4);
+  --color-tone-5: var(--tone-5);
+
+  /* §17.2 type scale: 12 / 14 / 16 / 20 / 24 / 32 / 48 / 96 / 160 */
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 32px;
+  --text-3xl: 48px;
+  --text-card: 96px;
+  --text-hero: 160px;
+
+  --font-sans: 'Noto Sans', 'Noto Sans SC', 'Noto Sans TC', system-ui, sans-serif;
+  --font-hanzi: 'Noto Serif SC', 'Noto Serif TC', serif;
+  --font-hanzi-tc: 'Noto Serif TC', 'Noto Serif SC', serif;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+}
+
+html,
+body {
+  background: var(--paper-50);
+  color: var(--ink-900);
+  font-family: var(--font-sans);
+  font-size: 16px;
+}
+
+/* Optional paper grain (§17.3), toggled by data-grain on <html>. */
+html[data-grain='on'] body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  z-index: 50;
+}
+
+/* Small-caps editorial section label (§17.2). */
+.label-caps {
+  font-variant: all-small-caps;
+  letter-spacing: 0.12em;
+  font-size: var(--text-sm);
+  color: var(--ink-700);
+}
+
+.rule-gold {
+  border: 0;
+  border-top: 1px solid var(--gold-500);
+}
+
+:focus-visible {
+  outline: 2px solid var(--lacquer-700);
+  outline-offset: 2px;
+}
+
+@keyframes seal-press {
+  0% {
+    transform: scale(1.35) rotate(-6deg);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(0.94) rotate(-6deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) rotate(-6deg);
+    opacity: 1;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+/* §17.3: reduced motion turns off everything except user-started stroke animation. */
+@media (prefers-reduced-motion: reduce) {
+  *:not(.allow-motion, .allow-motion *) {
+    animation: none !important;
+    transition: none !important;
+  }
+}
