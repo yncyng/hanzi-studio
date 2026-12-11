@@ -7,6 +7,7 @@ import { loadContent, CONTENT_VERSION } from '../data/content';
 import { HanziDb } from '../data/db';
 import { EventStore } from '../data/events';
 import { buildCtx } from '../data/ctx';
+import { useActivityTracker } from './activity';
 
 export const APP_ORIGIN = 'http://localhost:5317';
 
@@ -36,6 +37,7 @@ export function AppDataProvider({ children }: { children: ReactNode }) {
   const [error, setError] = useState<string | null>(null);
   const [backup, setBackup] = useState<BackupResult | 'pending'>('pending');
   const [persisted, setPersisted] = useState<boolean | null>(null);
+  useActivityTracker(data?.store ?? null);
 
   useEffect(() => {
     boot().then(setData, (e: unknown) => setError(e instanceof Error ? e.message : String(e)));

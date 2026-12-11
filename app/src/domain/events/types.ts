@@ -98,6 +98,11 @@ export type DailyStat = {
   dueAtStart: number;
   dueCleared: boolean;
   streakCredit: boolean;
+  /** Cards due at the start of the day that are not yet reviewed (for dueCleared). */
+  pendingDue?: string[];
+  /** Practice attempts that day by kind (sentence-bank, tone-single, …). */
+  practice?: Record<string, number>;
+  lessonsCompleted?: number;
 };
 
 export type ToneStat = { key: string; recent: boolean[] };

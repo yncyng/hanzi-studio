@@ -15,7 +15,8 @@ test('onboarding → lesson 1 → a review session (ROADMAP M7)', async ({ page 
   await page.getByRole('button', { name: 'Start studying' }).click();
 
   await expect(page.getByText('Reviews due')).toBeVisible();
-  await page.getByRole('button', { name: /Next lesson/ }).click();
+  await page.screenshot({ path: 'screenshots/today.png' });
+  await page.getByRole('button', { name: /Start: New lesson/ }).click();
   const lesson = hsk1.lessons[0];
 
   for (let i = 0; i < lesson.wordIds.length; i++) {
@@ -56,7 +57,7 @@ test('onboarding → lesson 1 → a review session (ROADMAP M7)', async ({ page 
   // Learning steps (10 min) come due: run a review session.
   await page.clock.fastForward('11:00');
   await page.reload();
-  await page.getByRole('button', { name: /Start reviews/ }).click();
+  await page.getByRole('button', { name: /Start: Reviews/ }).click();
   let reviewed = 0;
   for (; reviewed < 40; reviewed++) {
     if (await page.getByText(/All done for now|Short break/).isVisible()) break;

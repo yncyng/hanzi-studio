@@ -1,6 +1,6 @@
 /** Projection handlers for scheduling events (SPEC §7). Pure: content and the scheduler come in, time comes from events. */
 import type { Content } from '../content/types';
-import { applyEvent, dailyStat, eventDay, type ProjectCtx, type Touched } from '../events/project';
+import { applyBase, dailyStat, eventDay, type ProjectCtx, type Touched } from '../events/project';
 import type { AppEvent, Facet, ProjectionState } from '../events/types';
 import type { Srs } from './scheduler';
 import { cardId, lessonCards, stabilityUnlocks, type UnlockSettings } from './unlock';
@@ -73,7 +73,7 @@ export function srsHandlers(content: Content, srs: Srs): NonNullable<ProjectCtx[
 
     'lesson.complete': (s, e, t) => {
       if (e.type !== 'lesson.complete') return;
-      applyEvent(s, e, {}, t);
+      applyBase(s, e, t);
       for (const c of lessonCards(content, e.payload.lessonId, settingsOf(s)))
         ensureCard(s, srs, c.facet, c.itemId, e.ts, t);
     },
@@ -99,7 +99,7 @@ export function srsHandlers(content: Content, srs: Srs): NonNullable<ProjectCtx[
 
     'settings.change': (s, e, t) => {
       if (e.type !== 'settings.change') return;
-      applyEvent(s, e, {}, t);
+      applyBase(s, e, t);
       if (e.payload.key === 'tradReading' && e.payload.value === true)
         for (const c of Object.values(s.cards))
           if (c.facet === 'meaning') unlockFromMeaning(s, content, srs, c.itemId, e.ts, t);
