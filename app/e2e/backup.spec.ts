@@ -21,7 +21,10 @@ test('export → clear site data → import gives identical state (ROADMAP M4)',
   });
   const before = await page.evaluate(() => JSON.stringify(window.__hanzi!.store.state));
 
-  const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Export' }).click()]);
+  const [download] = await Promise.all([
+    page.waitForEvent('download'),
+    page.getByRole('button', { name: 'Export' }).click(),
+  ]);
   const file = await download.path();
 
   // A fresh browser context has no site data at all: the "cleared" state.

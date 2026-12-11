@@ -49,7 +49,8 @@ def content_text() -> dict[str, str]:
     for p in sorted((ROOT / "content" / "authored" / "grammar").glob("*.yaml")):
         grammar_han += "".join(HAN.findall(p.read_text(encoding="utf-8")))
     return {
-        "simp": "".join(sorted(set(simp + "，。？！、：；“”《》…"))),
+        # Serif headings also set English text, so the serif faces carry Latin too.
+        "simp": "".join(sorted(set(simp + "，。？！、：；“”《》…" + LATIN))),
         "trad": "".join(sorted(set(trad + "，。？！、：；「」『』…" + zhuyin))),
         "ui": "".join(sorted(set(ui + grammar_han + simp + zhuyin + "，。？！、：；"))),
         "latin": LATIN,

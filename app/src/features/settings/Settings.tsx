@@ -12,6 +12,7 @@ import {
   runDailyBackup,
 } from '../../data/backup';
 import { studyDay } from '../../domain/studyDay';
+import { StudySettings } from './StudySettings';
 
 export function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
@@ -146,6 +147,7 @@ export function Settings() {
   return (
     <div>
       <PageHeader eyebrow="Hanzi Studio" title="Settings" />
+      <StudySettings />
       <DataSection />
       <Section title="Setup checklist">
         <ol className="list-decimal space-y-2 pl-6 text-ink-900">

@@ -44,8 +44,10 @@ export class EventStore {
   }
 
   makeEvent(draft: EventDraft): AppEvent {
-    // Monotonic ts keeps append order equal to replay order even if the clock steps back.
-    const ts = Math.max(this.now(), this.lastTs);
+    // Strictly increasing ts keeps append order equal to (ts, id) replay order, even within one batch
+    // and even if the clock steps back.
+    const ts = Math.max(this.now(), this.lastTs + 1);
+    this.lastTs = ts;
     const rnd = crypto.getRandomValues(new Uint8Array(10));
     return {
       id: uuidv7(ts, rnd),
@@ -72,7 +74,6 @@ export class EventStore {
       }
     });
     this.state = next;
-    this.lastTs = events[events.length - 1]!.ts;
     this.emit();
     return events;
   }

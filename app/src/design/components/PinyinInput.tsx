@@ -1,4 +1,4 @@
-import { useRef, type KeyboardEvent } from 'react';
+import { useEffect, useRef, type KeyboardEvent } from 'react';
 import { displayFromRaw, PINYIN_KEY } from '../../domain/pinyin/input';
 
 /**
@@ -19,8 +19,14 @@ export function PinyinInput({
   autoFocus?: boolean;
 }) {
   const ref = useRef<HTMLInputElement>(null);
+  // Once answered, hand the keyboard back to the screen (Space continues).
+  useEffect(() => {
+    if (disabled) ref.current?.blur();
+  }, [disabled]);
   const onKeyDown = (e: KeyboardEvent<HTMLInputElement>) => {
-    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.ctrlKey || e.metaKey || e.altKey || disabled) return;
+    // Keys typed here belong to the field: keep them from reaching the screen-level shortcuts.
+    e.stopPropagation();
     if (e.key === 'Enter') {
       e.preventDefault();
       onSubmit();

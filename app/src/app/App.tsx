@@ -3,6 +3,10 @@ import { createBrowserRouter, RouterProvider } from 'react-router';
 import { Layout, PageHeader } from './Layout';
 import { AppDataProvider } from './AppData';
 import { Settings } from '../features/settings/Settings';
+import { Today } from '../features/today/Today';
+import { Session } from '../features/session/Session';
+import { Lesson } from '../features/lesson/Lesson';
+import { Onboarding } from '../features/onboarding/Onboarding';
 
 /** Dev-only pages: on in `npm run dev`, or in a built app after localStorage['hs.dev'] = '1'. */
 export const isDev = () => import.meta.env.DEV || localStorage.getItem('hs.dev') === '1';
@@ -14,10 +18,13 @@ function Placeholder({ title }: { title: string }) {
 }
 
 const routes = [
+  { path: '/welcome', element: <Onboarding /> },
+  { path: '/session/:block', element: <Session /> },
+  { path: '/lesson/:id', element: <Lesson /> },
   {
     element: <Layout />,
     children: [
-      { path: '/', element: <Placeholder title="Today" /> },
+      { path: '/', element: <Today /> },
       { path: '/path', element: <Placeholder title="Path" /> },
       { path: '/practice', element: <Placeholder title="Practice" /> },
       { path: '/library', element: <Placeholder title="Library" /> },

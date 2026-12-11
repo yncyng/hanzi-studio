@@ -14,7 +14,8 @@ import { Pinyin } from '../../design/components/Pinyin';
 import { PinyinInput } from '../../design/components/PinyinInput';
 import { ProgressRing } from '../../design/components/ProgressRing';
 import { RecordCompare } from '../../design/components/RecordCompare';
-import { RiceGrid } from '../../design/components/RiceGrid';
+import { WritingPad, type WriteResult } from '../writing/WritingPad';
+import { writingRating } from '../../domain/srs/ratings';
 import { SealStamp } from '../../design/components/SealStamp';
 import { StatCard } from '../../design/components/StatCard';
 import { TileBank } from '../../design/components/TileBank';
@@ -48,6 +49,26 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
       {children}
       <hr className="rule-gold mt-10" />
     </section>
+  );
+}
+
+function WriteDemo() {
+  const [r, setR] = useState<WriteResult | null>(null);
+  const [k, setK] = useState(0);
+  return (
+    <div className="flex items-start gap-6">
+      <WritingPad key={k} char="人" mode="write" onComplete={setR} />
+      <div className="flex flex-col gap-3">
+        <div data-testid="write-result">
+          {r
+            ? `mistakes ${r.mistakes} · hint ${r.hintUsed} · rating ${writingRating(r.mistakes, r.hintUsed)}`
+            : 'Write 人'}
+        </div>
+        <Button variant="secondary" onClick={() => (setR(null), setK((x) => x + 1))}>
+          Reset
+        </Button>
+      </div>
+    </div>
   );
 }
 
@@ -206,10 +227,8 @@ export default function Styleguide() {
         </div>
       </Section>
 
-      <Section title="Writing area (WritingPad lands in M8)">
-        <div className="relative h-[320px] w-[320px] bg-paper-50">
-          <RiceGrid size={320} />
-        </div>
+      <Section title="WritingPad — write 人 (graded)">
+        <WriteDemo />
       </Section>
 
       <Section title="Lesson nodes">
