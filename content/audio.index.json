@@ -1,0 +1,9480 @@
+{
+  "sentences": {
+    "s_000001": {
+      "cn": "audio/cn/s_000001.ogg"
+    },
+    "s_000002": {
+      "cn": "audio/cn/s_000002.ogg"
+    },
+    "s_000003": {
+      "cn": "audio/cn/s_000003.ogg"
+    },
+    "s_000004": {
+      "cn": "audio/cn/s_000004.ogg"
+    },
+    "s_000005": {
+      "cn": "audio/cn/s_000005.ogg"
+    },
+    "s_000006": {
+      "cn": "audio/cn/s_000006.ogg"
+    },
+    "s_000007": {
+      "cn": "audio/cn/s_000007.ogg"
+    },
+    "s_000008": {
+      "cn": "audio/cn/s_000008.ogg"
+    },
+    "s_000009": {
+      "cn": "audio/cn/s_000009.ogg"
+    },
+    "s_000010": {
+      "cn": "audio/cn/s_000010.ogg"
+    },
+    "s_000011": {
+      "cn": "audio/cn/s_000011.ogg"
+    },
+    "s_000012": {
+      "cn": "audio/cn/s_000012.ogg"
+    },
+    "s_000013": {
+      "cn": "audio/cn/s_000013.ogg"
+    },
+    "s_000014": {
+      "cn": "audio/cn/s_000014.ogg"
+    },
+    "s_000015": {
+      "cn": "audio/cn/s_000015.ogg"
+    },
+    "s_000016": {
+      "cn": "audio/cn/s_000016.ogg"
+    },
+    "s_000017": {
+      "cn": "audio/cn/s_000017.ogg"
+    },
+    "s_000018": {
+      "cn": "audio/cn/s_000018.ogg"
+    },
+    "s_000019": {
+      "cn": "audio/cn/s_000019.ogg"
+    },
+    "s_000020": {
+      "cn": "audio/cn/s_000020.ogg"
+    },
+    "s_000021": {
+      "cn": "audio/cn/s_000021.ogg"
+    },
+    "s_000022": {
+      "cn": "audio/cn/s_000022.ogg"
+    },
+    "s_000023": {
+      "cn": "audio/cn/s_000023.ogg"
+    },
+    "s_000024": {
+      "cn": "audio/cn/s_000024.ogg"
+    },
+    "s_000025": {
+      "cn": "audio/cn/s_000025.ogg"
+    },
+    "s_000026": {
+      "cn": "audio/cn/s_000026.ogg"
+    },
+    "s_000027": {
+      "cn": "audio/cn/s_000027.ogg"
+    },
+    "s_000028": {
+      "cn": "audio/cn/s_000028.ogg"
+    },
+    "s_000029": {
+      "cn": "audio/cn/s_000029.ogg"
+    },
+    "s_000030": {
+      "cn": "audio/cn/s_000030.ogg"
+    },
+    "s_000031": {
+      "cn": "audio/cn/s_000031.ogg"
+    },
+    "s_000032": {
+      "cn": "audio/cn/s_000032.ogg"
+    },
+    "s_000033": {
+      "cn": "audio/cn/s_000033.ogg"
+    },
+    "s_000034": {
+      "cn": "audio/cn/s_000034.ogg"
+    },
+    "s_000035": {
+      "cn": "audio/cn/s_000035.ogg"
+    },
+    "s_000036": {
+      "cn": "audio/cn/s_000036.ogg"
+    },
+    "s_000037": {
+      "cn": "audio/cn/s_000037.ogg"
+    },
+    "s_000038": {
+      "cn": "audio/cn/s_000038.ogg"
+    },
+    "s_000039": {
+      "cn": "audio/cn/s_000039.ogg"
+    },
+    "s_000040": {
+      "cn": "audio/cn/s_000040.ogg"
+    },
+    "s_000041": {
+      "cn": "audio/cn/s_000041.ogg"
+    },
+    "s_000042": {
+      "cn": "audio/cn/s_000042.ogg"
+    },
+    "s_000043": {
+      "cn": "audio/cn/s_000043.ogg"
+    },
+    "s_000044": {
+      "cn": "audio/cn/s_000044.ogg"
+    },
+    "s_000045": {
+      "cn": "audio/cn/s_000045.ogg"
+    },
+    "s_000046": {
+      "cn": "audio/cn/s_000046.ogg"
+    },
+    "s_000047": {
+      "cn": "audio/cn/s_000047.ogg"
+    },
+    "s_000048": {
+      "cn": "audio/cn/s_000048.ogg"
+    },
+    "s_000049": {
+      "cn": "audio/cn/s_000049.ogg"
+    },
+    "s_000050": {
+      "cn": "audio/cn/s_000050.ogg"
+    },
+    "s_000051": {
+      "cn": "audio/cn/s_000051.ogg"
+    },
+    "s_000052": {
+      "cn": "audio/cn/s_000052.ogg"
+    },
+    "s_000053": {
+      "cn": "audio/cn/s_000053.ogg"
+    },
+    "s_000054": {
+      "cn": "audio/cn/s_000054.ogg"
+    },
+    "s_000055": {
+      "cn": "audio/cn/s_000055.ogg"
+    },
+    "s_000056": {
+      "cn": "audio/cn/s_000056.ogg"
+    },
+    "s_000057": {
+      "cn": "audio/cn/s_000057.ogg"
+    },
+    "s_000058": {
+      "cn": "audio/cn/s_000058.ogg"
+    },
+    "s_000059": {
+      "cn": "audio/cn/s_000059.ogg"
+    },
+    "s_000060": {
+      "cn": "audio/cn/s_000060.ogg"
+    },
+    "s_000061": {
+      "cn": "audio/cn/s_000061.ogg"
+    },
+    "s_000062": {
+      "cn": "audio/cn/s_000062.ogg"
+    },
+    "s_000063": {
+      "cn": "audio/cn/s_000063.ogg"
+    },
+    "s_000064": {
+      "cn": "audio/cn/s_000064.ogg"
+    },
+    "s_000065": {
+      "cn": "audio/cn/s_000065.ogg"
+    },
+    "s_000066": {
+      "cn": "audio/cn/s_000066.ogg"
+    },
+    "s_000067": {
+      "cn": "audio/cn/s_000067.ogg"
+    },
+    "s_000068": {
+      "cn": "audio/cn/s_000068.ogg"
+    },
+    "s_000069": {
+      "cn": "audio/cn/s_000069.ogg"
+    },
+    "s_000070": {
+      "cn": "audio/cn/s_000070.ogg"
+    },
+    "s_000071": {
+      "cn": "audio/cn/s_000071.ogg"
+    },
+    "s_000072": {
+      "cn": "audio/cn/s_000072.ogg"
+    },
+    "s_000073": {
+      "cn": "audio/cn/s_000073.ogg"
+    },
+    "s_000074": {
+      "cn": "audio/cn/s_000074.ogg"
+    },
+    "s_000075": {
+      "cn": "audio/cn/s_000075.ogg"
+    },
+    "s_000076": {
+      "cn": "audio/cn/s_000076.ogg"
+    },
+    "s_000077": {
+      "cn": "audio/cn/s_000077.ogg"
+    },
+    "s_000078": {
+      "cn": "audio/cn/s_000078.ogg"
+    },
+    "s_000079": {
+      "cn": "audio/cn/s_000079.ogg"
+    },
+    "s_000080": {
+      "cn": "audio/cn/s_000080.ogg"
+    },
+    "s_000081": {
+      "cn": "audio/cn/s_000081.ogg"
+    },
+    "s_000082": {
+      "cn": "audio/cn/s_000082.ogg"
+    },
+    "s_000083": {
+      "cn": "audio/cn/s_000083.ogg"
+    },
+    "s_000084": {
+      "cn": "audio/cn/s_000084.ogg"
+    },
+    "s_000085": {
+      "cn": "audio/cn/s_000085.ogg"
+    },
+    "s_000086": {
+      "cn": "audio/cn/s_000086.ogg"
+    },
+    "s_000087": {
+      "cn": "audio/cn/s_000087.ogg"
+    },
+    "s_000088": {
+      "cn": "audio/cn/s_000088.ogg"
+    },
+    "s_000089": {
+      "cn": "audio/cn/s_000089.ogg"
+    },
+    "s_000090": {
+      "cn": "audio/cn/s_000090.ogg"
+    },
+    "s_000091": {
+      "cn": "audio/cn/s_000091.ogg"
+    },
+    "s_000092": {
+      "cn": "audio/cn/s_000092.ogg"
+    },
+    "s_000093": {
+      "cn": "audio/cn/s_000093.ogg"
+    },
+    "s_000094": {
+      "cn": "audio/cn/s_000094.ogg"
+    },
+    "s_000095": {
+      "cn": "audio/cn/s_000095.ogg"
+    },
+    "s_000096": {
+      "cn": "audio/cn/s_000096.ogg"
+    },
+    "s_000097": {
+      "cn": "audio/cn/s_000097.ogg"
+    },
+    "s_000098": {
+      "cn": "audio/cn/s_000098.ogg"
+    },
+    "s_000099": {
+      "cn": "audio/cn/s_000099.ogg"
+    },
+    "s_000100": {
+      "cn": "audio/cn/s_000100.ogg"
+    },
+    "s_000101": {
+      "cn": "audio/cn/s_000101.ogg"
+    },
+    "s_000102": {
+      "cn": "audio/cn/s_000102.ogg"
+    },
+    "s_000103": {
+      "cn": "audio/cn/s_000103.ogg"
+    },
+    "s_000104": {
+      "cn": "audio/cn/s_000104.ogg"
+    },
+    "s_000105": {
+      "cn": "audio/cn/s_000105.ogg"
+    },
+    "s_000106": {
+      "cn": "audio/cn/s_000106.ogg"
+    },
+    "s_000107": {
+      "cn": "audio/cn/s_000107.ogg"
+    },
+    "s_000108": {
+      "cn": "audio/cn/s_000108.ogg"
+    },
+    "s_000109": {
+      "cn": "audio/cn/s_000109.ogg"
+    },
+    "s_000110": {
+      "cn": "audio/cn/s_000110.ogg"
+    },
+    "s_000111": {
+      "cn": "audio/cn/s_000111.ogg"
+    },
+    "s_000112": {
+      "cn": "audio/cn/s_000112.ogg"
+    },
+    "s_000113": {
+      "cn": "audio/cn/s_000113.ogg"
+    },
+    "s_000114": {
+      "cn": "audio/cn/s_000114.ogg"
+    },
+    "s_000115": {
+      "cn": "audio/cn/s_000115.ogg"
+    },
+    "s_000116": {
+      "cn": "audio/cn/s_000116.ogg"
+    },
+    "s_000117": {
+      "cn": "audio/cn/s_000117.ogg"
+    },
+    "s_000118": {
+      "cn": "audio/cn/s_000118.ogg"
+    },
+    "s_000119": {
+      "cn": "audio/cn/s_000119.ogg"
+    },
+    "s_000120": {
+      "cn": "audio/cn/s_000120.ogg"
+    },
+    "s_000121": {
+      "cn": "audio/cn/s_000121.ogg"
+    },
+    "s_000122": {
+      "cn": "audio/cn/s_000122.ogg"
+    },
+    "s_000123": {
+      "cn": "audio/cn/s_000123.ogg"
+    },
+    "s_000124": {
+      "cn": "audio/cn/s_000124.ogg"
+    },
+    "s_000125": {
+      "cn": "audio/cn/s_000125.ogg"
+    },
+    "s_000126": {
+      "cn": "audio/cn/s_000126.ogg"
+    },
+    "s_000127": {
+      "cn": "audio/cn/s_000127.ogg"
+    },
+    "s_000128": {
+      "cn": "audio/cn/s_000128.ogg"
+    },
+    "s_000129": {
+      "cn": "audio/cn/s_000129.ogg"
+    },
+    "s_000130": {
+      "cn": "audio/cn/s_000130.ogg"
+    },
+    "s_000131": {
+      "cn": "audio/cn/s_000131.ogg"
+    },
+    "s_000132": {
+      "cn": "audio/cn/s_000132.ogg"
+    },
+    "s_000133": {
+      "cn": "audio/cn/s_000133.ogg"
+    },
+    "s_000134": {
+      "cn": "audio/cn/s_000134.ogg"
+    },
+    "s_000135": {
+      "cn": "audio/cn/s_000135.ogg"
+    },
+    "s_000136": {
+      "cn": "audio/cn/s_000136.ogg"
+    },
+    "s_000137": {
+      "cn": "audio/cn/s_000137.ogg"
+    },
+    "s_000138": {
+      "cn": "audio/cn/s_000138.ogg"
+    },
+    "s_000139": {
+      "cn": "audio/cn/s_000139.ogg"
+    },
+    "s_000140": {
+      "cn": "audio/cn/s_000140.ogg"
+    },
+    "s_000141": {
+      "cn": "audio/cn/s_000141.ogg"
+    },
+    "s_000142": {
+      "cn": "audio/cn/s_000142.ogg"
+    },
+    "s_000143": {
+      "cn": "audio/cn/s_000143.ogg"
+    },
+    "s_000144": {
+      "cn": "audio/cn/s_000144.ogg"
+    },
+    "s_000145": {
+      "cn": "audio/cn/s_000145.ogg"
+    },
+    "s_000146": {
+      "cn": "audio/cn/s_000146.ogg"
+    },
+    "s_000147": {
+      "cn": "audio/cn/s_000147.ogg"
+    },
+    "s_000148": {
+      "cn": "audio/cn/s_000148.ogg"
+    },
+    "s_000149": {
+      "cn": "audio/cn/s_000149.ogg"
+    },
+    "s_000150": {
+      "cn": "audio/cn/s_000150.ogg"
+    },
+    "s_000151": {
+      "cn": "audio/cn/s_000151.ogg"
+    },
+    "s_000152": {
+      "cn": "audio/cn/s_000152.ogg"
+    },
+    "s_000153": {
+      "cn": "audio/cn/s_000153.ogg"
+    },
+    "s_000154": {
+      "cn": "audio/cn/s_000154.ogg"
+    },
+    "s_000155": {
+      "cn": "audio/cn/s_000155.ogg"
+    },
+    "s_000156": {
+      "cn": "audio/cn/s_000156.ogg"
+    },
+    "s_000157": {
+      "cn": "audio/cn/s_000157.ogg"
+    },
+    "s_000158": {
+      "cn": "audio/cn/s_000158.ogg"
+    },
+    "s_000159": {
+      "cn": "audio/cn/s_000159.ogg"
+    },
+    "s_000160": {
+      "cn": "audio/cn/s_000160.ogg"
+    },
+    "s_000161": {
+      "cn": "audio/cn/s_000161.ogg"
+    },
+    "s_000162": {
+      "cn": "audio/cn/s_000162.ogg"
+    },
+    "s_000163": {
+      "cn": "audio/cn/s_000163.ogg"
+    },
+    "s_000164": {
+      "cn": "audio/cn/s_000164.ogg"
+    },
+    "s_000165": {
+      "cn": "audio/cn/s_000165.ogg"
+    },
+    "s_000166": {
+      "cn": "audio/cn/s_000166.ogg"
+    },
+    "s_000167": {
+      "cn": "audio/cn/s_000167.ogg"
+    },
+    "s_000168": {
+      "cn": "audio/cn/s_000168.ogg"
+    },
+    "s_000169": {
+      "cn": "audio/cn/s_000169.ogg"
+    },
+    "s_000170": {
+      "cn": "audio/cn/s_000170.ogg"
+    },
+    "s_000171": {
+      "cn": "audio/cn/s_000171.ogg"
+    },
+    "s_000172": {
+      "cn": "audio/cn/s_000172.ogg"
+    },
+    "s_000173": {
+      "cn": "audio/cn/s_000173.ogg"
+    },
+    "s_000174": {
+      "cn": "audio/cn/s_000174.ogg"
+    },
+    "s_000175": {
+      "cn": "audio/cn/s_000175.ogg"
+    },
+    "s_000176": {
+      "cn": "audio/cn/s_000176.ogg"
+    },
+    "s_000177": {
+      "cn": "audio/cn/s_000177.ogg"
+    },
+    "s_000178": {
+      "cn": "audio/cn/s_000178.ogg"
+    },
+    "s_000179": {
+      "cn": "audio/cn/s_000179.ogg"
+    },
+    "s_000180": {
+      "cn": "audio/cn/s_000180.ogg"
+    },
+    "s_000181": {
+      "cn": "audio/cn/s_000181.ogg"
+    },
+    "s_000182": {
+      "cn": "audio/cn/s_000182.ogg"
+    },
+    "s_000183": {
+      "cn": "audio/cn/s_000183.ogg"
+    },
+    "s_000184": {
+      "cn": "audio/cn/s_000184.ogg"
+    },
+    "s_000185": {
+      "cn": "audio/cn/s_000185.ogg"
+    },
+    "s_000186": {
+      "cn": "audio/cn/s_000186.ogg"
+    },
+    "s_000187": {
+      "cn": "audio/cn/s_000187.ogg"
+    },
+    "s_000188": {
+      "cn": "audio/cn/s_000188.ogg"
+    },
+    "s_000189": {
+      "cn": "audio/cn/s_000189.ogg"
+    },
+    "s_000190": {
+      "cn": "audio/cn/s_000190.ogg"
+    },
+    "s_000191": {
+      "cn": "audio/cn/s_000191.ogg"
+    },
+    "s_000192": {
+      "cn": "audio/cn/s_000192.ogg"
+    },
+    "s_000193": {
+      "cn": "audio/cn/s_000193.ogg"
+    },
+    "s_000194": {
+      "cn": "audio/cn/s_000194.ogg"
+    },
+    "s_000195": {
+      "cn": "audio/cn/s_000195.ogg"
+    },
+    "s_000196": {
+      "cn": "audio/cn/s_000196.ogg"
+    },
+    "s_000197": {
+      "cn": "audio/cn/s_000197.ogg"
+    },
+    "s_000198": {
+      "cn": "audio/cn/s_000198.ogg"
+    },
+    "s_000199": {
+      "cn": "audio/cn/s_000199.ogg"
+    },
+    "s_000200": {
+      "cn": "audio/cn/s_000200.ogg"
+    },
+    "s_000201": {
+      "cn": "audio/cn/s_000201.ogg"
+    },
+    "s_000202": {
+      "cn": "audio/cn/s_000202.ogg"
+    },
+    "s_000203": {
+      "cn": "audio/cn/s_000203.ogg"
+    },
+    "s_000204": {
+      "cn": "audio/cn/s_000204.ogg"
+    },
+    "s_000205": {
+      "cn": "audio/cn/s_000205.ogg"
+    },
+    "s_000206": {
+      "cn": "audio/cn/s_000206.ogg"
+    },
+    "s_000207": {
+      "cn": "audio/cn/s_000207.ogg"
+    },
+    "s_000208": {
+      "cn": "audio/cn/s_000208.ogg"
+    },
+    "s_000209": {
+      "cn": "audio/cn/s_000209.ogg"
+    },
+    "s_000210": {
+      "cn": "audio/cn/s_000210.ogg"
+    },
+    "s_000211": {
+      "cn": "audio/cn/s_000211.ogg"
+    },
+    "s_000212": {
+      "cn": "audio/cn/s_000212.ogg"
+    },
+    "s_000213": {
+      "cn": "audio/cn/s_000213.ogg"
+    },
+    "s_000214": {
+      "cn": "audio/cn/s_000214.ogg"
+    },
+    "s_000215": {
+      "cn": "audio/cn/s_000215.ogg"
+    },
+    "s_000216": {
+      "cn": "audio/cn/s_000216.ogg"
+    },
+    "s_000217": {
+      "cn": "audio/cn/s_000217.ogg"
+    },
+    "s_000218": {
+      "cn": "audio/cn/s_000218.ogg"
+    },
+    "s_000219": {
+      "cn": "audio/cn/s_000219.ogg"
+    },
+    "s_000220": {
+      "cn": "audio/cn/s_000220.ogg"
+    },
+    "s_000221": {
+      "cn": "audio/cn/s_000221.ogg"
+    },
+    "s_000222": {
+      "cn": "audio/cn/s_000222.ogg"
+    },
+    "s_000223": {
+      "cn": "audio/cn/s_000223.ogg"
+    },
+    "s_000224": {
+      "cn": "audio/cn/s_000224.ogg"
+    },
+    "s_000225": {
+      "cn": "audio/cn/s_000225.ogg"
+    },
+    "s_000226": {
+      "cn": "audio/cn/s_000226.ogg"
+    },
+    "s_000227": {
+      "cn": "audio/cn/s_000227.ogg"
+    },
+    "s_000228": {
+      "cn": "audio/cn/s_000228.ogg"
+    },
+    "s_000229": {
+      "cn": "audio/cn/s_000229.ogg"
+    },
+    "s_000230": {
+      "cn": "audio/cn/s_000230.ogg"
+    },
+    "s_000231": {
+      "cn": "audio/cn/s_000231.ogg"
+    },
+    "s_000232": {
+      "cn": "audio/cn/s_000232.ogg"
+    },
+    "s_000233": {
+      "cn": "audio/cn/s_000233.ogg"
+    },
+    "s_000234": {
+      "cn": "audio/cn/s_000234.ogg"
+    },
+    "s_000235": {
+      "cn": "audio/cn/s_000235.ogg"
+    },
+    "s_000236": {
+      "cn": "audio/cn/s_000236.ogg"
+    },
+    "s_000237": {
+      "cn": "audio/cn/s_000237.ogg"
+    },
+    "s_000238": {
+      "cn": "audio/cn/s_000238.ogg"
+    },
+    "s_000239": {
+      "cn": "audio/cn/s_000239.ogg"
+    },
+    "s_000240": {
+      "cn": "audio/cn/s_000240.ogg"
+    },
+    "s_000241": {
+      "cn": "audio/cn/s_000241.ogg"
+    },
+    "s_000242": {
+      "cn": "audio/cn/s_000242.ogg"
+    },
+    "s_000243": {
+      "cn": "audio/cn/s_000243.ogg"
+    },
+    "s_000244": {
+      "cn": "audio/cn/s_000244.ogg"
+    },
+    "s_000245": {
+      "cn": "audio/cn/s_000245.ogg"
+    },
+    "s_000246": {
+      "cn": "audio/cn/s_000246.ogg"
+    },
+    "s_000247": {
+      "cn": "audio/cn/s_000247.ogg"
+    },
+    "s_000248": {
+      "cn": "audio/cn/s_000248.ogg"
+    },
+    "s_000249": {
+      "cn": "audio/cn/s_000249.ogg"
+    },
+    "s_000250": {
+      "cn": "audio/cn/s_000250.ogg"
+    },
+    "s_000251": {
+      "cn": "audio/cn/s_000251.ogg"
+    },
+    "s_000252": {
+      "cn": "audio/cn/s_000252.ogg"
+    },
+    "s_000253": {
+      "cn": "audio/cn/s_000253.ogg"
+    },
+    "s_000254": {
+      "cn": "audio/cn/s_000254.ogg"
+    },
+    "s_000255": {
+      "cn": "audio/cn/s_000255.ogg"
+    },
+    "s_000256": {
+      "cn": "audio/cn/s_000256.ogg"
+    },
+    "s_000257": {
+      "cn": "audio/cn/s_000257.ogg"
+    },
+    "s_000258": {
+      "cn": "audio/cn/s_000258.ogg"
+    },
+    "s_000259": {
+      "cn": "audio/cn/s_000259.ogg"
+    },
+    "s_000260": {
+      "cn": "audio/cn/s_000260.ogg"
+    },
+    "s_000261": {
+      "cn": "audio/cn/s_000261.ogg"
+    },
+    "s_000262": {
+      "cn": "audio/cn/s_000262.ogg"
+    },
+    "s_000263": {
+      "cn": "audio/cn/s_000263.ogg"
+    },
+    "s_000264": {
+      "cn": "audio/cn/s_000264.ogg"
+    },
+    "s_000265": {
+      "cn": "audio/cn/s_000265.ogg"
+    },
+    "s_000266": {
+      "cn": "audio/cn/s_000266.ogg"
+    },
+    "s_000267": {
+      "cn": "audio/cn/s_000267.ogg"
+    },
+    "s_000268": {
+      "cn": "audio/cn/s_000268.ogg"
+    },
+    "s_000269": {
+      "cn": "audio/cn/s_000269.ogg"
+    },
+    "s_000270": {
+      "cn": "audio/cn/s_000270.ogg"
+    },
+    "s_000271": {
+      "cn": "audio/cn/s_000271.ogg"
+    },
+    "s_000272": {
+      "cn": "audio/cn/s_000272.ogg"
+    },
+    "s_000273": {
+      "cn": "audio/cn/s_000273.ogg"
+    },
+    "s_000274": {
+      "cn": "audio/cn/s_000274.ogg"
+    },
+    "s_000275": {
+      "cn": "audio/cn/s_000275.ogg"
+    },
+    "s_000276": {
+      "cn": "audio/cn/s_000276.ogg"
+    },
+    "s_000277": {
+      "cn": "audio/cn/s_000277.ogg"
+    },
+    "s_000278": {
+      "cn": "audio/cn/s_000278.ogg"
+    },
+    "s_000279": {
+      "cn": "audio/cn/s_000279.ogg"
+    },
+    "s_000280": {
+      "cn": "audio/cn/s_000280.ogg"
+    },
+    "s_000281": {
+      "cn": "audio/cn/s_000281.ogg"
+    },
+    "s_000282": {
+      "cn": "audio/cn/s_000282.ogg"
+    },
+    "s_000283": {
+      "cn": "audio/cn/s_000283.ogg"
+    },
+    "s_000284": {
+      "cn": "audio/cn/s_000284.ogg"
+    },
+    "s_000285": {
+      "cn": "audio/cn/s_000285.ogg"
+    },
+    "s_000286": {
+      "cn": "audio/cn/s_000286.ogg"
+    },
+    "s_000287": {
+      "cn": "audio/cn/s_000287.ogg"
+    },
+    "s_000288": {
+      "cn": "audio/cn/s_000288.ogg"
+    },
+    "s_000289": {
+      "cn": "audio/cn/s_000289.ogg"
+    },
+    "s_000290": {
+      "cn": "audio/cn/s_000290.ogg"
+    },
+    "s_000291": {
+      "cn": "audio/cn/s_000291.ogg"
+    },
+    "s_000292": {
+      "cn": "audio/cn/s_000292.ogg"
+    },
+    "s_000293": {
+      "cn": "audio/cn/s_000293.ogg"
+    },
+    "s_000294": {
+      "cn": "audio/cn/s_000294.ogg"
+    },
+    "s_000295": {
+      "cn": "audio/cn/s_000295.ogg"
+    },
+    "s_000296": {
+      "cn": "audio/cn/s_000296.ogg"
+    },
+    "s_000297": {
+      "cn": "audio/cn/s_000297.ogg"
+    },
+    "s_000298": {
+      "cn": "audio/cn/s_000298.ogg"
+    },
+    "s_000299": {
+      "cn": "audio/cn/s_000299.ogg"
+    },
+    "s_000300": {
+      "cn": "audio/cn/s_000300.ogg"
+    },
+    "s_000301": {
+      "cn": "audio/cn/s_000301.ogg"
+    },
+    "s_000302": {
+      "cn": "audio/cn/s_000302.ogg"
+    },
+    "s_000303": {
+      "cn": "audio/cn/s_000303.ogg"
+    },
+    "s_000304": {
+      "cn": "audio/cn/s_000304.ogg"
+    },
+    "s_000305": {
+      "cn": "audio/cn/s_000305.ogg"
+    },
+    "s_000306": {
+      "cn": "audio/cn/s_000306.ogg"
+    },
+    "s_000307": {
+      "cn": "audio/cn/s_000307.ogg"
+    },
+    "s_000308": {
+      "cn": "audio/cn/s_000308.ogg"
+    },
+    "s_000309": {
+      "cn": "audio/cn/s_000309.ogg"
+    },
+    "s_000310": {
+      "cn": "audio/cn/s_000310.ogg"
+    },
+    "s_000311": {
+      "cn": "audio/cn/s_000311.ogg"
+    },
+    "s_000312": {
+      "cn": "audio/cn/s_000312.ogg"
+    },
+    "s_000313": {
+      "cn": "audio/cn/s_000313.ogg"
+    },
+    "s_000314": {
+      "cn": "audio/cn/s_000314.ogg"
+    },
+    "s_000315": {
+      "cn": "audio/cn/s_000315.ogg"
+    },
+    "s_000316": {
+      "cn": "audio/cn/s_000316.ogg"
+    },
+    "s_000317": {
+      "cn": "audio/cn/s_000317.ogg"
+    },
+    "s_000318": {
+      "cn": "audio/cn/s_000318.ogg"
+    },
+    "s_000319": {
+      "cn": "audio/cn/s_000319.ogg"
+    },
+    "s_000320": {
+      "cn": "audio/cn/s_000320.ogg"
+    },
+    "s_000321": {
+      "cn": "audio/cn/s_000321.ogg"
+    },
+    "s_000322": {
+      "cn": "audio/cn/s_000322.ogg"
+    },
+    "s_000323": {
+      "cn": "audio/cn/s_000323.ogg"
+    },
+    "s_000324": {
+      "cn": "audio/cn/s_000324.ogg"
+    },
+    "s_000325": {
+      "cn": "audio/cn/s_000325.ogg"
+    },
+    "s_000326": {
+      "cn": "audio/cn/s_000326.ogg"
+    },
+    "s_000327": {
+      "cn": "audio/cn/s_000327.ogg"
+    },
+    "s_000328": {
+      "cn": "audio/cn/s_000328.ogg"
+    },
+    "s_000329": {
+      "cn": "audio/cn/s_000329.ogg"
+    },
+    "s_000330": {
+      "cn": "audio/cn/s_000330.ogg"
+    },
+    "s_000331": {
+      "cn": "audio/cn/s_000331.ogg"
+    },
+    "s_000332": {
+      "cn": "audio/cn/s_000332.ogg"
+    },
+    "s_000333": {
+      "cn": "audio/cn/s_000333.ogg"
+    },
+    "s_000334": {
+      "cn": "audio/cn/s_000334.ogg"
+    },
+    "s_000335": {
+      "cn": "audio/cn/s_000335.ogg"
+    },
+    "s_000336": {
+      "cn": "audio/cn/s_000336.ogg"
+    },
+    "s_000337": {
+      "cn": "audio/cn/s_000337.ogg"
+    },
+    "s_000338": {
+      "cn": "audio/cn/s_000338.ogg"
+    },
+    "s_000339": {
+      "cn": "audio/cn/s_000339.ogg"
+    },
+    "s_000340": {
+      "cn": "audio/cn/s_000340.ogg"
+    },
+    "s_000341": {
+      "cn": "audio/cn/s_000341.ogg"
+    },
+    "s_000342": {
+      "cn": "audio/cn/s_000342.ogg"
+    },
+    "s_000343": {
+      "cn": "audio/cn/s_000343.ogg"
+    },
+    "s_000344": {
+      "cn": "audio/cn/s_000344.ogg"
+    },
+    "s_000345": {
+      "cn": "audio/cn/s_000345.ogg"
+    },
+    "s_000346": {
+      "cn": "audio/cn/s_000346.ogg"
+    },
+    "s_000347": {
+      "cn": "audio/cn/s_000347.ogg"
+    },
+    "s_000348": {
+      "cn": "audio/cn/s_000348.ogg"
+    },
+    "s_000349": {
+      "cn": "audio/cn/s_000349.ogg"
+    },
+    "s_000350": {
+      "cn": "audio/cn/s_000350.ogg"
+    },
+    "s_000351": {
+      "cn": "audio/cn/s_000351.ogg"
+    },
+    "s_000352": {
+      "cn": "audio/cn/s_000352.ogg"
+    },
+    "s_000353": {
+      "cn": "audio/cn/s_000353.ogg"
+    },
+    "s_000354": {
+      "cn": "audio/cn/s_000354.ogg"
+    },
+    "s_000355": {
+      "cn": "audio/cn/s_000355.ogg"
+    },
+    "s_000356": {
+      "cn": "audio/cn/s_000356.ogg"
+    },
+    "s_000357": {
+      "cn": "audio/cn/s_000357.ogg"
+    },
+    "s_000358": {
+      "cn": "audio/cn/s_000358.ogg"
+    },
+    "s_000359": {
+      "cn": "audio/cn/s_000359.ogg"
+    },
+    "s_000360": {
+      "cn": "audio/cn/s_000360.ogg"
+    },
+    "s_000361": {
+      "cn": "audio/cn/s_000361.ogg"
+    },
+    "s_000362": {
+      "cn": "audio/cn/s_000362.ogg"
+    },
+    "s_000363": {
+      "cn": "audio/cn/s_000363.ogg"
+    },
+    "s_000364": {
+      "cn": "audio/cn/s_000364.ogg"
+    },
+    "s_000365": {
+      "cn": "audio/cn/s_000365.ogg"
+    },
+    "s_000366": {
+      "cn": "audio/cn/s_000366.ogg"
+    },
+    "s_000367": {
+      "cn": "audio/cn/s_000367.ogg"
+    },
+    "s_000368": {
+      "cn": "audio/cn/s_000368.ogg"
+    },
+    "s_000369": {
+      "cn": "audio/cn/s_000369.ogg"
+    },
+    "s_000370": {
+      "cn": "audio/cn/s_000370.ogg"
+    },
+    "s_000371": {
+      "cn": "audio/cn/s_000371.ogg"
+    },
+    "s_000372": {
+      "cn": "audio/cn/s_000372.ogg"
+    },
+    "s_000373": {
+      "cn": "audio/cn/s_000373.ogg"
+    },
+    "s_000374": {
+      "cn": "audio/cn/s_000374.ogg"
+    },
+    "s_000375": {
+      "cn": "audio/cn/s_000375.ogg"
+    },
+    "s_000376": {
+      "cn": "audio/cn/s_000376.ogg"
+    },
+    "s_000377": {
+      "cn": "audio/cn/s_000377.ogg"
+    },
+    "s_000378": {
+      "cn": "audio/cn/s_000378.ogg"
+    },
+    "s_000379": {
+      "cn": "audio/cn/s_000379.ogg"
+    },
+    "s_000380": {
+      "cn": "audio/cn/s_000380.ogg"
+    },
+    "s_000381": {
+      "cn": "audio/cn/s_000381.ogg"
+    },
+    "s_000382": {
+      "cn": "audio/cn/s_000382.ogg"
+    },
+    "s_000383": {
+      "cn": "audio/cn/s_000383.ogg"
+    },
+    "s_000384": {
+      "cn": "audio/cn/s_000384.ogg"
+    },
+    "s_000385": {
+      "cn": "audio/cn/s_000385.ogg"
+    },
+    "s_000386": {
+      "cn": "audio/cn/s_000386.ogg"
+    },
+    "s_000387": {
+      "cn": "audio/cn/s_000387.ogg"
+    },
+    "s_000388": {
+      "cn": "audio/cn/s_000388.ogg"
+    },
+    "s_000389": {
+      "cn": "audio/cn/s_000389.ogg"
+    },
+    "s_000390": {
+      "cn": "audio/cn/s_000390.ogg"
+    },
+    "s_000391": {
+      "cn": "audio/cn/s_000391.ogg"
+    },
+    "s_000392": {
+      "cn": "audio/cn/s_000392.ogg"
+    },
+    "s_000393": {
+      "cn": "audio/cn/s_000393.ogg"
+    },
+    "s_000394": {
+      "cn": "audio/cn/s_000394.ogg"
+    },
+    "s_000395": {
+      "cn": "audio/cn/s_000395.ogg"
+    },
+    "s_000396": {
+      "cn": "audio/cn/s_000396.ogg"
+    },
+    "s_000397": {
+      "cn": "audio/cn/s_000397.ogg"
+    },
+    "s_000398": {
+      "cn": "audio/cn/s_000398.ogg"
+    },
+    "s_000399": {
+      "cn": "audio/cn/s_000399.ogg"
+    },
+    "s_000400": {
+      "cn": "audio/cn/s_000400.ogg"
+    },
+    "s_000401": {
+      "cn": "audio/cn/s_000401.ogg"
+    },
+    "s_000402": {
+      "cn": "audio/cn/s_000402.ogg"
+    },
+    "s_000403": {
+      "cn": "audio/cn/s_000403.ogg"
+    },
+    "s_000404": {
+      "cn": "audio/cn/s_000404.ogg"
+    },
+    "s_000405": {
+      "cn": "audio/cn/s_000405.ogg"
+    },
+    "s_000406": {
+      "cn": "audio/cn/s_000406.ogg"
+    },
+    "s_000407": {
+      "cn": "audio/cn/s_000407.ogg"
+    },
+    "s_000408": {
+      "cn": "audio/cn/s_000408.ogg"
+    },
+    "s_000409": {
+      "cn": "audio/cn/s_000409.ogg"
+    },
+    "s_000410": {
+      "cn": "audio/cn/s_000410.ogg"
+    },
+    "s_000411": {
+      "cn": "audio/cn/s_000411.ogg"
+    },
+    "s_000412": {
+      "cn": "audio/cn/s_000412.ogg"
+    },
+    "s_000413": {
+      "cn": "audio/cn/s_000413.ogg"
+    },
+    "s_000414": {
+      "cn": "audio/cn/s_000414.ogg"
+    },
+    "s_000415": {
+      "cn": "audio/cn/s_000415.ogg"
+    },
+    "s_000416": {
+      "cn": "audio/cn/s_000416.ogg"
+    },
+    "s_000417": {
+      "cn": "audio/cn/s_000417.ogg"
+    },
+    "s_000418": {
+      "cn": "audio/cn/s_000418.ogg"
+    },
+    "s_000419": {
+      "cn": "audio/cn/s_000419.ogg"
+    },
+    "s_000420": {
+      "cn": "audio/cn/s_000420.ogg"
+    },
+    "s_000421": {
+      "cn": "audio/cn/s_000421.ogg"
+    },
+    "s_000422": {
+      "cn": "audio/cn/s_000422.ogg"
+    },
+    "s_000423": {
+      "cn": "audio/cn/s_000423.ogg"
+    },
+    "s_000424": {
+      "cn": "audio/cn/s_000424.ogg"
+    },
+    "s_000425": {
+      "cn": "audio/cn/s_000425.ogg"
+    },
+    "s_000426": {
+      "cn": "audio/cn/s_000426.ogg"
+    },
+    "s_000427": {
+      "cn": "audio/cn/s_000427.ogg"
+    },
+    "s_000428": {
+      "cn": "audio/cn/s_000428.ogg"
+    },
+    "s_000429": {
+      "cn": "audio/cn/s_000429.ogg"
+    },
+    "s_000430": {
+      "cn": "audio/cn/s_000430.ogg"
+    },
+    "s_000431": {
+      "cn": "audio/cn/s_000431.ogg"
+    },
+    "s_000432": {
+      "cn": "audio/cn/s_000432.ogg"
+    },
+    "s_000433": {
+      "cn": "audio/cn/s_000433.ogg"
+    },
+    "s_000434": {
+      "cn": "audio/cn/s_000434.ogg"
+    },
+    "s_000435": {
+      "cn": "audio/cn/s_000435.ogg"
+    },
+    "s_000436": {
+      "cn": "audio/cn/s_000436.ogg"
+    },
+    "s_000437": {
+      "cn": "audio/cn/s_000437.ogg"
+    },
+    "s_000438": {
+      "cn": "audio/cn/s_000438.ogg"
+    },
+    "s_000439": {
+      "cn": "audio/cn/s_000439.ogg"
+    },
+    "s_000440": {
+      "cn": "audio/cn/s_000440.ogg"
+    },
+    "s_000441": {
+      "cn": "audio/cn/s_000441.ogg"
+    },
+    "s_000442": {
+      "cn": "audio/cn/s_000442.ogg"
+    },
+    "s_000443": {
+      "cn": "audio/cn/s_000443.ogg"
+    },
+    "s_000444": {
+      "cn": "audio/cn/s_000444.ogg"
+    },
+    "s_000445": {
+      "cn": "audio/cn/s_000445.ogg"
+    },
+    "s_000446": {
+      "cn": "audio/cn/s_000446.ogg"
+    },
+    "s_000447": {
+      "cn": "audio/cn/s_000447.ogg"
+    },
+    "s_000448": {
+      "cn": "audio/cn/s_000448.ogg"
+    },
+    "s_000449": {
+      "cn": "audio/cn/s_000449.ogg"
+    },
+    "s_000450": {
+      "cn": "audio/cn/s_000450.ogg"
+    },
+    "s_000451": {
+      "cn": "audio/cn/s_000451.ogg"
+    },
+    "s_000452": {
+      "cn": "audio/cn/s_000452.ogg"
+    },
+    "s_000453": {
+      "cn": "audio/cn/s_000453.ogg"
+    },
+    "s_000454": {
+      "cn": "audio/cn/s_000454.ogg"
+    },
+    "s_000455": {
+      "cn": "audio/cn/s_000455.ogg"
+    },
+    "s_000456": {
+      "cn": "audio/cn/s_000456.ogg"
+    },
+    "s_000457": {
+      "cn": "audio/cn/s_000457.ogg"
+    },
+    "s_000458": {
+      "cn": "audio/cn/s_000458.ogg"
+    },
+    "s_000459": {
+      "cn": "audio/cn/s_000459.ogg"
+    },
+    "s_000460": {
+      "cn": "audio/cn/s_000460.ogg"
+    },
+    "s_000461": {
+      "cn": "audio/cn/s_000461.ogg"
+    },
+    "s_000462": {
+      "cn": "audio/cn/s_000462.ogg"
+    },
+    "s_000463": {
+      "cn": "audio/cn/s_000463.ogg"
+    },
+    "s_000464": {
+      "cn": "audio/cn/s_000464.ogg"
+    },
+    "s_000465": {
+      "cn": "audio/cn/s_000465.ogg"
+    },
+    "s_000466": {
+      "cn": "audio/cn/s_000466.ogg"
+    },
+    "s_000467": {
+      "cn": "audio/cn/s_000467.ogg"
+    },
+    "s_000468": {
+      "cn": "audio/cn/s_000468.ogg"
+    },
+    "s_000469": {
+      "cn": "audio/cn/s_000469.ogg"
+    },
+    "s_000470": {
+      "cn": "audio/cn/s_000470.ogg"
+    },
+    "s_000471": {
+      "cn": "audio/cn/s_000471.ogg"
+    },
+    "s_000472": {
+      "cn": "audio/cn/s_000472.ogg"
+    },
+    "s_000473": {
+      "cn": "audio/cn/s_000473.ogg"
+    },
+    "s_000474": {
+      "cn": "audio/cn/s_000474.ogg"
+    },
+    "s_000475": {
+      "cn": "audio/cn/s_000475.ogg"
+    },
+    "s_000476": {
+      "cn": "audio/cn/s_000476.ogg"
+    },
+    "s_000477": {
+      "cn": "audio/cn/s_000477.ogg"
+    },
+    "s_000478": {
+      "cn": "audio/cn/s_000478.ogg"
+    },
+    "s_000479": {
+      "cn": "audio/cn/s_000479.ogg"
+    },
+    "s_000480": {
+      "cn": "audio/cn/s_000480.ogg"
+    },
+    "s_000481": {
+      "cn": "audio/cn/s_000481.ogg"
+    },
+    "s_000482": {
+      "cn": "audio/cn/s_000482.ogg"
+    },
+    "s_000483": {
+      "cn": "audio/cn/s_000483.ogg"
+    },
+    "s_000484": {
+      "cn": "audio/cn/s_000484.ogg"
+    },
+    "s_000485": {
+      "cn": "audio/cn/s_000485.ogg"
+    },
+    "s_000486": {
+      "cn": "audio/cn/s_000486.ogg"
+    },
+    "s_000487": {
+      "cn": "audio/cn/s_000487.ogg"
+    },
+    "s_000488": {
+      "cn": "audio/cn/s_000488.ogg"
+    },
+    "s_000489": {
+      "cn": "audio/cn/s_000489.ogg"
+    },
+    "s_000490": {
+      "cn": "audio/cn/s_000490.ogg"
+    },
+    "s_000491": {
+      "cn": "audio/cn/s_000491.ogg"
+    },
+    "s_000492": {
+      "cn": "audio/cn/s_000492.ogg"
+    },
+    "s_000493": {
+      "cn": "audio/cn/s_000493.ogg"
+    },
+    "s_000494": {
+      "cn": "audio/cn/s_000494.ogg"
+    },
+    "s_000495": {
+      "cn": "audio/cn/s_000495.ogg"
+    },
+    "s_000496": {
+      "cn": "audio/cn/s_000496.ogg"
+    },
+    "s_000497": {
+      "cn": "audio/cn/s_000497.ogg"
+    },
+    "s_000498": {
+      "cn": "audio/cn/s_000498.ogg"
+    },
+    "s_000499": {
+      "cn": "audio/cn/s_000499.ogg"
+    },
+    "s_000500": {
+      "cn": "audio/cn/s_000500.ogg"
+    },
+    "s_000501": {
+      "cn": "audio/cn/s_000501.ogg"
+    },
+    "s_000502": {
+      "cn": "audio/cn/s_000502.ogg"
+    },
+    "s_000503": {
+      "cn": "audio/cn/s_000503.ogg"
+    },
+    "s_000504": {
+      "cn": "audio/cn/s_000504.ogg"
+    },
+    "s_000505": {
+      "cn": "audio/cn/s_000505.ogg"
+    },
+    "s_000506": {
+      "cn": "audio/cn/s_000506.ogg"
+    },
+    "s_000507": {
+      "cn": "audio/cn/s_000507.ogg"
+    },
+    "s_000508": {
+      "cn": "audio/cn/s_000508.ogg"
+    },
+    "s_000509": {
+      "cn": "audio/cn/s_000509.ogg"
+    },
+    "s_000510": {
+      "cn": "audio/cn/s_000510.ogg"
+    },
+    "s_000511": {
+      "cn": "audio/cn/s_000511.ogg"
+    },
+    "s_000512": {
+      "cn": "audio/cn/s_000512.ogg"
+    },
+    "s_000513": {
+      "cn": "audio/cn/s_000513.ogg"
+    },
+    "s_000514": {
+      "cn": "audio/cn/s_000514.ogg"
+    },
+    "s_000515": {
+      "cn": "audio/cn/s_000515.ogg"
+    },
+    "s_000516": {
+      "cn": "audio/cn/s_000516.ogg"
+    },
+    "s_000517": {
+      "cn": "audio/cn/s_000517.ogg"
+    },
+    "s_000518": {
+      "cn": "audio/cn/s_000518.ogg"
+    },
+    "s_000519": {
+      "cn": "audio/cn/s_000519.ogg"
+    },
+    "s_000520": {
+      "cn": "audio/cn/s_000520.ogg"
+    },
+    "s_000521": {
+      "cn": "audio/cn/s_000521.ogg"
+    },
+    "s_000522": {
+      "cn": "audio/cn/s_000522.ogg"
+    },
+    "s_000523": {
+      "cn": "audio/cn/s_000523.ogg"
+    },
+    "s_000524": {
+      "cn": "audio/cn/s_000524.ogg"
+    },
+    "s_000525": {
+      "cn": "audio/cn/s_000525.ogg"
+    },
+    "s_000526": {
+      "cn": "audio/cn/s_000526.ogg"
+    },
+    "s_000527": {
+      "cn": "audio/cn/s_000527.ogg"
+    },
+    "s_000528": {
+      "cn": "audio/cn/s_000528.ogg"
+    },
+    "s_000529": {
+      "cn": "audio/cn/s_000529.ogg"
+    },
+    "s_000530": {
+      "cn": "audio/cn/s_000530.ogg"
+    },
+    "s_000531": {
+      "cn": "audio/cn/s_000531.ogg"
+    },
+    "s_000532": {
+      "cn": "audio/cn/s_000532.ogg"
+    },
+    "s_000533": {
+      "cn": "audio/cn/s_000533.ogg"
+    },
+    "s_000534": {
+      "cn": "audio/cn/s_000534.ogg"
+    },
+    "s_000535": {
+      "cn": "audio/cn/s_000535.ogg"
+    },
+    "s_000536": {
+      "cn": "audio/cn/s_000536.ogg"
+    },
+    "s_000537": {
+      "cn": "audio/cn/s_000537.ogg"
+    },
+    "s_000538": {
+      "cn": "audio/cn/s_000538.ogg"
+    },
+    "s_000539": {
+      "cn": "audio/cn/s_000539.ogg"
+    },
+    "s_000540": {
+      "cn": "audio/cn/s_000540.ogg"
+    },
+    "s_000541": {
+      "cn": "audio/cn/s_000541.ogg"
+    },
+    "s_000542": {
+      "cn": "audio/cn/s_000542.ogg"
+    },
+    "s_000543": {
+      "cn": "audio/cn/s_000543.ogg"
+    },
+    "s_000544": {
+      "cn": "audio/cn/s_000544.ogg"
+    },
+    "s_000545": {
+      "cn": "audio/cn/s_000545.ogg"
+    },
+    "s_000546": {
+      "cn": "audio/cn/s_000546.ogg"
+    },
+    "s_000547": {
+      "cn": "audio/cn/s_000547.ogg"
+    },
+    "s_000548": {
+      "cn": "audio/cn/s_000548.ogg"
+    },
+    "s_000549": {
+      "cn": "audio/cn/s_000549.ogg"
+    },
+    "s_000550": {
+      "cn": "audio/cn/s_000550.ogg"
+    },
+    "s_000551": {
+      "cn": "audio/cn/s_000551.ogg"
+    },
+    "s_000552": {
+      "cn": "audio/cn/s_000552.ogg"
+    },
+    "s_000553": {
+      "cn": "audio/cn/s_000553.ogg"
+    },
+    "s_000554": {
+      "cn": "audio/cn/s_000554.ogg"
+    },
+    "s_000555": {
+      "cn": "audio/cn/s_000555.ogg"
+    },
+    "s_000556": {
+      "cn": "audio/cn/s_000556.ogg"
+    },
+    "s_000557": {
+      "cn": "audio/cn/s_000557.ogg"
+    },
+    "s_000558": {
+      "cn": "audio/cn/s_000558.ogg"
+    },
+    "s_000559": {
+      "cn": "audio/cn/s_000559.ogg"
+    },
+    "s_000560": {
+      "cn": "audio/cn/s_000560.ogg"
+    },
+    "s_000561": {
+      "cn": "audio/cn/s_000561.ogg"
+    },
+    "s_000562": {
+      "cn": "audio/cn/s_000562.ogg"
+    },
+    "s_000563": {
+      "cn": "audio/cn/s_000563.ogg"
+    },
+    "s_000564": {
+      "cn": "audio/cn/s_000564.ogg"
+    },
+    "s_000565": {
+      "cn": "audio/cn/s_000565.ogg"
+    },
+    "s_000566": {
+      "cn": "audio/cn/s_000566.ogg"
+    },
+    "s_000567": {
+      "cn": "audio/cn/s_000567.ogg"
+    },
+    "s_000568": {
+      "cn": "audio/cn/s_000568.ogg"
+    },
+    "s_000569": {
+      "cn": "audio/cn/s_000569.ogg"
+    },
+    "s_000570": {
+      "cn": "audio/cn/s_000570.ogg"
+    },
+    "s_000571": {
+      "cn": "audio/cn/s_000571.ogg"
+    },
+    "s_000572": {
+      "cn": "audio/cn/s_000572.ogg"
+    },
+    "s_000573": {
+      "cn": "audio/cn/s_000573.ogg"
+    },
+    "s_000574": {
+      "cn": "audio/cn/s_000574.ogg"
+    },
+    "s_000575": {
+      "cn": "audio/cn/s_000575.ogg"
+    },
+    "s_000576": {
+      "cn": "audio/cn/s_000576.ogg"
+    },
+    "s_000577": {
+      "cn": "audio/cn/s_000577.ogg"
+    },
+    "s_000578": {
+      "cn": "audio/cn/s_000578.ogg"
+    },
+    "s_000579": {
+      "cn": "audio/cn/s_000579.ogg"
+    },
+    "s_000580": {
+      "cn": "audio/cn/s_000580.ogg"
+    },
+    "s_000581": {
+      "cn": "audio/cn/s_000581.ogg"
+    },
+    "s_000582": {
+      "cn": "audio/cn/s_000582.ogg"
+    },
+    "s_000583": {
+      "cn": "audio/cn/s_000583.ogg"
+    },
+    "s_000584": {
+      "cn": "audio/cn/s_000584.ogg"
+    },
+    "s_000585": {
+      "cn": "audio/cn/s_000585.ogg"
+    },
+    "s_000586": {
+      "cn": "audio/cn/s_000586.ogg"
+    },
+    "s_000587": {
+      "cn": "audio/cn/s_000587.ogg"
+    },
+    "s_000588": {
+      "cn": "audio/cn/s_000588.ogg"
+    },
+    "s_000589": {
+      "cn": "audio/cn/s_000589.ogg"
+    },
+    "s_000590": {
+      "cn": "audio/cn/s_000590.ogg"
+    },
+    "s_000591": {
+      "cn": "audio/cn/s_000591.ogg"
+    },
+    "s_000592": {
+      "cn": "audio/cn/s_000592.ogg"
+    },
+    "s_000593": {
+      "cn": "audio/cn/s_000593.ogg"
+    },
+    "s_000594": {
+      "cn": "audio/cn/s_000594.ogg"
+    },
+    "s_000595": {
+      "cn": "audio/cn/s_000595.ogg"
+    },
+    "s_000596": {
+      "cn": "audio/cn/s_000596.ogg"
+    },
+    "s_000597": {
+      "cn": "audio/cn/s_000597.ogg"
+    },
+    "s_000598": {
+      "cn": "audio/cn/s_000598.ogg"
+    },
+    "s_000599": {
+      "cn": "audio/cn/s_000599.ogg"
+    },
+    "s_000600": {
+      "cn": "audio/cn/s_000600.ogg"
+    },
+    "s_000601": {
+      "cn": "audio/cn/s_000601.ogg"
+    },
+    "s_000602": {
+      "cn": "audio/cn/s_000602.ogg"
+    },
+    "s_000603": {
+      "cn": "audio/cn/s_000603.ogg"
+    },
+    "s_000604": {
+      "cn": "audio/cn/s_000604.ogg"
+    },
+    "s_000605": {
+      "cn": "audio/cn/s_000605.ogg"
+    },
+    "s_000606": {
+      "cn": "audio/cn/s_000606.ogg"
+    },
+    "s_000607": {
+      "cn": "audio/cn/s_000607.ogg"
+    },
+    "s_000608": {
+      "cn": "audio/cn/s_000608.ogg"
+    },
+    "s_000609": {
+      "cn": "audio/cn/s_000609.ogg"
+    },
+    "s_000610": {
+      "cn": "audio/cn/s_000610.ogg"
+    },
+    "s_000611": {
+      "cn": "audio/cn/s_000611.ogg"
+    },
+    "s_000612": {
+      "cn": "audio/cn/s_000612.ogg"
+    },
+    "s_000613": {
+      "cn": "audio/cn/s_000613.ogg"
+    },
+    "s_000614": {
+      "cn": "audio/cn/s_000614.ogg"
+    },
+    "s_000615": {
+      "cn": "audio/cn/s_000615.ogg"
+    },
+    "s_000616": {
+      "cn": "audio/cn/s_000616.ogg"
+    },
+    "s_000617": {
+      "cn": "audio/cn/s_000617.ogg"
+    },
+    "s_000618": {
+      "cn": "audio/cn/s_000618.ogg"
+    },
+    "s_000619": {
+      "cn": "audio/cn/s_000619.ogg"
+    },
+    "s_000620": {
+      "cn": "audio/cn/s_000620.ogg"
+    },
+    "s_000621": {
+      "cn": "audio/cn/s_000621.ogg"
+    },
+    "s_000622": {
+      "cn": "audio/cn/s_000622.ogg"
+    },
+    "s_000623": {
+      "cn": "audio/cn/s_000623.ogg"
+    },
+    "s_000624": {
+      "cn": "audio/cn/s_000624.ogg"
+    },
+    "s_000625": {
+      "cn": "audio/cn/s_000625.ogg"
+    },
+    "s_000626": {
+      "cn": "audio/cn/s_000626.ogg"
+    },
+    "s_000627": {
+      "cn": "audio/cn/s_000627.ogg"
+    },
+    "s_000628": {
+      "cn": "audio/cn/s_000628.ogg"
+    },
+    "s_000629": {
+      "cn": "audio/cn/s_000629.ogg"
+    },
+    "s_000630": {
+      "cn": "audio/cn/s_000630.ogg"
+    },
+    "s_000631": {
+      "cn": "audio/cn/s_000631.ogg"
+    },
+    "s_000632": {
+      "cn": "audio/cn/s_000632.ogg"
+    },
+    "s_000633": {
+      "cn": "audio/cn/s_000633.ogg"
+    },
+    "s_000634": {
+      "cn": "audio/cn/s_000634.ogg"
+    },
+    "s_000635": {
+      "cn": "audio/cn/s_000635.ogg"
+    },
+    "s_000636": {
+      "cn": "audio/cn/s_000636.ogg"
+    },
+    "s_000637": {
+      "cn": "audio/cn/s_000637.ogg"
+    },
+    "s_000638": {
+      "cn": "audio/cn/s_000638.ogg"
+    },
+    "s_000639": {
+      "cn": "audio/cn/s_000639.ogg"
+    },
+    "s_000640": {
+      "cn": "audio/cn/s_000640.ogg"
+    },
+    "s_000641": {
+      "cn": "audio/cn/s_000641.ogg"
+    },
+    "s_000642": {
+      "cn": "audio/cn/s_000642.ogg"
+    },
+    "s_000643": {
+      "cn": "audio/cn/s_000643.ogg"
+    },
+    "s_000644": {
+      "cn": "audio/cn/s_000644.ogg"
+    },
+    "s_000645": {
+      "cn": "audio/cn/s_000645.ogg"
+    },
+    "s_000646": {
+      "cn": "audio/cn/s_000646.ogg"
+    },
+    "s_000647": {
+      "cn": "audio/cn/s_000647.ogg"
+    },
+    "s_000648": {
+      "cn": "audio/cn/s_000648.ogg"
+    },
+    "s_000649": {
+      "cn": "audio/cn/s_000649.ogg"
+    },
+    "s_000650": {
+      "cn": "audio/cn/s_000650.ogg"
+    },
+    "s_000651": {
+      "cn": "audio/cn/s_000651.ogg"
+    },
+    "s_000652": {
+      "cn": "audio/cn/s_000652.ogg"
+    },
+    "s_000653": {
+      "cn": "audio/cn/s_000653.ogg"
+    },
+    "s_000654": {
+      "cn": "audio/cn/s_000654.ogg"
+    },
+    "s_000655": {
+      "cn": "audio/cn/s_000655.ogg"
+    },
+    "s_000656": {
+      "cn": "audio/cn/s_000656.ogg"
+    },
+    "s_000657": {
+      "cn": "audio/cn/s_000657.ogg"
+    },
+    "s_000658": {
+      "cn": "audio/cn/s_000658.ogg"
+    },
+    "s_000659": {
+      "cn": "audio/cn/s_000659.ogg"
+    },
+    "s_000660": {
+      "cn": "audio/cn/s_000660.ogg"
+    },
+    "s_000661": {
+      "cn": "audio/cn/s_000661.ogg"
+    },
+    "s_000662": {
+      "cn": "audio/cn/s_000662.ogg"
+    },
+    "s_000663": {
+      "cn": "audio/cn/s_000663.ogg"
+    },
+    "s_000664": {
+      "cn": "audio/cn/s_000664.ogg"
+    },
+    "s_000665": {
+      "cn": "audio/cn/s_000665.ogg"
+    },
+    "s_000666": {
+      "cn": "audio/cn/s_000666.ogg"
+    },
+    "s_000667": {
+      "cn": "audio/cn/s_000667.ogg"
+    },
+    "s_000668": {
+      "cn": "audio/cn/s_000668.ogg"
+    },
+    "s_000669": {
+      "cn": "audio/cn/s_000669.ogg"
+    },
+    "s_000670": {
+      "cn": "audio/cn/s_000670.ogg"
+    },
+    "s_000671": {
+      "cn": "audio/cn/s_000671.ogg"
+    },
+    "s_000672": {
+      "cn": "audio/cn/s_000672.ogg"
+    },
+    "s_000673": {
+      "cn": "audio/cn/s_000673.ogg"
+    },
+    "s_000674": {
+      "cn": "audio/cn/s_000674.ogg"
+    },
+    "s_000675": {
+      "cn": "audio/cn/s_000675.ogg"
+    },
+    "s_000676": {
+      "cn": "audio/cn/s_000676.ogg"
+    },
+    "s_000677": {
+      "cn": "audio/cn/s_000677.ogg"
+    },
+    "s_000678": {
+      "cn": "audio/cn/s_000678.ogg"
+    },
+    "s_000679": {
+      "cn": "audio/cn/s_000679.ogg"
+    },
+    "s_000680": {
+      "cn": "audio/cn/s_000680.ogg"
+    },
+    "s_000681": {
+      "cn": "audio/cn/s_000681.ogg"
+    },
+    "s_000682": {
+      "cn": "audio/cn/s_000682.ogg"
+    },
+    "s_000683": {
+      "cn": "audio/cn/s_000683.ogg"
+    },
+    "s_000684": {
+      "cn": "audio/cn/s_000684.ogg"
+    },
+    "s_000685": {
+      "cn": "audio/cn/s_000685.ogg"
+    },
+    "s_000686": {
+      "cn": "audio/cn/s_000686.ogg"
+    },
+    "s_000687": {
+      "cn": "audio/cn/s_000687.ogg"
+    },
+    "s_000688": {
+      "cn": "audio/cn/s_000688.ogg"
+    },
+    "s_000689": {
+      "cn": "audio/cn/s_000689.ogg"
+    },
+    "s_000690": {
+      "cn": "audio/cn/s_000690.ogg"
+    },
+    "s_000691": {
+      "cn": "audio/cn/s_000691.ogg"
+    },
+    "s_000692": {
+      "cn": "audio/cn/s_000692.ogg"
+    },
+    "s_000693": {
+      "cn": "audio/cn/s_000693.ogg"
+    },
+    "s_000694": {
+      "cn": "audio/cn/s_000694.ogg"
+    },
+    "s_000695": {
+      "cn": "audio/cn/s_000695.ogg"
+    },
+    "s_000696": {
+      "cn": "audio/cn/s_000696.ogg"
+    },
+    "s_000697": {
+      "cn": "audio/cn/s_000697.ogg"
+    },
+    "s_000698": {
+      "cn": "audio/cn/s_000698.ogg"
+    },
+    "s_000699": {
+      "cn": "audio/cn/s_000699.ogg"
+    },
+    "s_000700": {
+      "cn": "audio/cn/s_000700.ogg"
+    },
+    "s_000701": {
+      "cn": "audio/cn/s_000701.ogg"
+    },
+    "s_000702": {
+      "cn": "audio/cn/s_000702.ogg"
+    },
+    "s_000703": {
+      "cn": "audio/cn/s_000703.ogg"
+    },
+    "s_000704": {
+      "cn": "audio/cn/s_000704.ogg"
+    },
+    "s_000705": {
+      "cn": "audio/cn/s_000705.ogg"
+    },
+    "s_000706": {
+      "cn": "audio/cn/s_000706.ogg"
+    },
+    "s_000707": {
+      "cn": "audio/cn/s_000707.ogg"
+    },
+    "s_000708": {
+      "cn": "audio/cn/s_000708.ogg"
+    },
+    "s_000709": {
+      "cn": "audio/cn/s_000709.ogg"
+    },
+    "s_000710": {
+      "cn": "audio/cn/s_000710.ogg"
+    },
+    "s_000711": {
+      "cn": "audio/cn/s_000711.ogg"
+    },
+    "s_000712": {
+      "cn": "audio/cn/s_000712.ogg"
+    },
+    "s_000713": {
+      "cn": "audio/cn/s_000713.ogg"
+    },
+    "s_000714": {
+      "cn": "audio/cn/s_000714.ogg"
+    },
+    "s_000715": {
+      "cn": "audio/cn/s_000715.ogg"
+    },
+    "s_000716": {
+      "cn": "audio/cn/s_000716.ogg"
+    },
+    "s_000717": {
+      "cn": "audio/cn/s_000717.ogg"
+    },
+    "s_000718": {
+      "cn": "audio/cn/s_000718.ogg"
+    },
+    "s_000719": {
+      "cn": "audio/cn/s_000719.ogg"
+    },
+    "s_000720": {
+      "cn": "audio/cn/s_000720.ogg"
+    },
+    "s_000721": {
+      "cn": "audio/cn/s_000721.ogg"
+    },
+    "s_000722": {
+      "cn": "audio/cn/s_000722.ogg"
+    },
+    "s_000723": {
+      "cn": "audio/cn/s_000723.ogg"
+    },
+    "s_000724": {
+      "cn": "audio/cn/s_000724.ogg"
+    },
+    "s_000725": {
+      "cn": "audio/cn/s_000725.ogg"
+    },
+    "s_000726": {
+      "cn": "audio/cn/s_000726.ogg"
+    },
+    "s_000727": {
+      "cn": "audio/cn/s_000727.ogg"
+    },
+    "s_000728": {
+      "cn": "audio/cn/s_000728.ogg"
+    },
+    "s_000729": {
+      "cn": "audio/cn/s_000729.ogg"
+    },
+    "s_000730": {
+      "cn": "audio/cn/s_000730.ogg"
+    },
+    "s_000731": {
+      "cn": "audio/cn/s_000731.ogg"
+    },
+    "s_000732": {
+      "cn": "audio/cn/s_000732.ogg"
+    },
+    "s_000733": {
+      "cn": "audio/cn/s_000733.ogg"
+    },
+    "s_000734": {
+      "cn": "audio/cn/s_000734.ogg"
+    },
+    "s_000735": {
+      "cn": "audio/cn/s_000735.ogg"
+    },
+    "s_000736": {
+      "cn": "audio/cn/s_000736.ogg"
+    },
+    "s_000737": {
+      "cn": "audio/cn/s_000737.ogg"
+    },
+    "s_000738": {
+      "cn": "audio/cn/s_000738.ogg"
+    },
+    "s_000739": {
+      "cn": "audio/cn/s_000739.ogg"
+    },
+    "s_000740": {
+      "cn": "audio/cn/s_000740.ogg"
+    },
+    "s_000741": {
+      "cn": "audio/cn/s_000741.ogg"
+    },
+    "s_000742": {
+      "cn": "audio/cn/s_000742.ogg"
+    },
+    "s_000743": {
+      "cn": "audio/cn/s_000743.ogg"
+    },
+    "s_000744": {
+      "cn": "audio/cn/s_000744.ogg"
+    },
+    "s_000745": {
+      "cn": "audio/cn/s_000745.ogg"
+    },
+    "s_000746": {
+      "cn": "audio/cn/s_000746.ogg"
+    },
+    "s_000747": {
+      "cn": "audio/cn/s_000747.ogg"
+    },
+    "s_000748": {
+      "cn": "audio/cn/s_000748.ogg"
+    },
+    "s_000749": {
+      "cn": "audio/cn/s_000749.ogg"
+    },
+    "s_000750": {
+      "cn": "audio/cn/s_000750.ogg"
+    },
+    "s_000751": {
+      "cn": "audio/cn/s_000751.ogg"
+    },
+    "s_000752": {
+      "cn": "audio/cn/s_000752.ogg"
+    },
+    "s_000753": {
+      "cn": "audio/cn/s_000753.ogg"
+    },
+    "s_000754": {
+      "cn": "audio/cn/s_000754.ogg"
+    },
+    "s_000755": {
+      "cn": "audio/cn/s_000755.ogg"
+    },
+    "s_000756": {
+      "cn": "audio/cn/s_000756.ogg"
+    },
+    "s_000757": {
+      "cn": "audio/cn/s_000757.ogg"
+    },
+    "s_000758": {
+      "cn": "audio/cn/s_000758.ogg"
+    },
+    "s_000759": {
+      "cn": "audio/cn/s_000759.ogg"
+    },
+    "s_000760": {
+      "cn": "audio/cn/s_000760.ogg"
+    },
+    "s_000761": {
+      "cn": "audio/cn/s_000761.ogg"
+    },
+    "s_000762": {
+      "cn": "audio/cn/s_000762.ogg"
+    },
+    "s_000763": {
+      "cn": "audio/cn/s_000763.ogg"
+    },
+    "s_000764": {
+      "cn": "audio/cn/s_000764.ogg"
+    },
+    "s_000765": {
+      "cn": "audio/cn/s_000765.ogg"
+    },
+    "s_000766": {
+      "cn": "audio/cn/s_000766.ogg"
+    },
+    "s_000767": {
+      "cn": "audio/cn/s_000767.ogg"
+    },
+    "s_000768": {
+      "cn": "audio/cn/s_000768.ogg"
+    },
+    "s_000769": {
+      "cn": "audio/cn/s_000769.ogg"
+    },
+    "s_000770": {
+      "cn": "audio/cn/s_000770.ogg"
+    },
+    "s_000771": {
+      "cn": "audio/cn/s_000771.ogg"
+    },
+    "s_000772": {
+      "cn": "audio/cn/s_000772.ogg"
+    },
+    "s_000773": {
+      "cn": "audio/cn/s_000773.ogg"
+    },
+    "s_000774": {
+      "cn": "audio/cn/s_000774.ogg"
+    },
+    "s_000775": {
+      "cn": "audio/cn/s_000775.ogg"
+    },
+    "s_000776": {
+      "cn": "audio/cn/s_000776.ogg"
+    },
+    "s_000777": {
+      "cn": "audio/cn/s_000777.ogg"
+    },
+    "s_000778": {
+      "cn": "audio/cn/s_000778.ogg"
+    },
+    "s_000779": {
+      "cn": "audio/cn/s_000779.ogg"
+    },
+    "s_000780": {
+      "cn": "audio/cn/s_000780.ogg"
+    },
+    "s_000781": {
+      "cn": "audio/cn/s_000781.ogg"
+    },
+    "s_000782": {
+      "cn": "audio/cn/s_000782.ogg"
+    },
+    "s_000783": {
+      "cn": "audio/cn/s_000783.ogg"
+    },
+    "s_000784": {
+      "cn": "audio/cn/s_000784.ogg"
+    },
+    "s_000785": {
+      "cn": "audio/cn/s_000785.ogg"
+    },
+    "s_000786": {
+      "cn": "audio/cn/s_000786.ogg"
+    },
+    "s_000787": {
+      "cn": "audio/cn/s_000787.ogg"
+    },
+    "s_000788": {
+      "cn": "audio/cn/s_000788.ogg"
+    },
+    "s_000789": {
+      "cn": "audio/cn/s_000789.ogg"
+    },
+    "s_000790": {
+      "cn": "audio/cn/s_000790.ogg"
+    },
+    "s_000791": {
+      "cn": "audio/cn/s_000791.ogg"
+    },
+    "s_000792": {
+      "cn": "audio/cn/s_000792.ogg"
+    },
+    "s_000793": {
+      "cn": "audio/cn/s_000793.ogg"
+    },
+    "s_000794": {
+      "cn": "audio/cn/s_000794.ogg"
+    },
+    "s_000795": {
+      "cn": "audio/cn/s_000795.ogg"
+    },
+    "s_000796": {
+      "cn": "audio/cn/s_000796.ogg"
+    },
+    "s_000797": {
+      "cn": "audio/cn/s_000797.ogg"
+    },
+    "s_000798": {
+      "cn": "audio/cn/s_000798.ogg"
+    },
+    "s_000799": {
+      "cn": "audio/cn/s_000799.ogg"
+    },
+    "s_000800": {
+      "cn": "audio/cn/s_000800.ogg"
+    },
+    "s_000801": {
+      "cn": "audio/cn/s_000801.ogg"
+    },
+    "s_000802": {
+      "cn": "audio/cn/s_000802.ogg"
+    },
+    "s_000803": {
+      "cn": "audio/cn/s_000803.ogg"
+    },
+    "s_000804": {
+      "cn": "audio/cn/s_000804.ogg"
+    },
+    "s_000805": {
+      "cn": "audio/cn/s_000805.ogg"
+    },
+    "s_000806": {
+      "cn": "audio/cn/s_000806.ogg"
+    },
+    "s_000807": {
+      "cn": "audio/cn/s_000807.ogg"
+    },
+    "s_000808": {
+      "cn": "audio/cn/s_000808.ogg"
+    },
+    "s_000809": {
+      "cn": "audio/cn/s_000809.ogg"
+    },
+    "s_000810": {
+      "cn": "audio/cn/s_000810.ogg"
+    },
+    "s_000811": {
+      "cn": "audio/cn/s_000811.ogg"
+    },
+    "s_000812": {
+      "cn": "audio/cn/s_000812.ogg"
+    },
+    "s_000813": {
+      "cn": "audio/cn/s_000813.ogg"
+    },
+    "s_000814": {
+      "cn": "audio/cn/s_000814.ogg"
+    },
+    "s_000815": {
+      "cn": "audio/cn/s_000815.ogg"
+    },
+    "s_000816": {
+      "cn": "audio/cn/s_000816.ogg"
+    },
+    "s_000817": {
+      "cn": "audio/cn/s_000817.ogg"
+    },
+    "s_000818": {
+      "cn": "audio/cn/s_000818.ogg"
+    },
+    "s_000819": {
+      "cn": "audio/cn/s_000819.ogg"
+    },
+    "s_000820": {
+      "cn": "audio/cn/s_000820.ogg"
+    },
+    "s_000821": {
+      "cn": "audio/cn/s_000821.ogg"
+    },
+    "s_000822": {
+      "cn": "audio/cn/s_000822.ogg"
+    },
+    "s_000823": {
+      "cn": "audio/cn/s_000823.ogg"
+    },
+    "s_000824": {
+      "cn": "audio/cn/s_000824.ogg"
+    },
+    "s_000825": {
+      "cn": "audio/cn/s_000825.ogg"
+    },
+    "s_000826": {
+      "cn": "audio/cn/s_000826.ogg"
+    },
+    "s_000827": {
+      "cn": "audio/cn/s_000827.ogg"
+    },
+    "s_000828": {
+      "cn": "audio/cn/s_000828.ogg"
+    },
+    "s_000829": {
+      "cn": "audio/cn/s_000829.ogg"
+    },
+    "s_000830": {
+      "cn": "audio/cn/s_000830.ogg"
+    },
+    "s_000831": {
+      "cn": "audio/cn/s_000831.ogg"
+    },
+    "s_000832": {
+      "cn": "audio/cn/s_000832.ogg"
+    },
+    "s_000833": {
+      "cn": "audio/cn/s_000833.ogg"
+    },
+    "s_000834": {
+      "cn": "audio/cn/s_000834.ogg"
+    },
+    "s_000835": {
+      "cn": "audio/cn/s_000835.ogg"
+    },
+    "s_000836": {
+      "cn": "audio/cn/s_000836.ogg"
+    },
+    "s_000837": {
+      "cn": "audio/cn/s_000837.ogg"
+    },
+    "s_000838": {
+      "cn": "audio/cn/s_000838.ogg"
+    },
+    "s_000839": {
+      "cn": "audio/cn/s_000839.ogg"
+    },
+    "s_000840": {
+      "cn": "audio/cn/s_000840.ogg"
+    },
+    "s_000841": {
+      "cn": "audio/cn/s_000841.ogg"
+    },
+    "s_000842": {
+      "cn": "audio/cn/s_000842.ogg"
+    },
+    "s_000843": {
+      "cn": "audio/cn/s_000843.ogg"
+    },
+    "s_000844": {
+      "cn": "audio/cn/s_000844.ogg"
+    },
+    "s_000845": {
+      "cn": "audio/cn/s_000845.ogg"
+    },
+    "s_000846": {
+      "cn": "audio/cn/s_000846.ogg"
+    },
+    "s_000847": {
+      "cn": "audio/cn/s_000847.ogg"
+    },
+    "s_000848": {
+      "cn": "audio/cn/s_000848.ogg"
+    },
+    "s_000849": {
+      "cn": "audio/cn/s_000849.ogg"
+    },
+    "s_000850": {
+      "cn": "audio/cn/s_000850.ogg"
+    },
+    "s_000851": {
+      "cn": "audio/cn/s_000851.ogg"
+    },
+    "s_000852": {
+      "cn": "audio/cn/s_000852.ogg"
+    },
+    "s_000853": {
+      "cn": "audio/cn/s_000853.ogg"
+    },
+    "s_000854": {
+      "cn": "audio/cn/s_000854.ogg"
+    },
+    "s_000855": {
+      "cn": "audio/cn/s_000855.ogg"
+    },
+    "s_000856": {
+      "cn": "audio/cn/s_000856.ogg"
+    },
+    "s_000857": {
+      "cn": "audio/cn/s_000857.ogg"
+    },
+    "s_000858": {
+      "cn": "audio/cn/s_000858.ogg"
+    },
+    "s_000859": {
+      "cn": "audio/cn/s_000859.ogg"
+    },
+    "s_000860": {
+      "cn": "audio/cn/s_000860.ogg"
+    },
+    "s_000861": {
+      "cn": "audio/cn/s_000861.ogg"
+    },
+    "s_000862": {
+      "cn": "audio/cn/s_000862.ogg"
+    },
+    "s_000863": {
+      "cn": "audio/cn/s_000863.ogg"
+    },
+    "s_000864": {
+      "cn": "audio/cn/s_000864.ogg"
+    },
+    "s_000865": {
+      "cn": "audio/cn/s_000865.ogg"
+    },
+    "s_000866": {
+      "cn": "audio/cn/s_000866.ogg"
+    },
+    "s_000867": {
+      "cn": "audio/cn/s_000867.ogg"
+    },
+    "s_000868": {
+      "cn": "audio/cn/s_000868.ogg"
+    },
+    "s_000869": {
+      "cn": "audio/cn/s_000869.ogg"
+    },
+    "s_000870": {
+      "cn": "audio/cn/s_000870.ogg"
+    },
+    "s_000871": {
+      "cn": "audio/cn/s_000871.ogg"
+    },
+    "s_000872": {
+      "cn": "audio/cn/s_000872.ogg"
+    },
+    "s_000873": {
+      "cn": "audio/cn/s_000873.ogg"
+    },
+    "s_000874": {
+      "cn": "audio/cn/s_000874.ogg"
+    },
+    "s_000875": {
+      "cn": "audio/cn/s_000875.ogg"
+    },
+    "s_000876": {
+      "cn": "audio/cn/s_000876.ogg"
+    },
+    "s_000877": {
+      "cn": "audio/cn/s_000877.ogg"
+    },
+    "s_000878": {
+      "cn": "audio/cn/s_000878.ogg"
+    },
+    "s_000879": {
+      "cn": "audio/cn/s_000879.ogg"
+    },
+    "s_000880": {
+      "cn": "audio/cn/s_000880.ogg"
+    },
+    "s_000881": {
+      "cn": "audio/cn/s_000881.ogg"
+    },
+    "s_000882": {
+      "cn": "audio/cn/s_000882.ogg"
+    },
+    "s_000883": {
+      "cn": "audio/cn/s_000883.ogg"
+    },
+    "s_000884": {
+      "cn": "audio/cn/s_000884.ogg"
+    },
+    "s_000885": {
+      "cn": "audio/cn/s_000885.ogg"
+    },
+    "s_000886": {
+      "cn": "audio/cn/s_000886.ogg"
+    },
+    "s_000887": {
+      "cn": "audio/cn/s_000887.ogg"
+    },
+    "s_000888": {
+      "cn": "audio/cn/s_000888.ogg"
+    },
+    "s_000889": {
+      "cn": "audio/cn/s_000889.ogg"
+    },
+    "s_000890": {
+      "cn": "audio/cn/s_000890.ogg"
+    },
+    "s_000891": {
+      "cn": "audio/cn/s_000891.ogg"
+    },
+    "s_000892": {
+      "cn": "audio/cn/s_000892.ogg"
+    },
+    "s_000893": {
+      "cn": "audio/cn/s_000893.ogg"
+    },
+    "s_000894": {
+      "cn": "audio/cn/s_000894.ogg"
+    },
+    "s_000895": {
+      "cn": "audio/cn/s_000895.ogg"
+    },
+    "s_000896": {
+      "cn": "audio/cn/s_000896.ogg"
+    },
+    "s_000897": {
+      "cn": "audio/cn/s_000897.ogg"
+    },
+    "s_000898": {
+      "cn": "audio/cn/s_000898.ogg"
+    },
+    "s_000899": {
+      "cn": "audio/cn/s_000899.ogg"
+    },
+    "s_000900": {
+      "cn": "audio/cn/s_000900.ogg"
+    },
+    "s_000901": {
+      "cn": "audio/cn/s_000901.ogg"
+    },
+    "s_000902": {
+      "cn": "audio/cn/s_000902.ogg"
+    },
+    "s_000903": {
+      "cn": "audio/cn/s_000903.ogg"
+    },
+    "s_000904": {
+      "cn": "audio/cn/s_000904.ogg"
+    },
+    "s_000905": {
+      "cn": "audio/cn/s_000905.ogg"
+    },
+    "s_000906": {
+      "cn": "audio/cn/s_000906.ogg"
+    },
+    "s_000907": {
+      "cn": "audio/cn/s_000907.ogg"
+    },
+    "s_000908": {
+      "cn": "audio/cn/s_000908.ogg"
+    },
+    "s_000909": {
+      "cn": "audio/cn/s_000909.ogg"
+    },
+    "s_000910": {
+      "cn": "audio/cn/s_000910.ogg"
+    },
+    "s_000911": {
+      "cn": "audio/cn/s_000911.ogg"
+    }
+  },
+  "syllables": [
+    "a1",
+    "a2",
+    "a3",
+    "a4",
+    "a5",
+    "ai1",
+    "ai2",
+    "ai3",
+    "ai4",
+    "ai5",
+    "an1",
+    "an2",
+    "an3",
+    "an4",
+    "an5",
+    "ang1",
+    "ang2",
+    "ang3",
+    "ang4",
+    "ang5",
+    "ao1",
+    "ao2",
+    "ao3",
+    "ao4",
+    "ao5",
+    "ba1",
+    "ba2",
+    "ba3",
+    "ba4",
+    "ba5",
+    "bai1",
+    "bai2",
+    "bai3",
+    "bai4",
+    "bai5",
+    "ban1",
+    "ban2",
+    "ban3",
+    "ban4",
+    "ban5",
+    "bang1",
+    "bang2",
+    "bang3",
+    "bang4",
+    "bang5",
+    "bao1",
+    "bao2",
+    "bao3",
+    "bao4",
+    "bao5",
+    "bei1",
+    "bei2",
+    "bei3",
+    "bei4",
+    "bei5",
+    "ben1",
+    "ben2",
+    "ben3",
+    "ben4",
+    "ben5",
+    "beng1",
+    "beng2",
+    "beng3",
+    "beng4",
+    "beng5",
+    "bi1",
+    "bi2",
+    "bi3",
+    "bi4",
+    "bi5",
+    "bian1",
+    "bian2",
+    "bian3",
+    "bian4",
+    "bian5",
+    "biao1",
+    "biao2",
+    "biao3",
+    "biao4",
+    "biao5",
+    "bie1",
+    "bie2",
+    "bie3",
+    "bie4",
+    "bie5",
+    "bin1",
+    "bin2",
+    "bin3",
+    "bin4",
+    "bin5",
+    "bing1",
+    "bing2",
+    "bing3",
+    "bing4",
+    "bing5",
+    "bo1",
+    "bo2",
+    "bo3",
+    "bo4",
+    "bu1",
+    "bu2",
+    "bu3",
+    "bu4",
+    "ca1",
+    "ca2",
+    "ca3",
+    "ca4",
+    "cai1",
+    "cai2",
+    "cai3",
+    "cai4",
+    "can1",
+    "can2",
+    "can3",
+    "can4",
+    "cang1",
+    "cang2",
+    "cang3",
+    "cang4",
+    "cao1",
+    "cao2",
+    "cao3",
+    "cao4",
+    "ce1",
+    "ce2",
+    "ce3",
+    "ce4",
+    "cei1",
+    "cei2",
+    "cei3",
+    "cei4",
+    "cen1",
+    "cen2",
+    "cen3",
+    "cen4",
+    "ceng1",
+    "ceng2",
+    "ceng3",
+    "ceng4",
+    "cha1",
+    "cha2",
+    "cha3",
+    "cha4",
+    "chai1",
+    "chai2",
+    "chai3",
+    "chai4",
+    "chan1",
+    "chan2",
+    "chan3",
+    "chan4",
+    "chang1",
+    "chang2",
+    "chang3",
+    "chang4",
+    "chao1",
+    "chao2",
+    "chao3",
+    "chao4",
+    "che1",
+    "che2",
+    "che3",
+    "che4",
+    "chen1",
+    "chen2",
+    "chen3",
+    "chen4",
+    "cheng1",
+    "cheng2",
+    "cheng3",
+    "cheng4",
+    "chi1",
+    "chi2",
+    "chi3",
+    "chi4",
+    "chong1",
+    "chong2",
+    "chong3",
+    "chong4",
+    "chou1",
+    "chou2",
+    "chou3",
+    "chou4",
+    "chu1",
+    "chu2",
+    "chu3",
+    "chu4",
+    "chua1",
+    "chua2",
+    "chua3",
+    "chua4",
+    "chuai1",
+    "chuai2",
+    "chuai3",
+    "chuai4",
+    "chuan1",
+    "chuan2",
+    "chuan3",
+    "chuan4",
+    "chuang1",
+    "chuang2",
+    "chuang3",
+    "chuang4",
+    "chui1",
+    "chui2",
+    "chui3",
+    "chui4",
+    "chun1",
+    "chun2",
+    "chun3",
+    "chun4",
+    "chuo1",
+    "chuo2",
+    "chuo3",
+    "chuo4",
+    "ci1",
+    "ci2",
+    "ci3",
+    "ci4",
+    "cong1",
+    "cong2",
+    "cong3",
+    "cong4",
+    "cou1",
+    "cou2",
+    "cou3",
+    "cou4",
+    "cu1",
+    "cu2",
+    "cu3",
+    "cu4",
+    "cuan1",
+    "cuan2",
+    "cuan3",
+    "cuan4",
+    "cui1",
+    "cui2",
+    "cui3",
+    "cui4",
+    "cun1",
+    "cun2",
+    "cun3",
+    "cun4",
+    "cuo1",
+    "cuo2",
+    "cuo3",
+    "cuo4",
+    "da1",
+    "da2",
+    "da3",
+    "da4",
+    "dai1",
+    "dai2",
+    "dai3",
+    "dai4",
+    "dan1",
+    "dan2",
+    "dan3",
+    "dan4",
+    "dang1",
+    "dang2",
+    "dang3",
+    "dang4",
+    "dao1",
+    "dao2",
+    "dao3",
+    "dao4",
+    "de1",
+    "de2",
+    "de3",
+    "de4",
+    "dei1",
+    "dei2",
+    "dei3",
+    "dei4",
+    "den1",
+    "den2",
+    "den3",
+    "den4",
+    "deng1",
+    "deng2",
+    "deng3",
+    "deng4",
+    "di1",
+    "di2",
+    "di3",
+    "di4",
+    "dia1",
+    "dia2",
+    "dia3",
+    "dia4",
+    "dian1",
+    "dian2",
+    "dian3",
+    "dian4",
+    "diao1",
+    "diao2",
+    "diao3",
+    "diao4",
+    "die1",
+    "die2",
+    "die3",
+    "die4",
+    "ding1",
+    "ding2",
+    "ding3",
+    "ding4",
+    "diu1",
+    "diu2",
+    "diu3",
+    "diu4",
+    "dong1",
+    "dong2",
+    "dong3",
+    "dong4",
+    "dou1",
+    "dou2",
+    "dou3",
+    "dou4",
+    "du1",
+    "du2",
+    "du3",
+    "du4",
+    "duan1",
+    "duan2",
+    "duan3",
+    "duan4",
+    "dui1",
+    "dui2",
+    "dui3",
+    "dui4",
+    "dun1",
+    "dun2",
+    "dun3",
+    "dun4",
+    "duo1",
+    "duo2",
+    "duo3",
+    "duo4",
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "ei1",
+    "ei2",
+    "ei3",
+    "ei4",
+    "en1",
+    "en2",
+    "en3",
+    "en4",
+    "eng1",
+    "eng2",
+    "eng3",
+    "eng4",
+    "er1",
+    "er2",
+    "er3",
+    "er4",
+    "fa1",
+    "fa2",
+    "fa3",
+    "fa4",
+    "fan1",
+    "fan2",
+    "fan3",
+    "fan4",
+    "fang1",
+    "fang2",
+    "fang3",
+    "fang4",
+    "fe1",
+    "fe2",
+    "fe3",
+    "fe4",
+    "fei1",
+    "fei2",
+    "fei3",
+    "fei4",
+    "fen1",
+    "fen2",
+    "fen3",
+    "fen4",
+    "feng1",
+    "feng2",
+    "feng3",
+    "feng4",
+    "fiao1",
+    "fiao2",
+    "fiao3",
+    "fiao4",
+    "fo1",
+    "fo2",
+    "fo3",
+    "fo4",
+    "fou1",
+    "fou2",
+    "fou3",
+    "fou4",
+    "fu1",
+    "fu2",
+    "fu3",
+    "fu4",
+    "ga1",
+    "ga2",
+    "ga3",
+    "ga4",
+    "gai1",
+    "gai2",
+    "gai3",
+    "gai4",
+    "gan1",
+    "gan2",
+    "gan3",
+    "gan4",
+    "gang1",
+    "gang2",
+    "gang3",
+    "gang4",
+    "gao1",
+    "gao2",
+    "gao3",
+    "gao4",
+    "ge1",
+    "ge2",
+    "ge3",
+    "ge4",
+    "gei1",
+    "gei2",
+    "gei3",
+    "gei4",
+    "gen1",
+    "gen2",
+    "gen3",
+    "gen4",
+    "geng1",
+    "geng2",
+    "geng3",
+    "geng4",
+    "gong1",
+    "gong2",
+    "gong3",
+    "gong4",
+    "gou1",
+    "gou2",
+    "gou3",
+    "gou4",
+    "gu1",
+    "gu2",
+    "gu3",
+    "gu4",
+    "gua1",
+    "gua2",
+    "gua3",
+    "gua4",
+    "guai1",
+    "guai2",
+    "guai3",
+    "guai4",
+    "guan1",
+    "guan2",
+    "guan3",
+    "guan4",
+    "guang1",
+    "guang2",
+    "guang3",
+    "guang4",
+    "gui1",
+    "gui2",
+    "gui3",
+    "gui4",
+    "gun1",
+    "gun2",
+    "gun3",
+    "gun4",
+    "guo1",
+    "guo2",
+    "guo3",
+    "guo4",
+    "ha1",
+    "ha2",
+    "ha3",
+    "ha4",
+    "hai1",
+    "hai2",
+    "hai3",
+    "hai4",
+    "han1",
+    "han2",
+    "han3",
+    "han4",
+    "hang1",
+    "hang2",
+    "hang3",
+    "hang4",
+    "hao1",
+    "hao2",
+    "hao3",
+    "hao4",
+    "he1",
+    "he2",
+    "he3",
+    "he4",
+    "hei1",
+    "hei2",
+    "hei3",
+    "hei4",
+    "hen1",
+    "hen2",
+    "hen3",
+    "hen4",
+    "heng1",
+    "heng2",
+    "heng3",
+    "heng4",
+    "hong1",
+    "hong2",
+    "hong3",
+    "hong4",
+    "hou1",
+    "hou2",
+    "hou3",
+    "hou4",
+    "hu1",
+    "hu2",
+    "hu3",
+    "hu4",
+    "hua1",
+    "hua2",
+    "hua3",
+    "hua4",
+    "huai1",
+    "huai2",
+    "huai3",
+    "huai4",
+    "huan1",
+    "huan2",
+    "huan3",
+    "huan4",
+    "huang1",
+    "huang2",
+    "huang3",
+    "huang4",
+    "hui1",
+    "hui2",
+    "hui3",
+    "hui4",
+    "hun1",
+    "hun2",
+    "hun3",
+    "hun4",
+    "huo1",
+    "huo2",
+    "huo3",
+    "huo4",
+    "ji1",
+    "ji2",
+    "ji3",
+    "ji4",
+    "jia1",
+    "jia2",
+    "jia3",
+    "jia4",
+    "jian1",
+    "jian2",
+    "jian3",
+    "jian4",
+    "jiang1",
+    "jiang2",
+    "jiang3",
+    "jiang4",
+    "jiao1",
+    "jiao2",
+    "jiao3",
+    "jiao4",
+    "jie1",
+    "jie2",
+    "jie3",
+    "jie4",
+    "jin1",
+    "jin2",
+    "jin3",
+    "jin4",
+    "jing1",
+    "jing2",
+    "jing3",
+    "jing4",
+    "jiong1",
+    "jiong2",
+    "jiong3",
+    "jiong4",
+    "jiu1",
+    "jiu2",
+    "jiu3",
+    "jiu4",
+    "ju1",
+    "ju2",
+    "ju3",
+    "juan1",
+    "juan2",
+    "juan3",
+    "juan4",
+    "jue1",
+    "jue2",
+    "jue3",
+    "jue4",
+    "jun1",
+    "jun2",
+    "jun3",
+    "jun4",
+    "jv4",
+    "ka1",
+    "ka2",
+    "ka3",
+    "ka4",
+    "kai1",
+    "kai2",
+    "kai3",
+    "kai4",
+    "kan1",
+    "kan2",
+    "kan3",
+    "kan4",
+    "kang1",
+    "kang2",
+    "kang3",
+    "kang4",
+    "kao1",
+    "kao2",
+    "kao3",
+    "kao4",
+    "ke1",
+    "ke2",
+    "ke3",
+    "ke4",
+    "kei1",
+    "kei2",
+    "kei3",
+    "kei4",
+    "ken1",
+    "ken2",
+    "ken3",
+    "ken4",
+    "keng1",
+    "keng2",
+    "keng3",
+    "keng4",
+    "kong1",
+    "kong2",
+    "kong3",
+    "kong4",
+    "kou1",
+    "kou2",
+    "kou3",
+    "kou4",
+    "ku1",
+    "ku2",
+    "ku3",
+    "ku4",
+    "kua1",
+    "kua2",
+    "kua3",
+    "kua4",
+    "kuai1",
+    "kuai2",
+    "kuai3",
+    "kuai4",
+    "kuan1",
+    "kuan2",
+    "kuan3",
+    "kuan4",
+    "kuang1",
+    "kuang2",
+    "kuang3",
+    "kuang4",
+    "kui1",
+    "kui2",
+    "kui3",
+    "kui4",
+    "kun1",
+    "kun2",
+    "kun3",
+    "kun4",
+    "kuo1",
+    "kuo2",
+    "kuo3",
+    "kuo4",
+    "la1",
+    "la2",
+    "la3",
+    "la4",
+    "lai1",
+    "lai2",
+    "lai3",
+    "lai4",
+    "lan1",
+    "lan2",
+    "lan3",
+    "lan4",
+    "lang1",
+    "lang2",
+    "lang3",
+    "lang4",
+    "lao1",
+    "lao2",
+    "lao3",
+    "lao4",
+    "le1",
+    "le2",
+    "le3",
+    "le4",
+    "lei1",
+    "lei2",
+    "lei3",
+    "lei4",
+    "leng1",
+    "leng2",
+    "leng3",
+    "leng4",
+    "li1",
+    "li2",
+    "li3",
+    "li4",
+    "lia1",
+    "lia2",
+    "lia3",
+    "lia4",
+    "lian1",
+    "lian2",
+    "lian3",
+    "lian4",
+    "liang1",
+    "liang2",
+    "liang3",
+    "liang4",
+    "liao1",
+    "liao2",
+    "liao3",
+    "liao4",
+    "lie1",
+    "lie2",
+    "lie3",
+    "lie4",
+    "lin1",
+    "lin2",
+    "lin3",
+    "lin4",
+    "ling1",
+    "ling2",
+    "ling3",
+    "ling4",
+    "liu1",
+    "liu2",
+    "liu3",
+    "liu4",
+    "lo1",
+    "lo2",
+    "lo3",
+    "lo4",
+    "long1",
+    "long2",
+    "long3",
+    "long4",
+    "lou1",
+    "lou2",
+    "lou3",
+    "lou4",
+    "lu1",
+    "lu2",
+    "lu3",
+    "lu4",
+    "luan1",
+    "luan2",
+    "luan3",
+    "luan4",
+    "lun1",
+    "lun2",
+    "lun3",
+    "lun4",
+    "luo1",
+    "luo2",
+    "luo3",
+    "luo4",
+    "lv1",
+    "lv2",
+    "lv3",
+    "lv4",
+    "lve1",
+    "lve2",
+    "lve3",
+    "lve4",
+    "ma1",
+    "ma2",
+    "ma3",
+    "ma4",
+    "mai1",
+    "mai2",
+    "mai3",
+    "mai4",
+    "man1",
+    "man2",
+    "man3",
+    "man4",
+    "mang1",
+    "mang2",
+    "mang3",
+    "mang4",
+    "mao1",
+    "mao2",
+    "mao3",
+    "mao4",
+    "me1",
+    "me2",
+    "me3",
+    "me4",
+    "mei1",
+    "mei2",
+    "mei3",
+    "mei4",
+    "men1",
+    "men2",
+    "men3",
+    "men4",
+    "meng1",
+    "meng2",
+    "meng3",
+    "meng4",
+    "mi1",
+    "mi2",
+    "mi3",
+    "mi4",
+    "mian1",
+    "mian2",
+    "mian3",
+    "mian4",
+    "miao1",
+    "miao2",
+    "miao3",
+    "miao4",
+    "mie1",
+    "mie2",
+    "mie3",
+    "mie4",
+    "min1",
+    "min2",
+    "min3",
+    "min4",
+    "ming1",
+    "ming2",
+    "ming3",
+    "ming4",
+    "miu1",
+    "miu2",
+    "miu3",
+    "miu4",
+    "mo1",
+    "mo2",
+    "mo3",
+    "mo4",
+    "mou1",
+    "mou2",
+    "mou3",
+    "mou4",
+    "mu1",
+    "mu2",
+    "mu3",
+    "mu4",
+    "na1",
+    "na2",
+    "na3",
+    "na4",
+    "nai1",
+    "nai2",
+    "nai3",
+    "nai4",
+    "nan1",
+    "nan2",
+    "nan3",
+    "nan4",
+    "nang1",
+    "nang2",
+    "nang3",
+    "nang4",
+    "nao1",
+    "nao2",
+    "nao3",
+    "nao4",
+    "ne1",
+    "ne2",
+    "ne3",
+    "ne4",
+    "nei1",
+    "nei2",
+    "nei3",
+    "nei4",
+    "nen1",
+    "nen2",
+    "nen3",
+    "nen4",
+    "neng1",
+    "neng2",
+    "neng3",
+    "neng4",
+    "ni1",
+    "ni2",
+    "ni3",
+    "ni4",
+    "nian1",
+    "nian2",
+    "nian3",
+    "nian4",
+    "niang1",
+    "niang2",
+    "niang3",
+    "niang4",
+    "niao1",
+    "niao2",
+    "niao3",
+    "niao4",
+    "nie1",
+    "nie2",
+    "nie3",
+    "nie4",
+    "nin1",
+    "nin2",
+    "nin3",
+    "nin4",
+    "ning1",
+    "ning2",
+    "ning3",
+    "ning4",
+    "niu1",
+    "niu2",
+    "niu3",
+    "niu4",
+    "nong1",
+    "nong2",
+    "nong3",
+    "nong4",
+    "nou1",
+    "nou2",
+    "nou3",
+    "nou4",
+    "nu1",
+    "nu2",
+    "nu3",
+    "nu4",
+    "nuan1",
+    "nuan2",
+    "nuan3",
+    "nuan4",
+    "nun1",
+    "nun2",
+    "nun3",
+    "nun4",
+    "nuo1",
+    "nuo2",
+    "nuo3",
+    "nuo4",
+    "nv1",
+    "nv2",
+    "nv3",
+    "nv4",
+    "nve1",
+    "nve2",
+    "nve3",
+    "nve4",
+    "o1",
+    "o2",
+    "o3",
+    "o4",
+    "ou1",
+    "ou2",
+    "ou3",
+    "ou4",
+    "pa1",
+    "pa2",
+    "pa3",
+    "pa4",
+    "pai1",
+    "pai2",
+    "pai3",
+    "pai4",
+    "pan1",
+    "pan2",
+    "pan3",
+    "pan4",
+    "pang1",
+    "pang2",
+    "pang3",
+    "pang4",
+    "pao1",
+    "pao2",
+    "pao3",
+    "pao4",
+    "pei1",
+    "pei2",
+    "pei3",
+    "pei4",
+    "pen1",
+    "pen2",
+    "pen3",
+    "pen4",
+    "peng1",
+    "peng2",
+    "peng3",
+    "peng4",
+    "pi1",
+    "pi2",
+    "pi3",
+    "pi4",
+    "pian1",
+    "pian2",
+    "pian3",
+    "pian4",
+    "piao1",
+    "piao2",
+    "piao3",
+    "piao4",
+    "pie1",
+    "pie2",
+    "pie3",
+    "pie4",
+    "pin1",
+    "pin2",
+    "pin3",
+    "pin4",
+    "ping1",
+    "ping2",
+    "ping3",
+    "ping4",
+    "po1",
+    "po2",
+    "po3",
+    "po4",
+    "pou1",
+    "pou2",
+    "pou3",
+    "pou4",
+    "pu1",
+    "pu2",
+    "pu3",
+    "pu4",
+    "qi1",
+    "qi2",
+    "qi3",
+    "qi4",
+    "qia1",
+    "qia2",
+    "qia3",
+    "qia4",
+    "qian1",
+    "qian2",
+    "qian3",
+    "qian4",
+    "qiang1",
+    "qiang2",
+    "qiang3",
+    "qiang4",
+    "qiao1",
+    "qiao2",
+    "qiao3",
+    "qiao4",
+    "qie1",
+    "qie2",
+    "qie3",
+    "qie4",
+    "qin1",
+    "qin2",
+    "qin3",
+    "qin4",
+    "qing1",
+    "qing2",
+    "qing3",
+    "qing4",
+    "qiong1",
+    "qiong2",
+    "qiong3",
+    "qiong4",
+    "qiu1",
+    "qiu2",
+    "qiu3",
+    "qiu4",
+    "qu1",
+    "qu2",
+    "qu3",
+    "qu4",
+    "quan1",
+    "quan2",
+    "quan3",
+    "quan4",
+    "que1",
+    "que2",
+    "que3",
+    "que4",
+    "qun1",
+    "qun2",
+    "qun3",
+    "qun4",
+    "ran1",
+    "ran2",
+    "ran3",
+    "ran4",
+    "rang1",
+    "rang2",
+    "rang3",
+    "rang4",
+    "rao1",
+    "rao2",
+    "rao3",
+    "rao4",
+    "re1",
+    "re2",
+    "re3",
+    "re4",
+    "ren1",
+    "ren2",
+    "ren3",
+    "ren4",
+    "reng1",
+    "reng2",
+    "reng3",
+    "reng4",
+    "ri1",
+    "ri2",
+    "ri3",
+    "ri4",
+    "rong1",
+    "rong2",
+    "rong3",
+    "rong4",
+    "rou1",
+    "rou2",
+    "rou3",
+    "rou4",
+    "ru1",
+    "ru2",
+    "ru3",
+    "ru4",
+    "rua1",
+    "rua2",
+    "rua3",
+    "rua4",
+    "ruan1",
+    "ruan2",
+    "ruan3",
+    "ruan4",
+    "rui1",
+    "rui2",
+    "rui3",
+    "rui4",
+    "run1",
+    "run2",
+    "run3",
+    "run4",
+    "ruo1",
+    "ruo2",
+    "ruo3",
+    "ruo4",
+    "sa1",
+    "sa2",
+    "sa3",
+    "sa4",
+    "sai1",
+    "sai2",
+    "sai3",
+    "sai4",
+    "san1",
+    "san2",
+    "san3",
+    "san4",
+    "sang1",
+    "sang2",
+    "sang3",
+    "sang4",
+    "sao1",
+    "sao2",
+    "sao3",
+    "sao4",
+    "se1",
+    "se2",
+    "se3",
+    "se4",
+    "sen1",
+    "sen2",
+    "sen3",
+    "sen4",
+    "seng1",
+    "seng2",
+    "seng3",
+    "seng4",
+    "sha1",
+    "sha2",
+    "sha3",
+    "sha4",
+    "shai1",
+    "shai2",
+    "shai3",
+    "shai4",
+    "shan1",
+    "shan2",
+    "shan3",
+    "shan4",
+    "shang1",
+    "shang2",
+    "shang3",
+    "shang4",
+    "shao1",
+    "shao2",
+    "shao3",
+    "shao4",
+    "she1",
+    "she2",
+    "she3",
+    "she4",
+    "shei1",
+    "shei2",
+    "shei3",
+    "shei4",
+    "shen1",
+    "shen2",
+    "shen3",
+    "shen4",
+    "sheng1",
+    "sheng2",
+    "sheng3",
+    "sheng4",
+    "shi1",
+    "shi2",
+    "shi3",
+    "shi4",
+    "shou1",
+    "shou2",
+    "shou3",
+    "shou4",
+    "shu1",
+    "shu2",
+    "shu3",
+    "shu4",
+    "shua1",
+    "shua2",
+    "shua3",
+    "shua4",
+    "shuai1",
+    "shuai2",
+    "shuai3",
+    "shuai4",
+    "shuan1",
+    "shuan2",
+    "shuan3",
+    "shuan4",
+    "shuang1",
+    "shuang2",
+    "shuang3",
+    "shuang4",
+    "shui1",
+    "shui2",
+    "shui3",
+    "shui4",
+    "shun1",
+    "shun2",
+    "shun3",
+    "shun4",
+    "shuo1",
+    "shuo2",
+    "shuo3",
+    "shuo4",
+    "si1",
+    "si2",
+    "si3",
+    "si4",
+    "song1",
+    "song2",
+    "song3",
+    "song4",
+    "sou1",
+    "sou2",
+    "sou3",
+    "sou4",
+    "su1",
+    "su2",
+    "su3",
+    "su4",
+    "suan1",
+    "suan2",
+    "suan3",
+    "suan4",
+    "sui1",
+    "sui2",
+    "sui3",
+    "sui4",
+    "sun1",
+    "sun2",
+    "sun3",
+    "sun4",
+    "suo1",
+    "suo2",
+    "suo3",
+    "suo4",
+    "ta1",
+    "ta2",
+    "ta3",
+    "ta4",
+    "tai1",
+    "tai2",
+    "tai3",
+    "tai4",
+    "tan1",
+    "tan2",
+    "tan3",
+    "tan4",
+    "tang1",
+    "tang2",
+    "tang3",
+    "tang4",
+    "tao1",
+    "tao2",
+    "tao3",
+    "tao4",
+    "te1",
+    "te2",
+    "te3",
+    "te4",
+    "tei1",
+    "tei2",
+    "tei3",
+    "tei4",
+    "teng1",
+    "teng2",
+    "teng3",
+    "teng4",
+    "ti1",
+    "ti2",
+    "ti3",
+    "ti4",
+    "tian1",
+    "tian2",
+    "tian3",
+    "tian4",
+    "tiao1",
+    "tiao2",
+    "tiao3",
+    "tiao4",
+    "tie1",
+    "tie2",
+    "tie3",
+    "tie4",
+    "ting1",
+    "ting2",
+    "ting3",
+    "ting4",
+    "tong1",
+    "tong2",
+    "tong3",
+    "tong4",
+    "tou1",
+    "tou2",
+    "tou3",
+    "tou4",
+    "tu1",
+    "tu2",
+    "tu3",
+    "tu4",
+    "tuan1",
+    "tuan2",
+    "tuan3",
+    "tuan4",
+    "tui1",
+    "tui2",
+    "tui3",
+    "tui4",
+    "tun1",
+    "tun2",
+    "tun3",
+    "tun4",
+    "tuo1",
+    "tuo2",
+    "tuo3",
+    "tuo4",
+    "wa1",
+    "wa2",
+    "wa3",
+    "wa4",
+    "wai1",
+    "wai2",
+    "wai3",
+    "wai4",
+    "wan1",
+    "wan2",
+    "wan3",
+    "wan4",
+    "wang1",
+    "wang2",
+    "wang3",
+    "wang4",
+    "wei1",
+    "wei2",
+    "wei3",
+    "wei4",
+    "wen1",
+    "wen2",
+    "wen3",
+    "wen4",
+    "weng1",
+    "weng2",
+    "weng3",
+    "weng4",
+    "wo1",
+    "wo2",
+    "wo3",
+    "wo4",
+    "wu1",
+    "wu2",
+    "wu3",
+    "wu4",
+    "xi1",
+    "xi2",
+    "xi3",
+    "xi4",
+    "xia1",
+    "xia2",
+    "xia3",
+    "xia4",
+    "xian1",
+    "xian2",
+    "xian3",
+    "xian4",
+    "xiang1",
+    "xiang2",
+    "xiang3",
+    "xiang4",
+    "xiao1",
+    "xiao2",
+    "xiao3",
+    "xiao4",
+    "xie1",
+    "xie2",
+    "xie3",
+    "xie4",
+    "xin1",
+    "xin2",
+    "xin3",
+    "xin4",
+    "xing1",
+    "xing2",
+    "xing3",
+    "xing4",
+    "xiong1",
+    "xiong2",
+    "xiong3",
+    "xiong4",
+    "xiu1",
+    "xiu2",
+    "xiu3",
+    "xiu4",
+    "xu1",
+    "xu2",
+    "xu3",
+    "xu4",
+    "xuan1",
+    "xuan2",
+    "xuan3",
+    "xuan4",
+    "xue1",
+    "xue2",
+    "xue3",
+    "xue4",
+    "xun1",
+    "xun2",
+    "xun3",
+    "xun4",
+    "ya1",
+    "ya2",
+    "ya3",
+    "ya4",
+    "yai1",
+    "yai2",
+    "yai3",
+    "yai4",
+    "yan1",
+    "yan2",
+    "yan3",
+    "yan4",
+    "yang1",
+    "yang2",
+    "yang3",
+    "yang4",
+    "yao1",
+    "yao2",
+    "yao3",
+    "yao4",
+    "ye1",
+    "ye2",
+    "ye3",
+    "ye4",
+    "yi1",
+    "yi2",
+    "yi3",
+    "yi4",
+    "yin1",
+    "yin2",
+    "yin3",
+    "yin4",
+    "ying1",
+    "ying2",
+    "ying3",
+    "ying4",
+    "yong1",
+    "yong2",
+    "yong3",
+    "yong4",
+    "you1",
+    "you2",
+    "you3",
+    "you4",
+    "yu1",
+    "yu2",
+    "yu3",
+    "yu4",
+    "yuan1",
+    "yuan2",
+    "yuan3",
+    "yuan4",
+    "yue1",
+    "yue2",
+    "yue3",
+    "yue4",
+    "yun1",
+    "yun2",
+    "yun3",
+    "yun4",
+    "za1",
+    "za2",
+    "za3",
+    "za4",
+    "zai1",
+    "zai2",
+    "zai3",
+    "zai4",
+    "zan1",
+    "zan2",
+    "zan3",
+    "zan4",
+    "zang1",
+    "zang2",
+    "zang3",
+    "zang4",
+    "zao1",
+    "zao2",
+    "zao3",
+    "zao4",
+    "ze1",
+    "ze2",
+    "ze3",
+    "ze4",
+    "zei1",
+    "zei2",
+    "zei3",
+    "zei4",
+    "zen1",
+    "zen2",
+    "zen3",
+    "zen4",
+    "zeng1",
+    "zeng2",
+    "zeng3",
+    "zeng4",
+    "zha1",
+    "zha2",
+    "zha3",
+    "zha4",
+    "zhai1",
+    "zhai2",
+    "zhai3",
+    "zhai4",
+    "zhan1",
+    "zhan2",
+    "zhan3",
+    "zhan4",
+    "zhang1",
+    "zhang2",
+    "zhang3",
+    "zhang4",
+    "zhao1",
+    "zhao2",
+    "zhao3",
+    "zhao4",
+    "zhe1",
+    "zhe2",
+    "zhe3",
+    "zhe4",
+    "zhei1",
+    "zhei2",
+    "zhei3",
+    "zhei4",
+    "zhen1",
+    "zhen2",
+    "zhen3",
+    "zhen4",
+    "zheng1",
+    "zheng2",
+    "zheng3",
+    "zheng4",
+    "zhi1",
+    "zhi2",
+    "zhi3",
+    "zhi4",
+    "zhong1",
+    "zhong2",
+    "zhong3",
+    "zhong4",
+    "zhou1",
+    "zhou2",
+    "zhou3",
+    "zhou4",
+    "zhu1",
+    "zhu2",
+    "zhu3",
+    "zhu4",
+    "zhua1",
+    "zhua2",
+    "zhua3",
+    "zhua4",
+    "zhuai1",
+    "zhuai2",
+    "zhuai3",
+    "zhuai4",
+    "zhuan1",
+    "zhuan2",
+    "zhuan3",
+    "zhuan4",
+    "zhuang1",
+    "zhuang2",
+    "zhuang3",
+    "zhuang4",
+    "zhui1",
+    "zhui2",
+    "zhui3",
+    "zhui4",
+    "zhun1",
+    "zhun2",
+    "zhun3",
+    "zhun4",
+    "zhuo1",
+    "zhuo2",
+    "zhuo3",
+    "zhuo4",
+    "zi1",
+    "zi2",
+    "zi3",
+    "zi4",
+    "zong1",
+    "zong2",
+    "zong3",
+    "zong4",
+    "zou1",
+    "zou2",
+    "zou3",
+    "zou4",
+    "zu1",
+    "zu2",
+    "zu3",
+    "zu4",
+    "zuan1",
+    "zuan2",
+    "zuan3",
+    "zuan4",
+    "zui1",
+    "zui2",
+    "zui3",
+    "zui4",
+    "zun1",
+    "zun2",
+    "zun3",
+    "zun4",
+    "zuo1",
+    "zuo2",
+    "zuo3",
+    "zuo4"
+  ],
+  "words": {
+    "w_000001": {
+      "cn": "audio/cn/w_000001.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000002": {
+      "cn": "audio/cn/w_000002.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000003": {
+      "cn": "audio/cn/w_000003.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000004": {
+      "cn": "audio/cn/w_000004.ogg",
+      "source": "kokoro"
+    },
+    "w_000005": {
+      "cn": "audio/cn/w_000005.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000006": {
+      "cn": "audio/cn/w_000006.ogg",
+      "source": "kokoro"
+    },
+    "w_000007": {
+      "cn": "audio/cn/w_000007.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000008": {
+      "cn": "audio/cn/w_000008.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000009": {
+      "cn": "audio/cn/w_000009.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000010": {
+      "cn": "audio/cn/w_000010.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000011": {
+      "cn": "audio/cn/w_000011.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000012": {
+      "cn": "audio/cn/w_000012.ogg",
+      "source": "kokoro"
+    },
+    "w_000013": {
+      "cn": "audio/cn/w_000013.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000014": {
+      "cn": "audio/cn/w_000014.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000015": {
+      "cn": "audio/cn/w_000015.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000016": {
+      "cn": "audio/cn/w_000016.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000017": {
+      "cn": "audio/cn/w_000017.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000018": {
+      "cn": "audio/cn/w_000018.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000019": {
+      "cn": "audio/cn/w_000019.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000020": {
+      "cn": "audio/cn/w_000020.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000021": {
+      "cn": "audio/cn/w_000021.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000022": {
+      "cn": "audio/cn/w_000022.ogg",
+      "source": "kokoro"
+    },
+    "w_000023": {
+      "cn": "audio/cn/w_000023.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000024": {
+      "cn": "audio/cn/w_000024.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000025": {
+      "cn": "audio/cn/w_000025.ogg",
+      "source": "kokoro"
+    },
+    "w_000026": {
+      "cn": "audio/cn/w_000026.ogg",
+      "source": "kokoro"
+    },
+    "w_000027": {
+      "cn": "audio/cn/w_000027.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000028": {
+      "cn": "audio/cn/w_000028.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000029": {
+      "cn": "audio/cn/w_000029.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000030": {
+      "cn": "audio/cn/w_000030.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000031": {
+      "cn": "audio/cn/w_000031.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000032": {
+      "cn": "audio/cn/w_000032.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000033": {
+      "cn": "audio/cn/w_000033.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000034": {
+      "cn": "audio/cn/w_000034.ogg",
+      "source": "kokoro"
+    },
+    "w_000035": {
+      "cn": "audio/cn/w_000035.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000036": {
+      "cn": "audio/cn/w_000036.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000037": {
+      "cn": "audio/cn/w_000037.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000038": {
+      "cn": "audio/cn/w_000038.ogg",
+      "source": "kokoro"
+    },
+    "w_000039": {
+      "cn": "audio/cn/w_000039.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000040": {
+      "cn": "audio/cn/w_000040.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000041": {
+      "cn": "audio/cn/w_000041.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000042": {
+      "cn": "audio/cn/w_000042.ogg",
+      "source": "kokoro"
+    },
+    "w_000043": {
+      "cn": "audio/cn/w_000043.ogg",
+      "source": "kokoro"
+    },
+    "w_000044": {
+      "cn": "audio/cn/w_000044.ogg",
+      "source": "kokoro"
+    },
+    "w_000045": {
+      "cn": "audio/cn/w_000045.ogg",
+      "source": "kokoro"
+    },
+    "w_000046": {
+      "cn": "audio/cn/w_000046.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000047": {
+      "cn": "audio/cn/w_000047.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000048": {
+      "cn": "audio/cn/w_000048.ogg",
+      "source": "kokoro"
+    },
+    "w_000049": {
+      "cn": "audio/cn/w_000049.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000050": {
+      "cn": "audio/cn/w_000050.ogg",
+      "source": "kokoro"
+    },
+    "w_000051": {
+      "cn": "audio/cn/w_000051.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000052": {
+      "cn": "audio/cn/w_000052.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000053": {
+      "cn": "audio/cn/w_000053.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000054": {
+      "cn": "audio/cn/w_000054.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000055": {
+      "cn": "audio/cn/w_000055.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000056": {
+      "cn": "audio/cn/w_000056.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000057": {
+      "cn": "audio/cn/w_000057.ogg",
+      "source": "kokoro"
+    },
+    "w_000058": {
+      "cn": "audio/cn/w_000058.ogg",
+      "source": "kokoro"
+    },
+    "w_000059": {
+      "cn": "audio/cn/w_000059.ogg",
+      "source": "kokoro"
+    },
+    "w_000060": {
+      "cn": "audio/cn/w_000060.ogg",
+      "source": "kokoro"
+    },
+    "w_000061": {
+      "cn": "audio/cn/w_000061.ogg",
+      "source": "kokoro"
+    },
+    "w_000062": {
+      "cn": "audio/cn/w_000062.ogg",
+      "source": "kokoro"
+    },
+    "w_000063": {
+      "cn": "audio/cn/w_000063.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000064": {
+      "cn": "audio/cn/w_000064.ogg",
+      "source": "kokoro"
+    },
+    "w_000065": {
+      "cn": "audio/cn/w_000065.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000066": {
+      "cn": "audio/cn/w_000066.ogg",
+      "source": "kokoro"
+    },
+    "w_000067": {
+      "cn": "audio/cn/w_000067.ogg",
+      "source": "kokoro"
+    },
+    "w_000068": {
+      "cn": "audio/cn/w_000068.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000069": {
+      "cn": "audio/cn/w_000069.ogg",
+      "source": "kokoro"
+    },
+    "w_000070": {
+      "cn": "audio/cn/w_000070.ogg",
+      "source": "kokoro"
+    },
+    "w_000071": {
+      "cn": "audio/cn/w_000071.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000072": {
+      "cn": "audio/cn/w_000072.ogg",
+      "source": "kokoro"
+    },
+    "w_000073": {
+      "cn": "audio/cn/w_000073.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000074": {
+      "cn": "audio/cn/w_000074.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000075": {
+      "cn": "audio/cn/w_000075.ogg",
+      "source": "kokoro"
+    },
+    "w_000076": {
+      "cn": "audio/cn/w_000076.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000077": {
+      "cn": "audio/cn/w_000077.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000078": {
+      "cn": "audio/cn/w_000078.ogg",
+      "source": "kokoro"
+    },
+    "w_000079": {
+      "cn": "audio/cn/w_000079.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000080": {
+      "cn": "audio/cn/w_000080.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000081": {
+      "cn": "audio/cn/w_000081.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000082": {
+      "cn": "audio/cn/w_000082.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000083": {
+      "cn": "audio/cn/w_000083.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000084": {
+      "cn": "audio/cn/w_000084.ogg",
+      "source": "kokoro"
+    },
+    "w_000085": {
+      "cn": "audio/cn/w_000085.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000086": {
+      "cn": "audio/cn/w_000086.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000087": {
+      "cn": "audio/cn/w_000087.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000088": {
+      "cn": "audio/cn/w_000088.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000089": {
+      "cn": "audio/cn/w_000089.ogg",
+      "source": "kokoro"
+    },
+    "w_000090": {
+      "cn": "audio/cn/w_000090.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000091": {
+      "cn": "audio/cn/w_000091.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000092": {
+      "cn": "audio/cn/w_000092.ogg",
+      "source": "kokoro"
+    },
+    "w_000093": {
+      "cn": "audio/cn/w_000093.ogg",
+      "source": "kokoro"
+    },
+    "w_000094": {
+      "cn": "audio/cn/w_000094.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000095": {
+      "cn": "audio/cn/w_000095.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000096": {
+      "cn": "audio/cn/w_000096.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000097": {
+      "cn": "audio/cn/w_000097.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000098": {
+      "cn": "audio/cn/w_000098.ogg",
+      "source": "kokoro"
+    },
+    "w_000099": {
+      "cn": "audio/cn/w_000099.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000100": {
+      "cn": "audio/cn/w_000100.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000101": {
+      "cn": "audio/cn/w_000101.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000102": {
+      "cn": "audio/cn/w_000102.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000103": {
+      "cn": "audio/cn/w_000103.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000104": {
+      "cn": "audio/cn/w_000104.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000105": {
+      "cn": "audio/cn/w_000105.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000106": {
+      "cn": "audio/cn/w_000106.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000107": {
+      "cn": "audio/cn/w_000107.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000108": {
+      "cn": "audio/cn/w_000108.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000109": {
+      "cn": "audio/cn/w_000109.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000110": {
+      "cn": "audio/cn/w_000110.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000111": {
+      "cn": "audio/cn/w_000111.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000112": {
+      "cn": "audio/cn/w_000112.ogg",
+      "source": "kokoro"
+    },
+    "w_000113": {
+      "cn": "audio/cn/w_000113.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000114": {
+      "cn": "audio/cn/w_000114.ogg",
+      "source": "kokoro"
+    },
+    "w_000115": {
+      "cn": "audio/cn/w_000115.ogg",
+      "source": "kokoro"
+    },
+    "w_000116": {
+      "cn": "audio/cn/w_000116.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000117": {
+      "cn": "audio/cn/w_000117.ogg",
+      "source": "kokoro"
+    },
+    "w_000118": {
+      "cn": "audio/cn/w_000118.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000119": {
+      "cn": "audio/cn/w_000119.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000120": {
+      "cn": "audio/cn/w_000120.ogg",
+      "source": "kokoro"
+    },
+    "w_000121": {
+      "cn": "audio/cn/w_000121.ogg",
+      "source": "kokoro"
+    },
+    "w_000122": {
+      "cn": "audio/cn/w_000122.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000123": {
+      "cn": "audio/cn/w_000123.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000124": {
+      "cn": "audio/cn/w_000124.ogg",
+      "source": "kokoro"
+    },
+    "w_000125": {
+      "cn": "audio/cn/w_000125.ogg",
+      "source": "kokoro"
+    },
+    "w_000126": {
+      "cn": "audio/cn/w_000126.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000127": {
+      "cn": "audio/cn/w_000127.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000128": {
+      "cn": "audio/cn/w_000128.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000129": {
+      "cn": "audio/cn/w_000129.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000130": {
+      "cn": "audio/cn/w_000130.ogg",
+      "source": "kokoro"
+    },
+    "w_000131": {
+      "cn": "audio/cn/w_000131.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000132": {
+      "cn": "audio/cn/w_000132.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000133": {
+      "cn": "audio/cn/w_000133.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000134": {
+      "cn": "audio/cn/w_000134.ogg",
+      "source": "kokoro"
+    },
+    "w_000135": {
+      "cn": "audio/cn/w_000135.ogg",
+      "source": "kokoro"
+    },
+    "w_000136": {
+      "cn": "audio/cn/w_000136.ogg",
+      "source": "kokoro"
+    },
+    "w_000137": {
+      "cn": "audio/cn/w_000137.ogg",
+      "source": "kokoro"
+    },
+    "w_000138": {
+      "cn": "audio/cn/w_000138.ogg",
+      "source": "kokoro"
+    },
+    "w_000139": {
+      "cn": "audio/cn/w_000139.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000140": {
+      "cn": "audio/cn/w_000140.ogg",
+      "source": "kokoro"
+    },
+    "w_000141": {
+      "cn": "audio/cn/w_000141.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000142": {
+      "cn": "audio/cn/w_000142.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000143": {
+      "cn": "audio/cn/w_000143.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000144": {
+      "cn": "audio/cn/w_000144.ogg",
+      "source": "kokoro"
+    },
+    "w_000145": {
+      "cn": "audio/cn/w_000145.ogg",
+      "source": "kokoro"
+    },
+    "w_000146": {
+      "cn": "audio/cn/w_000146.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000147": {
+      "cn": "audio/cn/w_000147.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000148": {
+      "cn": "audio/cn/w_000148.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000149": {
+      "cn": "audio/cn/w_000149.ogg",
+      "source": "kokoro"
+    },
+    "w_000150": {
+      "cn": "audio/cn/w_000150.ogg",
+      "source": "kokoro"
+    },
+    "w_000151": {
+      "cn": "audio/cn/w_000151.ogg",
+      "source": "kokoro"
+    },
+    "w_000152": {
+      "cn": "audio/cn/w_000152.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000153": {
+      "cn": "audio/cn/w_000153.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000154": {
+      "cn": "audio/cn/w_000154.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000155": {
+      "cn": "audio/cn/w_000155.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000156": {
+      "cn": "audio/cn/w_000156.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000157": {
+      "cn": "audio/cn/w_000157.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000158": {
+      "cn": "audio/cn/w_000158.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000159": {
+      "cn": "audio/cn/w_000159.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000160": {
+      "cn": "audio/cn/w_000160.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000161": {
+      "cn": "audio/cn/w_000161.ogg",
+      "source": "kokoro"
+    },
+    "w_000162": {
+      "cn": "audio/cn/w_000162.ogg",
+      "source": "kokoro"
+    },
+    "w_000163": {
+      "cn": "audio/cn/w_000163.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000164": {
+      "cn": "audio/cn/w_000164.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000165": {
+      "cn": "audio/cn/w_000165.ogg",
+      "source": "kokoro"
+    },
+    "w_000166": {
+      "cn": "audio/cn/w_000166.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000167": {
+      "cn": "audio/cn/w_000167.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000168": {
+      "cn": "audio/cn/w_000168.ogg",
+      "source": "kokoro"
+    },
+    "w_000169": {
+      "cn": "audio/cn/w_000169.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000170": {
+      "cn": "audio/cn/w_000170.ogg",
+      "source": "kokoro"
+    },
+    "w_000171": {
+      "cn": "audio/cn/w_000171.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000172": {
+      "cn": "audio/cn/w_000172.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000173": {
+      "cn": "audio/cn/w_000173.ogg",
+      "source": "kokoro"
+    },
+    "w_000174": {
+      "cn": "audio/cn/w_000174.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000175": {
+      "cn": "audio/cn/w_000175.ogg",
+      "source": "kokoro"
+    },
+    "w_000176": {
+      "cn": "audio/cn/w_000176.ogg",
+      "source": "kokoro"
+    },
+    "w_000177": {
+      "cn": "audio/cn/w_000177.ogg",
+      "source": "kokoro"
+    },
+    "w_000178": {
+      "cn": "audio/cn/w_000178.ogg",
+      "source": "kokoro"
+    },
+    "w_000179": {
+      "cn": "audio/cn/w_000179.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000180": {
+      "cn": "audio/cn/w_000180.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000181": {
+      "cn": "audio/cn/w_000181.ogg",
+      "source": "kokoro"
+    },
+    "w_000182": {
+      "cn": "audio/cn/w_000182.ogg",
+      "source": "kokoro"
+    },
+    "w_000183": {
+      "cn": "audio/cn/w_000183.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000184": {
+      "cn": "audio/cn/w_000184.ogg",
+      "source": "kokoro"
+    },
+    "w_000185": {
+      "cn": "audio/cn/w_000185.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000186": {
+      "cn": "audio/cn/w_000186.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000187": {
+      "cn": "audio/cn/w_000187.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000188": {
+      "cn": "audio/cn/w_000188.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000189": {
+      "cn": "audio/cn/w_000189.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000190": {
+      "cn": "audio/cn/w_000190.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000191": {
+      "cn": "audio/cn/w_000191.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000192": {
+      "cn": "audio/cn/w_000192.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000193": {
+      "cn": "audio/cn/w_000193.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000194": {
+      "cn": "audio/cn/w_000194.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000195": {
+      "cn": "audio/cn/w_000195.ogg",
+      "source": "kokoro"
+    },
+    "w_000196": {
+      "cn": "audio/cn/w_000196.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000197": {
+      "cn": "audio/cn/w_000197.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000198": {
+      "cn": "audio/cn/w_000198.ogg",
+      "source": "kokoro"
+    },
+    "w_000199": {
+      "cn": "audio/cn/w_000199.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000200": {
+      "cn": "audio/cn/w_000200.ogg",
+      "source": "kokoro"
+    },
+    "w_000201": {
+      "cn": "audio/cn/w_000201.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000202": {
+      "cn": "audio/cn/w_000202.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000203": {
+      "cn": "audio/cn/w_000203.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000204": {
+      "cn": "audio/cn/w_000204.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000205": {
+      "cn": "audio/cn/w_000205.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000206": {
+      "cn": "audio/cn/w_000206.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000207": {
+      "cn": "audio/cn/w_000207.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000208": {
+      "cn": "audio/cn/w_000208.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000209": {
+      "cn": "audio/cn/w_000209.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000210": {
+      "cn": "audio/cn/w_000210.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000211": {
+      "cn": "audio/cn/w_000211.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000212": {
+      "cn": "audio/cn/w_000212.ogg",
+      "source": "kokoro"
+    },
+    "w_000213": {
+      "cn": "audio/cn/w_000213.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000214": {
+      "cn": "audio/cn/w_000214.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000215": {
+      "cn": "audio/cn/w_000215.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000216": {
+      "cn": "audio/cn/w_000216.ogg",
+      "source": "kokoro"
+    },
+    "w_000217": {
+      "cn": "audio/cn/w_000217.ogg",
+      "source": "kokoro"
+    },
+    "w_000218": {
+      "cn": "audio/cn/w_000218.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000219": {
+      "cn": "audio/cn/w_000219.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000220": {
+      "cn": "audio/cn/w_000220.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000221": {
+      "cn": "audio/cn/w_000221.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000222": {
+      "cn": "audio/cn/w_000222.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000223": {
+      "cn": "audio/cn/w_000223.ogg",
+      "source": "kokoro"
+    },
+    "w_000224": {
+      "cn": "audio/cn/w_000224.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000225": {
+      "cn": "audio/cn/w_000225.ogg",
+      "source": "kokoro"
+    },
+    "w_000226": {
+      "cn": "audio/cn/w_000226.ogg",
+      "source": "kokoro"
+    },
+    "w_000227": {
+      "cn": "audio/cn/w_000227.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000228": {
+      "cn": "audio/cn/w_000228.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000229": {
+      "cn": "audio/cn/w_000229.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000230": {
+      "cn": "audio/cn/w_000230.ogg",
+      "source": "kokoro"
+    },
+    "w_000231": {
+      "cn": "audio/cn/w_000231.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000232": {
+      "cn": "audio/cn/w_000232.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000233": {
+      "cn": "audio/cn/w_000233.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000234": {
+      "cn": "audio/cn/w_000234.ogg",
+      "source": "kokoro"
+    },
+    "w_000235": {
+      "cn": "audio/cn/w_000235.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000236": {
+      "cn": "audio/cn/w_000236.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000237": {
+      "cn": "audio/cn/w_000237.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000238": {
+      "cn": "audio/cn/w_000238.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000239": {
+      "cn": "audio/cn/w_000239.ogg",
+      "source": "kokoro"
+    },
+    "w_000240": {
+      "cn": "audio/cn/w_000240.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000241": {
+      "cn": "audio/cn/w_000241.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000242": {
+      "cn": "audio/cn/w_000242.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000243": {
+      "cn": "audio/cn/w_000243.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000244": {
+      "cn": "audio/cn/w_000244.ogg",
+      "source": "kokoro"
+    },
+    "w_000245": {
+      "cn": "audio/cn/w_000245.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000246": {
+      "cn": "audio/cn/w_000246.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000247": {
+      "cn": "audio/cn/w_000247.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000248": {
+      "cn": "audio/cn/w_000248.ogg",
+      "source": "kokoro"
+    },
+    "w_000249": {
+      "cn": "audio/cn/w_000249.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000250": {
+      "cn": "audio/cn/w_000250.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000251": {
+      "cn": "audio/cn/w_000251.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000252": {
+      "cn": "audio/cn/w_000252.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000253": {
+      "cn": "audio/cn/w_000253.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000254": {
+      "cn": "audio/cn/w_000254.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000255": {
+      "cn": "audio/cn/w_000255.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000256": {
+      "cn": "audio/cn/w_000256.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000257": {
+      "cn": "audio/cn/w_000257.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000258": {
+      "cn": "audio/cn/w_000258.ogg",
+      "source": "kokoro"
+    },
+    "w_000259": {
+      "cn": "audio/cn/w_000259.ogg",
+      "source": "kokoro"
+    },
+    "w_000260": {
+      "cn": "audio/cn/w_000260.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000261": {
+      "cn": "audio/cn/w_000261.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000262": {
+      "cn": "audio/cn/w_000262.ogg",
+      "source": "kokoro"
+    },
+    "w_000263": {
+      "cn": "audio/cn/w_000263.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000264": {
+      "cn": "audio/cn/w_000264.ogg",
+      "source": "kokoro"
+    },
+    "w_000265": {
+      "cn": "audio/cn/w_000265.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000266": {
+      "cn": "audio/cn/w_000266.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000267": {
+      "cn": "audio/cn/w_000267.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000268": {
+      "cn": "audio/cn/w_000268.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000269": {
+      "cn": "audio/cn/w_000269.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000270": {
+      "cn": "audio/cn/w_000270.ogg",
+      "source": "kokoro"
+    },
+    "w_000271": {
+      "cn": "audio/cn/w_000271.ogg",
+      "source": "kokoro"
+    },
+    "w_000272": {
+      "cn": "audio/cn/w_000272.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000273": {
+      "cn": "audio/cn/w_000273.ogg",
+      "source": "kokoro"
+    },
+    "w_000274": {
+      "cn": "audio/cn/w_000274.ogg",
+      "source": "kokoro"
+    },
+    "w_000275": {
+      "cn": "audio/cn/w_000275.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000276": {
+      "cn": "audio/cn/w_000276.ogg",
+      "source": "kokoro"
+    },
+    "w_000277": {
+      "cn": "audio/cn/w_000277.ogg",
+      "source": "kokoro"
+    },
+    "w_000278": {
+      "cn": "audio/cn/w_000278.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000279": {
+      "cn": "audio/cn/w_000279.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000280": {
+      "cn": "audio/cn/w_000280.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000281": {
+      "cn": "audio/cn/w_000281.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000282": {
+      "cn": "audio/cn/w_000282.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000283": {
+      "cn": "audio/cn/w_000283.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000284": {
+      "cn": "audio/cn/w_000284.ogg",
+      "source": "kokoro"
+    },
+    "w_000285": {
+      "cn": "audio/cn/w_000285.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000286": {
+      "cn": "audio/cn/w_000286.ogg",
+      "source": "kokoro"
+    },
+    "w_000287": {
+      "cn": "audio/cn/w_000287.ogg",
+      "source": "kokoro"
+    },
+    "w_000288": {
+      "cn": "audio/cn/w_000288.ogg",
+      "source": "kokoro"
+    },
+    "w_000289": {
+      "cn": "audio/cn/w_000289.ogg",
+      "source": "kokoro"
+    },
+    "w_000290": {
+      "cn": "audio/cn/w_000290.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000291": {
+      "cn": "audio/cn/w_000291.ogg",
+      "source": "kokoro"
+    },
+    "w_000292": {
+      "cn": "audio/cn/w_000292.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000293": {
+      "cn": "audio/cn/w_000293.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000294": {
+      "cn": "audio/cn/w_000294.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000295": {
+      "cn": "audio/cn/w_000295.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000296": {
+      "cn": "audio/cn/w_000296.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000297": {
+      "cn": "audio/cn/w_000297.ogg",
+      "source": "kokoro"
+    },
+    "w_000298": {
+      "cn": "audio/cn/w_000298.ogg",
+      "source": "kokoro"
+    },
+    "w_000299": {
+      "cn": "audio/cn/w_000299.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000300": {
+      "cn": "audio/cn/w_000300.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000301": {
+      "cn": "audio/cn/w_000301.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000302": {
+      "cn": "audio/cn/w_000302.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000303": {
+      "cn": "audio/cn/w_000303.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000304": {
+      "cn": "audio/cn/w_000304.ogg",
+      "source": "kokoro"
+    },
+    "w_000305": {
+      "cn": "audio/cn/w_000305.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000306": {
+      "cn": "audio/cn/w_000306.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000307": {
+      "cn": "audio/cn/w_000307.ogg",
+      "source": "kokoro"
+    },
+    "w_000308": {
+      "cn": "audio/cn/w_000308.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000309": {
+      "cn": "audio/cn/w_000309.ogg",
+      "source": "kokoro"
+    },
+    "w_000310": {
+      "cn": "audio/cn/w_000310.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000311": {
+      "cn": "audio/cn/w_000311.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000312": {
+      "cn": "audio/cn/w_000312.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000313": {
+      "cn": "audio/cn/w_000313.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000314": {
+      "cn": "audio/cn/w_000314.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000315": {
+      "cn": "audio/cn/w_000315.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000316": {
+      "cn": "audio/cn/w_000316.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000317": {
+      "cn": "audio/cn/w_000317.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000318": {
+      "cn": "audio/cn/w_000318.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000319": {
+      "cn": "audio/cn/w_000319.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000320": {
+      "cn": "audio/cn/w_000320.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000321": {
+      "cn": "audio/cn/w_000321.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000322": {
+      "cn": "audio/cn/w_000322.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000323": {
+      "cn": "audio/cn/w_000323.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000324": {
+      "cn": "audio/cn/w_000324.ogg",
+      "source": "kokoro"
+    },
+    "w_000325": {
+      "cn": "audio/cn/w_000325.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000326": {
+      "cn": "audio/cn/w_000326.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000327": {
+      "cn": "audio/cn/w_000327.ogg",
+      "source": "kokoro"
+    },
+    "w_000328": {
+      "cn": "audio/cn/w_000328.ogg",
+      "source": "kokoro"
+    },
+    "w_000329": {
+      "cn": "audio/cn/w_000329.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000330": {
+      "cn": "audio/cn/w_000330.ogg",
+      "source": "kokoro"
+    },
+    "w_000331": {
+      "cn": "audio/cn/w_000331.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000332": {
+      "cn": "audio/cn/w_000332.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000333": {
+      "cn": "audio/cn/w_000333.ogg",
+      "source": "kokoro"
+    },
+    "w_000334": {
+      "cn": "audio/cn/w_000334.ogg",
+      "source": "kokoro"
+    },
+    "w_000335": {
+      "cn": "audio/cn/w_000335.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000336": {
+      "cn": "audio/cn/w_000336.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000337": {
+      "cn": "audio/cn/w_000337.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000338": {
+      "cn": "audio/cn/w_000338.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000339": {
+      "cn": "audio/cn/w_000339.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000340": {
+      "cn": "audio/cn/w_000340.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000341": {
+      "cn": "audio/cn/w_000341.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000342": {
+      "cn": "audio/cn/w_000342.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000343": {
+      "cn": "audio/cn/w_000343.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000344": {
+      "cn": "audio/cn/w_000344.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000345": {
+      "cn": "audio/cn/w_000345.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000346": {
+      "cn": "audio/cn/w_000346.ogg",
+      "source": "kokoro"
+    },
+    "w_000347": {
+      "cn": "audio/cn/w_000347.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000348": {
+      "cn": "audio/cn/w_000348.ogg",
+      "source": "kokoro"
+    },
+    "w_000349": {
+      "cn": "audio/cn/w_000349.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000350": {
+      "cn": "audio/cn/w_000350.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000351": {
+      "cn": "audio/cn/w_000351.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000352": {
+      "cn": "audio/cn/w_000352.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000353": {
+      "cn": "audio/cn/w_000353.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000354": {
+      "cn": "audio/cn/w_000354.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000355": {
+      "cn": "audio/cn/w_000355.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000356": {
+      "cn": "audio/cn/w_000356.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000357": {
+      "cn": "audio/cn/w_000357.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000358": {
+      "cn": "audio/cn/w_000358.ogg",
+      "source": "kokoro"
+    },
+    "w_000359": {
+      "cn": "audio/cn/w_000359.ogg",
+      "source": "kokoro"
+    },
+    "w_000360": {
+      "cn": "audio/cn/w_000360.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000361": {
+      "cn": "audio/cn/w_000361.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000362": {
+      "cn": "audio/cn/w_000362.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000363": {
+      "cn": "audio/cn/w_000363.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000364": {
+      "cn": "audio/cn/w_000364.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000365": {
+      "cn": "audio/cn/w_000365.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000366": {
+      "cn": "audio/cn/w_000366.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000367": {
+      "cn": "audio/cn/w_000367.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000368": {
+      "cn": "audio/cn/w_000368.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000369": {
+      "cn": "audio/cn/w_000369.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000370": {
+      "cn": "audio/cn/w_000370.ogg",
+      "source": "kokoro"
+    },
+    "w_000371": {
+      "cn": "audio/cn/w_000371.ogg",
+      "source": "kokoro"
+    },
+    "w_000372": {
+      "cn": "audio/cn/w_000372.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000373": {
+      "cn": "audio/cn/w_000373.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000374": {
+      "cn": "audio/cn/w_000374.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000375": {
+      "cn": "audio/cn/w_000375.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000376": {
+      "cn": "audio/cn/w_000376.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000377": {
+      "cn": "audio/cn/w_000377.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000378": {
+      "cn": "audio/cn/w_000378.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000379": {
+      "cn": "audio/cn/w_000379.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000380": {
+      "cn": "audio/cn/w_000380.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000381": {
+      "cn": "audio/cn/w_000381.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000382": {
+      "cn": "audio/cn/w_000382.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000383": {
+      "cn": "audio/cn/w_000383.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000384": {
+      "cn": "audio/cn/w_000384.ogg",
+      "source": "kokoro"
+    },
+    "w_000385": {
+      "cn": "audio/cn/w_000385.ogg",
+      "source": "kokoro"
+    },
+    "w_000386": {
+      "cn": "audio/cn/w_000386.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000387": {
+      "cn": "audio/cn/w_000387.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000388": {
+      "cn": "audio/cn/w_000388.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000389": {
+      "cn": "audio/cn/w_000389.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000390": {
+      "cn": "audio/cn/w_000390.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000391": {
+      "cn": "audio/cn/w_000391.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000392": {
+      "cn": "audio/cn/w_000392.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000393": {
+      "cn": "audio/cn/w_000393.ogg",
+      "source": "kokoro"
+    },
+    "w_000394": {
+      "cn": "audio/cn/w_000394.ogg",
+      "source": "kokoro"
+    },
+    "w_000395": {
+      "cn": "audio/cn/w_000395.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000396": {
+      "cn": "audio/cn/w_000396.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000397": {
+      "cn": "audio/cn/w_000397.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000398": {
+      "cn": "audio/cn/w_000398.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000399": {
+      "cn": "audio/cn/w_000399.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000400": {
+      "cn": "audio/cn/w_000400.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000401": {
+      "cn": "audio/cn/w_000401.ogg",
+      "source": "kokoro"
+    },
+    "w_000402": {
+      "cn": "audio/cn/w_000402.ogg",
+      "source": "kokoro"
+    },
+    "w_000403": {
+      "cn": "audio/cn/w_000403.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000404": {
+      "cn": "audio/cn/w_000404.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000405": {
+      "cn": "audio/cn/w_000405.ogg",
+      "source": "kokoro"
+    },
+    "w_000406": {
+      "cn": "audio/cn/w_000406.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000407": {
+      "cn": "audio/cn/w_000407.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000408": {
+      "cn": "audio/cn/w_000408.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000409": {
+      "cn": "audio/cn/w_000409.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000410": {
+      "cn": "audio/cn/w_000410.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000411": {
+      "cn": "audio/cn/w_000411.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000412": {
+      "cn": "audio/cn/w_000412.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000413": {
+      "cn": "audio/cn/w_000413.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000414": {
+      "cn": "audio/cn/w_000414.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000415": {
+      "cn": "audio/cn/w_000415.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000416": {
+      "cn": "audio/cn/w_000416.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000417": {
+      "cn": "audio/cn/w_000417.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000418": {
+      "cn": "audio/cn/w_000418.ogg",
+      "source": "kokoro"
+    },
+    "w_000419": {
+      "cn": "audio/cn/w_000419.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000420": {
+      "cn": "audio/cn/w_000420.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000421": {
+      "cn": "audio/cn/w_000421.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000422": {
+      "cn": "audio/cn/w_000422.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000423": {
+      "cn": "audio/cn/w_000423.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000424": {
+      "cn": "audio/cn/w_000424.ogg",
+      "source": "kokoro"
+    },
+    "w_000425": {
+      "cn": "audio/cn/w_000425.ogg",
+      "source": "kokoro"
+    },
+    "w_000426": {
+      "cn": "audio/cn/w_000426.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000427": {
+      "cn": "audio/cn/w_000427.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000428": {
+      "cn": "audio/cn/w_000428.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000429": {
+      "cn": "audio/cn/w_000429.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000430": {
+      "cn": "audio/cn/w_000430.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000431": {
+      "cn": "audio/cn/w_000431.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000432": {
+      "cn": "audio/cn/w_000432.ogg",
+      "source": "kokoro"
+    },
+    "w_000433": {
+      "cn": "audio/cn/w_000433.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000434": {
+      "cn": "audio/cn/w_000434.ogg",
+      "source": "kokoro"
+    },
+    "w_000435": {
+      "cn": "audio/cn/w_000435.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000436": {
+      "cn": "audio/cn/w_000436.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000437": {
+      "cn": "audio/cn/w_000437.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000438": {
+      "cn": "audio/cn/w_000438.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000439": {
+      "cn": "audio/cn/w_000439.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000440": {
+      "cn": "audio/cn/w_000440.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000441": {
+      "cn": "audio/cn/w_000441.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000442": {
+      "cn": "audio/cn/w_000442.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000443": {
+      "cn": "audio/cn/w_000443.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000444": {
+      "cn": "audio/cn/w_000444.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000445": {
+      "cn": "audio/cn/w_000445.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000446": {
+      "cn": "audio/cn/w_000446.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000447": {
+      "cn": "audio/cn/w_000447.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000448": {
+      "cn": "audio/cn/w_000448.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000449": {
+      "cn": "audio/cn/w_000449.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000450": {
+      "cn": "audio/cn/w_000450.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000451": {
+      "cn": "audio/cn/w_000451.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000452": {
+      "cn": "audio/cn/w_000452.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000453": {
+      "cn": "audio/cn/w_000453.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000454": {
+      "cn": "audio/cn/w_000454.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000455": {
+      "cn": "audio/cn/w_000455.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000456": {
+      "cn": "audio/cn/w_000456.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000457": {
+      "cn": "audio/cn/w_000457.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000458": {
+      "cn": "audio/cn/w_000458.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000459": {
+      "cn": "audio/cn/w_000459.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000460": {
+      "cn": "audio/cn/w_000460.ogg",
+      "source": "kokoro"
+    },
+    "w_000461": {
+      "cn": "audio/cn/w_000461.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000462": {
+      "cn": "audio/cn/w_000462.ogg",
+      "source": "kokoro"
+    },
+    "w_000463": {
+      "cn": "audio/cn/w_000463.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000464": {
+      "cn": "audio/cn/w_000464.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000465": {
+      "cn": "audio/cn/w_000465.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000466": {
+      "cn": "audio/cn/w_000466.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000467": {
+      "cn": "audio/cn/w_000467.ogg",
+      "source": "kokoro"
+    },
+    "w_000468": {
+      "cn": "audio/cn/w_000468.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000469": {
+      "cn": "audio/cn/w_000469.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000470": {
+      "cn": "audio/cn/w_000470.ogg",
+      "source": "kokoro"
+    },
+    "w_000471": {
+      "cn": "audio/cn/w_000471.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000472": {
+      "cn": "audio/cn/w_000472.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000473": {
+      "cn": "audio/cn/w_000473.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000474": {
+      "cn": "audio/cn/w_000474.ogg",
+      "source": "kokoro"
+    },
+    "w_000475": {
+      "cn": "audio/cn/w_000475.ogg",
+      "source": "kokoro"
+    },
+    "w_000476": {
+      "cn": "audio/cn/w_000476.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000477": {
+      "cn": "audio/cn/w_000477.ogg",
+      "source": "kokoro"
+    },
+    "w_000478": {
+      "cn": "audio/cn/w_000478.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000479": {
+      "cn": "audio/cn/w_000479.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000480": {
+      "cn": "audio/cn/w_000480.ogg",
+      "source": "kokoro"
+    },
+    "w_000481": {
+      "cn": "audio/cn/w_000481.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000482": {
+      "cn": "audio/cn/w_000482.ogg",
+      "source": "kokoro"
+    },
+    "w_000483": {
+      "cn": "audio/cn/w_000483.ogg",
+      "source": "kokoro"
+    },
+    "w_000484": {
+      "cn": "audio/cn/w_000484.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000485": {
+      "cn": "audio/cn/w_000485.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000486": {
+      "cn": "audio/cn/w_000486.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000487": {
+      "cn": "audio/cn/w_000487.ogg",
+      "source": "kokoro"
+    },
+    "w_000488": {
+      "cn": "audio/cn/w_000488.ogg",
+      "source": "kokoro"
+    },
+    "w_000489": {
+      "cn": "audio/cn/w_000489.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000490": {
+      "cn": "audio/cn/w_000490.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000491": {
+      "cn": "audio/cn/w_000491.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000492": {
+      "cn": "audio/cn/w_000492.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000493": {
+      "cn": "audio/cn/w_000493.ogg",
+      "source": "kokoro"
+    },
+    "w_000494": {
+      "cn": "audio/cn/w_000494.ogg",
+      "source": "kokoro"
+    },
+    "w_000495": {
+      "cn": "audio/cn/w_000495.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000496": {
+      "cn": "audio/cn/w_000496.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000497": {
+      "cn": "audio/cn/w_000497.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000498": {
+      "cn": "audio/cn/w_000498.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000499": {
+      "cn": "audio/cn/w_000499.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000500": {
+      "cn": "audio/cn/w_000500.ogg",
+      "source": "kokoro"
+    },
+    "w_000501": {
+      "cn": "audio/cn/w_000501.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000502": {
+      "cn": "audio/cn/w_000502.ogg",
+      "source": "kokoro"
+    },
+    "w_000503": {
+      "cn": "audio/cn/w_000503.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000504": {
+      "cn": "audio/cn/w_000504.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000505": {
+      "cn": "audio/cn/w_000505.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000506": {
+      "cn": "audio/cn/w_000506.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000507": {
+      "cn": "audio/cn/w_000507.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000508": {
+      "cn": "audio/cn/w_000508.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000509": {
+      "cn": "audio/cn/w_000509.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000510": {
+      "cn": "audio/cn/w_000510.ogg",
+      "source": "kokoro"
+    },
+    "w_000511": {
+      "cn": "audio/cn/w_000511.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000512": {
+      "cn": "audio/cn/w_000512.ogg",
+      "source": "kokoro"
+    },
+    "w_000513": {
+      "cn": "audio/cn/w_000513.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000514": {
+      "cn": "audio/cn/w_000514.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000515": {
+      "cn": "audio/cn/w_000515.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000516": {
+      "cn": "audio/cn/w_000516.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000517": {
+      "cn": "audio/cn/w_000517.ogg",
+      "source": "kokoro"
+    },
+    "w_000518": {
+      "cn": "audio/cn/w_000518.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000519": {
+      "cn": "audio/cn/w_000519.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000520": {
+      "cn": "audio/cn/w_000520.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000521": {
+      "cn": "audio/cn/w_000521.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000522": {
+      "cn": "audio/cn/w_000522.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000523": {
+      "cn": "audio/cn/w_000523.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000524": {
+      "cn": "audio/cn/w_000524.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000525": {
+      "cn": "audio/cn/w_000525.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000526": {
+      "cn": "audio/cn/w_000526.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000527": {
+      "cn": "audio/cn/w_000527.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000528": {
+      "cn": "audio/cn/w_000528.ogg",
+      "source": "kokoro"
+    },
+    "w_000529": {
+      "cn": "audio/cn/w_000529.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000530": {
+      "cn": "audio/cn/w_000530.ogg",
+      "source": "kokoro"
+    },
+    "w_000531": {
+      "cn": "audio/cn/w_000531.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000532": {
+      "cn": "audio/cn/w_000532.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000533": {
+      "cn": "audio/cn/w_000533.ogg",
+      "source": "kokoro"
+    },
+    "w_000534": {
+      "cn": "audio/cn/w_000534.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000535": {
+      "cn": "audio/cn/w_000535.ogg",
+      "source": "kokoro"
+    },
+    "w_000536": {
+      "cn": "audio/cn/w_000536.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000537": {
+      "cn": "audio/cn/w_000537.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000538": {
+      "cn": "audio/cn/w_000538.ogg",
+      "source": "kokoro"
+    },
+    "w_000539": {
+      "cn": "audio/cn/w_000539.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000540": {
+      "cn": "audio/cn/w_000540.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000541": {
+      "cn": "audio/cn/w_000541.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000542": {
+      "cn": "audio/cn/w_000542.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000543": {
+      "cn": "audio/cn/w_000543.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000544": {
+      "cn": "audio/cn/w_000544.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000545": {
+      "cn": "audio/cn/w_000545.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000546": {
+      "cn": "audio/cn/w_000546.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000547": {
+      "cn": "audio/cn/w_000547.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000548": {
+      "cn": "audio/cn/w_000548.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000549": {
+      "cn": "audio/cn/w_000549.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000550": {
+      "cn": "audio/cn/w_000550.ogg",
+      "source": "kokoro"
+    },
+    "w_000551": {
+      "cn": "audio/cn/w_000551.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000552": {
+      "cn": "audio/cn/w_000552.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000553": {
+      "cn": "audio/cn/w_000553.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000554": {
+      "cn": "audio/cn/w_000554.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000555": {
+      "cn": "audio/cn/w_000555.ogg",
+      "source": "kokoro"
+    },
+    "w_000556": {
+      "cn": "audio/cn/w_000556.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000557": {
+      "cn": "audio/cn/w_000557.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000558": {
+      "cn": "audio/cn/w_000558.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000559": {
+      "cn": "audio/cn/w_000559.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000560": {
+      "cn": "audio/cn/w_000560.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000561": {
+      "cn": "audio/cn/w_000561.ogg",
+      "source": "kokoro"
+    },
+    "w_000562": {
+      "cn": "audio/cn/w_000562.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000563": {
+      "cn": "audio/cn/w_000563.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000564": {
+      "cn": "audio/cn/w_000564.ogg",
+      "source": "kokoro"
+    },
+    "w_000565": {
+      "cn": "audio/cn/w_000565.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000566": {
+      "cn": "audio/cn/w_000566.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000567": {
+      "cn": "audio/cn/w_000567.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000568": {
+      "cn": "audio/cn/w_000568.ogg",
+      "source": "kokoro"
+    },
+    "w_000569": {
+      "cn": "audio/cn/w_000569.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000570": {
+      "cn": "audio/cn/w_000570.ogg",
+      "source": "kokoro"
+    },
+    "w_000571": {
+      "cn": "audio/cn/w_000571.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000572": {
+      "cn": "audio/cn/w_000572.ogg",
+      "source": "kokoro"
+    },
+    "w_000573": {
+      "cn": "audio/cn/w_000573.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000574": {
+      "cn": "audio/cn/w_000574.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000575": {
+      "cn": "audio/cn/w_000575.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000576": {
+      "cn": "audio/cn/w_000576.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000577": {
+      "cn": "audio/cn/w_000577.ogg",
+      "source": "kokoro"
+    },
+    "w_000578": {
+      "cn": "audio/cn/w_000578.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000579": {
+      "cn": "audio/cn/w_000579.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000580": {
+      "cn": "audio/cn/w_000580.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000581": {
+      "cn": "audio/cn/w_000581.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000582": {
+      "cn": "audio/cn/w_000582.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000583": {
+      "cn": "audio/cn/w_000583.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000584": {
+      "cn": "audio/cn/w_000584.ogg",
+      "source": "kokoro"
+    },
+    "w_000585": {
+      "cn": "audio/cn/w_000585.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000586": {
+      "cn": "audio/cn/w_000586.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000587": {
+      "cn": "audio/cn/w_000587.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000588": {
+      "cn": "audio/cn/w_000588.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000589": {
+      "cn": "audio/cn/w_000589.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000590": {
+      "cn": "audio/cn/w_000590.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000591": {
+      "cn": "audio/cn/w_000591.ogg",
+      "source": "kokoro"
+    },
+    "w_000592": {
+      "cn": "audio/cn/w_000592.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000593": {
+      "cn": "audio/cn/w_000593.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000594": {
+      "cn": "audio/cn/w_000594.ogg",
+      "source": "kokoro"
+    },
+    "w_000595": {
+      "cn": "audio/cn/w_000595.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000596": {
+      "cn": "audio/cn/w_000596.ogg",
+      "source": "kokoro"
+    },
+    "w_000597": {
+      "cn": "audio/cn/w_000597.ogg",
+      "source": "kokoro"
+    },
+    "w_000598": {
+      "cn": "audio/cn/w_000598.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000599": {
+      "cn": "audio/cn/w_000599.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000600": {
+      "cn": "audio/cn/w_000600.ogg",
+      "source": "kokoro"
+    },
+    "w_000601": {
+      "cn": "audio/cn/w_000601.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000602": {
+      "cn": "audio/cn/w_000602.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000603": {
+      "cn": "audio/cn/w_000603.ogg",
+      "source": "kokoro"
+    },
+    "w_000604": {
+      "cn": "audio/cn/w_000604.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000605": {
+      "cn": "audio/cn/w_000605.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000606": {
+      "cn": "audio/cn/w_000606.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000607": {
+      "cn": "audio/cn/w_000607.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000608": {
+      "cn": "audio/cn/w_000608.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000609": {
+      "cn": "audio/cn/w_000609.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000610": {
+      "cn": "audio/cn/w_000610.ogg",
+      "source": "kokoro"
+    },
+    "w_000611": {
+      "cn": "audio/cn/w_000611.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000612": {
+      "cn": "audio/cn/w_000612.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000613": {
+      "cn": "audio/cn/w_000613.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000614": {
+      "cn": "audio/cn/w_000614.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000615": {
+      "cn": "audio/cn/w_000615.ogg",
+      "source": "kokoro"
+    },
+    "w_000616": {
+      "cn": "audio/cn/w_000616.ogg",
+      "source": "kokoro"
+    },
+    "w_000617": {
+      "cn": "audio/cn/w_000617.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000618": {
+      "cn": "audio/cn/w_000618.ogg",
+      "source": "kokoro"
+    },
+    "w_000619": {
+      "cn": "audio/cn/w_000619.ogg",
+      "source": "kokoro"
+    },
+    "w_000620": {
+      "cn": "audio/cn/w_000620.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000621": {
+      "cn": "audio/cn/w_000621.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000622": {
+      "cn": "audio/cn/w_000622.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000623": {
+      "cn": "audio/cn/w_000623.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000624": {
+      "cn": "audio/cn/w_000624.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000625": {
+      "cn": "audio/cn/w_000625.ogg",
+      "source": "kokoro"
+    },
+    "w_000626": {
+      "cn": "audio/cn/w_000626.ogg",
+      "source": "kokoro"
+    },
+    "w_000627": {
+      "cn": "audio/cn/w_000627.ogg",
+      "source": "kokoro"
+    },
+    "w_000628": {
+      "cn": "audio/cn/w_000628.ogg",
+      "source": "kokoro"
+    },
+    "w_000629": {
+      "cn": "audio/cn/w_000629.ogg",
+      "source": "kokoro"
+    },
+    "w_000630": {
+      "cn": "audio/cn/w_000630.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000631": {
+      "cn": "audio/cn/w_000631.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000632": {
+      "cn": "audio/cn/w_000632.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000633": {
+      "cn": "audio/cn/w_000633.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000634": {
+      "cn": "audio/cn/w_000634.ogg",
+      "source": "kokoro"
+    },
+    "w_000635": {
+      "cn": "audio/cn/w_000635.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000636": {
+      "cn": "audio/cn/w_000636.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000637": {
+      "cn": "audio/cn/w_000637.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000638": {
+      "cn": "audio/cn/w_000638.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000639": {
+      "cn": "audio/cn/w_000639.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000640": {
+      "cn": "audio/cn/w_000640.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000641": {
+      "cn": "audio/cn/w_000641.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000642": {
+      "cn": "audio/cn/w_000642.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000643": {
+      "cn": "audio/cn/w_000643.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000644": {
+      "cn": "audio/cn/w_000644.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000645": {
+      "cn": "audio/cn/w_000645.ogg",
+      "source": "kokoro"
+    },
+    "w_000646": {
+      "cn": "audio/cn/w_000646.ogg",
+      "source": "kokoro"
+    },
+    "w_000647": {
+      "cn": "audio/cn/w_000647.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000648": {
+      "cn": "audio/cn/w_000648.ogg",
+      "source": "kokoro"
+    },
+    "w_000649": {
+      "cn": "audio/cn/w_000649.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000650": {
+      "cn": "audio/cn/w_000650.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000651": {
+      "cn": "audio/cn/w_000651.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000652": {
+      "cn": "audio/cn/w_000652.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000653": {
+      "cn": "audio/cn/w_000653.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000654": {
+      "cn": "audio/cn/w_000654.ogg",
+      "source": "kokoro"
+    },
+    "w_000655": {
+      "cn": "audio/cn/w_000655.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000656": {
+      "cn": "audio/cn/w_000656.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000657": {
+      "cn": "audio/cn/w_000657.ogg",
+      "source": "kokoro"
+    },
+    "w_000658": {
+      "cn": "audio/cn/w_000658.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000659": {
+      "cn": "audio/cn/w_000659.ogg",
+      "source": "kokoro"
+    },
+    "w_000660": {
+      "cn": "audio/cn/w_000660.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000661": {
+      "cn": "audio/cn/w_000661.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000662": {
+      "cn": "audio/cn/w_000662.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000663": {
+      "cn": "audio/cn/w_000663.ogg",
+      "source": "kokoro"
+    },
+    "w_000664": {
+      "cn": "audio/cn/w_000664.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000665": {
+      "cn": "audio/cn/w_000665.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000666": {
+      "cn": "audio/cn/w_000666.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000667": {
+      "cn": "audio/cn/w_000667.ogg",
+      "source": "kokoro"
+    },
+    "w_000668": {
+      "cn": "audio/cn/w_000668.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000669": {
+      "cn": "audio/cn/w_000669.ogg",
+      "source": "kokoro"
+    },
+    "w_000670": {
+      "cn": "audio/cn/w_000670.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000671": {
+      "cn": "audio/cn/w_000671.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000672": {
+      "cn": "audio/cn/w_000672.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000673": {
+      "cn": "audio/cn/w_000673.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000674": {
+      "cn": "audio/cn/w_000674.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000675": {
+      "cn": "audio/cn/w_000675.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000676": {
+      "cn": "audio/cn/w_000676.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000677": {
+      "cn": "audio/cn/w_000677.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000678": {
+      "cn": "audio/cn/w_000678.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000679": {
+      "cn": "audio/cn/w_000679.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000680": {
+      "cn": "audio/cn/w_000680.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000681": {
+      "cn": "audio/cn/w_000681.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000682": {
+      "cn": "audio/cn/w_000682.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000683": {
+      "cn": "audio/cn/w_000683.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000684": {
+      "cn": "audio/cn/w_000684.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000685": {
+      "cn": "audio/cn/w_000685.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000686": {
+      "cn": "audio/cn/w_000686.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000687": {
+      "cn": "audio/cn/w_000687.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000688": {
+      "cn": "audio/cn/w_000688.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000689": {
+      "cn": "audio/cn/w_000689.ogg",
+      "source": "kokoro"
+    },
+    "w_000690": {
+      "cn": "audio/cn/w_000690.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000691": {
+      "cn": "audio/cn/w_000691.ogg",
+      "source": "kokoro"
+    },
+    "w_000692": {
+      "cn": "audio/cn/w_000692.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000693": {
+      "cn": "audio/cn/w_000693.ogg",
+      "source": "kokoro"
+    },
+    "w_000694": {
+      "cn": "audio/cn/w_000694.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000695": {
+      "cn": "audio/cn/w_000695.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000696": {
+      "cn": "audio/cn/w_000696.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000697": {
+      "cn": "audio/cn/w_000697.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000698": {
+      "cn": "audio/cn/w_000698.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000699": {
+      "cn": "audio/cn/w_000699.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000700": {
+      "cn": "audio/cn/w_000700.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000701": {
+      "cn": "audio/cn/w_000701.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000702": {
+      "cn": "audio/cn/w_000702.ogg",
+      "source": "kokoro"
+    },
+    "w_000703": {
+      "cn": "audio/cn/w_000703.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000704": {
+      "cn": "audio/cn/w_000704.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000705": {
+      "cn": "audio/cn/w_000705.ogg",
+      "source": "kokoro"
+    },
+    "w_000706": {
+      "cn": "audio/cn/w_000706.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000707": {
+      "cn": "audio/cn/w_000707.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000708": {
+      "cn": "audio/cn/w_000708.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000709": {
+      "cn": "audio/cn/w_000709.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000710": {
+      "cn": "audio/cn/w_000710.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000711": {
+      "cn": "audio/cn/w_000711.ogg",
+      "source": "kokoro"
+    },
+    "w_000712": {
+      "cn": "audio/cn/w_000712.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000713": {
+      "cn": "audio/cn/w_000713.ogg",
+      "source": "kokoro"
+    },
+    "w_000714": {
+      "cn": "audio/cn/w_000714.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000715": {
+      "cn": "audio/cn/w_000715.ogg",
+      "source": "kokoro"
+    },
+    "w_000716": {
+      "cn": "audio/cn/w_000716.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000717": {
+      "cn": "audio/cn/w_000717.ogg",
+      "source": "kokoro"
+    },
+    "w_000718": {
+      "cn": "audio/cn/w_000718.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000719": {
+      "cn": "audio/cn/w_000719.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000720": {
+      "cn": "audio/cn/w_000720.ogg",
+      "source": "kokoro"
+    },
+    "w_000721": {
+      "cn": "audio/cn/w_000721.ogg",
+      "source": "kokoro"
+    },
+    "w_000722": {
+      "cn": "audio/cn/w_000722.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000723": {
+      "cn": "audio/cn/w_000723.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000724": {
+      "cn": "audio/cn/w_000724.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000725": {
+      "cn": "audio/cn/w_000725.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000726": {
+      "cn": "audio/cn/w_000726.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000727": {
+      "cn": "audio/cn/w_000727.ogg",
+      "source": "kokoro"
+    },
+    "w_000728": {
+      "cn": "audio/cn/w_000728.ogg",
+      "source": "kokoro"
+    },
+    "w_000729": {
+      "cn": "audio/cn/w_000729.ogg",
+      "source": "kokoro"
+    },
+    "w_000730": {
+      "cn": "audio/cn/w_000730.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000731": {
+      "cn": "audio/cn/w_000731.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000732": {
+      "cn": "audio/cn/w_000732.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000733": {
+      "cn": "audio/cn/w_000733.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000734": {
+      "cn": "audio/cn/w_000734.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000735": {
+      "cn": "audio/cn/w_000735.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000736": {
+      "cn": "audio/cn/w_000736.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000737": {
+      "cn": "audio/cn/w_000737.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000738": {
+      "cn": "audio/cn/w_000738.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000739": {
+      "cn": "audio/cn/w_000739.ogg",
+      "source": "kokoro"
+    },
+    "w_000740": {
+      "cn": "audio/cn/w_000740.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000741": {
+      "cn": "audio/cn/w_000741.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000742": {
+      "cn": "audio/cn/w_000742.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000743": {
+      "cn": "audio/cn/w_000743.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000744": {
+      "cn": "audio/cn/w_000744.ogg",
+      "source": "kokoro"
+    },
+    "w_000745": {
+      "cn": "audio/cn/w_000745.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000746": {
+      "cn": "audio/cn/w_000746.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000747": {
+      "cn": "audio/cn/w_000747.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000748": {
+      "cn": "audio/cn/w_000748.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000749": {
+      "cn": "audio/cn/w_000749.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000750": {
+      "cn": "audio/cn/w_000750.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000751": {
+      "cn": "audio/cn/w_000751.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000752": {
+      "cn": "audio/cn/w_000752.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000753": {
+      "cn": "audio/cn/w_000753.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000754": {
+      "cn": "audio/cn/w_000754.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000755": {
+      "cn": "audio/cn/w_000755.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000756": {
+      "cn": "audio/cn/w_000756.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000757": {
+      "cn": "audio/cn/w_000757.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000758": {
+      "cn": "audio/cn/w_000758.ogg",
+      "source": "kokoro"
+    },
+    "w_000759": {
+      "cn": "audio/cn/w_000759.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000760": {
+      "cn": "audio/cn/w_000760.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000761": {
+      "cn": "audio/cn/w_000761.ogg",
+      "source": "kokoro"
+    },
+    "w_000762": {
+      "cn": "audio/cn/w_000762.ogg",
+      "source": "kokoro"
+    },
+    "w_000763": {
+      "cn": "audio/cn/w_000763.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000764": {
+      "cn": "audio/cn/w_000764.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000765": {
+      "cn": "audio/cn/w_000765.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000766": {
+      "cn": "audio/cn/w_000766.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000767": {
+      "cn": "audio/cn/w_000767.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000768": {
+      "cn": "audio/cn/w_000768.ogg",
+      "source": "kokoro"
+    },
+    "w_000769": {
+      "cn": "audio/cn/w_000769.ogg",
+      "source": "kokoro"
+    },
+    "w_000770": {
+      "cn": "audio/cn/w_000770.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000771": {
+      "cn": "audio/cn/w_000771.ogg",
+      "source": "kokoro"
+    },
+    "w_000772": {
+      "cn": "audio/cn/w_000772.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000773": {
+      "cn": "audio/cn/w_000773.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000774": {
+      "cn": "audio/cn/w_000774.ogg",
+      "source": "kokoro"
+    },
+    "w_000775": {
+      "cn": "audio/cn/w_000775.ogg",
+      "source": "kokoro"
+    },
+    "w_000776": {
+      "cn": "audio/cn/w_000776.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000777": {
+      "cn": "audio/cn/w_000777.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000778": {
+      "cn": "audio/cn/w_000778.ogg",
+      "source": "kokoro"
+    },
+    "w_000779": {
+      "cn": "audio/cn/w_000779.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000780": {
+      "cn": "audio/cn/w_000780.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000781": {
+      "cn": "audio/cn/w_000781.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000782": {
+      "cn": "audio/cn/w_000782.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000783": {
+      "cn": "audio/cn/w_000783.ogg",
+      "source": "kokoro"
+    },
+    "w_000784": {
+      "cn": "audio/cn/w_000784.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000785": {
+      "cn": "audio/cn/w_000785.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000786": {
+      "cn": "audio/cn/w_000786.ogg",
+      "source": "kokoro"
+    },
+    "w_000787": {
+      "cn": "audio/cn/w_000787.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000788": {
+      "cn": "audio/cn/w_000788.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000789": {
+      "cn": "audio/cn/w_000789.ogg",
+      "source": "kokoro"
+    },
+    "w_000790": {
+      "cn": "audio/cn/w_000790.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000791": {
+      "cn": "audio/cn/w_000791.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000792": {
+      "cn": "audio/cn/w_000792.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000793": {
+      "cn": "audio/cn/w_000793.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000794": {
+      "cn": "audio/cn/w_000794.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000795": {
+      "cn": "audio/cn/w_000795.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000796": {
+      "cn": "audio/cn/w_000796.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000797": {
+      "cn": "audio/cn/w_000797.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000798": {
+      "cn": "audio/cn/w_000798.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000799": {
+      "cn": "audio/cn/w_000799.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000800": {
+      "cn": "audio/cn/w_000800.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000801": {
+      "cn": "audio/cn/w_000801.ogg",
+      "source": "kokoro"
+    },
+    "w_000802": {
+      "cn": "audio/cn/w_000802.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000803": {
+      "cn": "audio/cn/w_000803.ogg",
+      "source": "kokoro"
+    },
+    "w_000804": {
+      "cn": "audio/cn/w_000804.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000805": {
+      "cn": "audio/cn/w_000805.ogg",
+      "source": "kokoro"
+    },
+    "w_000806": {
+      "cn": "audio/cn/w_000806.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000807": {
+      "cn": "audio/cn/w_000807.ogg",
+      "source": "kokoro"
+    },
+    "w_000808": {
+      "cn": "audio/cn/w_000808.ogg",
+      "source": "kokoro"
+    },
+    "w_000809": {
+      "cn": "audio/cn/w_000809.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000810": {
+      "cn": "audio/cn/w_000810.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000811": {
+      "cn": "audio/cn/w_000811.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000812": {
+      "cn": "audio/cn/w_000812.ogg",
+      "source": "kokoro"
+    },
+    "w_000813": {
+      "cn": "audio/cn/w_000813.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000814": {
+      "cn": "audio/cn/w_000814.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000815": {
+      "cn": "audio/cn/w_000815.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000816": {
+      "cn": "audio/cn/w_000816.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000817": {
+      "cn": "audio/cn/w_000817.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000818": {
+      "cn": "audio/cn/w_000818.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000819": {
+      "cn": "audio/cn/w_000819.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000820": {
+      "cn": "audio/cn/w_000820.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000821": {
+      "cn": "audio/cn/w_000821.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000822": {
+      "cn": "audio/cn/w_000822.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000823": {
+      "cn": "audio/cn/w_000823.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000824": {
+      "cn": "audio/cn/w_000824.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000825": {
+      "cn": "audio/cn/w_000825.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000826": {
+      "cn": "audio/cn/w_000826.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000827": {
+      "cn": "audio/cn/w_000827.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000828": {
+      "cn": "audio/cn/w_000828.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000829": {
+      "cn": "audio/cn/w_000829.ogg",
+      "source": "kokoro"
+    },
+    "w_000830": {
+      "cn": "audio/cn/w_000830.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000831": {
+      "cn": "audio/cn/w_000831.ogg",
+      "source": "kokoro"
+    },
+    "w_000832": {
+      "cn": "audio/cn/w_000832.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000833": {
+      "cn": "audio/cn/w_000833.ogg",
+      "source": "kokoro"
+    },
+    "w_000834": {
+      "cn": "audio/cn/w_000834.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000835": {
+      "cn": "audio/cn/w_000835.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000836": {
+      "cn": "audio/cn/w_000836.ogg",
+      "source": "kokoro"
+    },
+    "w_000837": {
+      "cn": "audio/cn/w_000837.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000838": {
+      "cn": "audio/cn/w_000838.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000839": {
+      "cn": "audio/cn/w_000839.ogg",
+      "source": "kokoro"
+    },
+    "w_000840": {
+      "cn": "audio/cn/w_000840.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000841": {
+      "cn": "audio/cn/w_000841.ogg",
+      "source": "kokoro"
+    },
+    "w_000842": {
+      "cn": "audio/cn/w_000842.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000843": {
+      "cn": "audio/cn/w_000843.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000844": {
+      "cn": "audio/cn/w_000844.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000845": {
+      "cn": "audio/cn/w_000845.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000846": {
+      "cn": "audio/cn/w_000846.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000847": {
+      "cn": "audio/cn/w_000847.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000848": {
+      "cn": "audio/cn/w_000848.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000849": {
+      "cn": "audio/cn/w_000849.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000850": {
+      "cn": "audio/cn/w_000850.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000851": {
+      "cn": "audio/cn/w_000851.ogg",
+      "source": "kokoro"
+    },
+    "w_000852": {
+      "cn": "audio/cn/w_000852.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000853": {
+      "cn": "audio/cn/w_000853.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000854": {
+      "cn": "audio/cn/w_000854.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000855": {
+      "cn": "audio/cn/w_000855.ogg",
+      "source": "kokoro"
+    },
+    "w_000856": {
+      "cn": "audio/cn/w_000856.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000857": {
+      "cn": "audio/cn/w_000857.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000858": {
+      "cn": "audio/cn/w_000858.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000859": {
+      "cn": "audio/cn/w_000859.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000860": {
+      "cn": "audio/cn/w_000860.ogg",
+      "source": "kokoro"
+    },
+    "w_000861": {
+      "cn": "audio/cn/w_000861.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000862": {
+      "cn": "audio/cn/w_000862.ogg",
+      "source": "kokoro"
+    },
+    "w_000863": {
+      "cn": "audio/cn/w_000863.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000864": {
+      "cn": "audio/cn/w_000864.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000865": {
+      "cn": "audio/cn/w_000865.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000866": {
+      "cn": "audio/cn/w_000866.ogg",
+      "source": "kokoro"
+    },
+    "w_000867": {
+      "cn": "audio/cn/w_000867.ogg",
+      "source": "kokoro"
+    },
+    "w_000868": {
+      "cn": "audio/cn/w_000868.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000869": {
+      "cn": "audio/cn/w_000869.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000870": {
+      "cn": "audio/cn/w_000870.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000871": {
+      "cn": "audio/cn/w_000871.ogg",
+      "source": "kokoro"
+    },
+    "w_000872": {
+      "cn": "audio/cn/w_000872.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000873": {
+      "cn": "audio/cn/w_000873.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000874": {
+      "cn": "audio/cn/w_000874.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000875": {
+      "cn": "audio/cn/w_000875.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000876": {
+      "cn": "audio/cn/w_000876.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000877": {
+      "cn": "audio/cn/w_000877.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000878": {
+      "cn": "audio/cn/w_000878.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000879": {
+      "cn": "audio/cn/w_000879.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000880": {
+      "cn": "audio/cn/w_000880.ogg",
+      "source": "kokoro"
+    },
+    "w_000881": {
+      "cn": "audio/cn/w_000881.ogg",
+      "source": "kokoro"
+    },
+    "w_000882": {
+      "cn": "audio/cn/w_000882.ogg",
+      "source": "kokoro"
+    },
+    "w_000883": {
+      "cn": "audio/cn/w_000883.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000884": {
+      "cn": "audio/cn/w_000884.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000885": {
+      "cn": "audio/cn/w_000885.ogg",
+      "source": "kokoro"
+    },
+    "w_000886": {
+      "cn": "audio/cn/w_000886.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000887": {
+      "cn": "audio/cn/w_000887.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000888": {
+      "cn": "audio/cn/w_000888.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000889": {
+      "cn": "audio/cn/w_000889.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000890": {
+      "cn": "audio/cn/w_000890.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000891": {
+      "cn": "audio/cn/w_000891.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000892": {
+      "cn": "audio/cn/w_000892.ogg",
+      "source": "kokoro"
+    },
+    "w_000893": {
+      "cn": "audio/cn/w_000893.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000894": {
+      "cn": "audio/cn/w_000894.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000895": {
+      "cn": "audio/cn/w_000895.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000896": {
+      "cn": "audio/cn/w_000896.ogg",
+      "source": "kokoro"
+    },
+    "w_000897": {
+      "cn": "audio/cn/w_000897.ogg",
+      "source": "kokoro"
+    },
+    "w_000898": {
+      "cn": "audio/cn/w_000898.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000899": {
+      "cn": "audio/cn/w_000899.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000900": {
+      "cn": "audio/cn/w_000900.ogg",
+      "source": "kokoro"
+    },
+    "w_000901": {
+      "cn": "audio/cn/w_000901.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000902": {
+      "cn": "audio/cn/w_000902.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000903": {
+      "cn": "audio/cn/w_000903.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000904": {
+      "cn": "audio/cn/w_000904.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000905": {
+      "cn": "audio/cn/w_000905.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000906": {
+      "cn": "audio/cn/w_000906.ogg",
+      "source": "kokoro"
+    },
+    "w_000907": {
+      "cn": "audio/cn/w_000907.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000908": {
+      "cn": "audio/cn/w_000908.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000909": {
+      "cn": "audio/cn/w_000909.ogg",
+      "source": "kokoro"
+    },
+    "w_000910": {
+      "cn": "audio/cn/w_000910.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000911": {
+      "cn": "audio/cn/w_000911.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000912": {
+      "cn": "audio/cn/w_000912.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000913": {
+      "cn": "audio/cn/w_000913.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000914": {
+      "cn": "audio/cn/w_000914.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000915": {
+      "cn": "audio/cn/w_000915.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000916": {
+      "cn": "audio/cn/w_000916.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000917": {
+      "cn": "audio/cn/w_000917.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000918": {
+      "cn": "audio/cn/w_000918.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000919": {
+      "cn": "audio/cn/w_000919.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000920": {
+      "cn": "audio/cn/w_000920.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000921": {
+      "cn": "audio/cn/w_000921.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000922": {
+      "cn": "audio/cn/w_000922.ogg",
+      "source": "kokoro"
+    },
+    "w_000923": {
+      "cn": "audio/cn/w_000923.ogg",
+      "source": "kokoro"
+    },
+    "w_000924": {
+      "cn": "audio/cn/w_000924.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000925": {
+      "cn": "audio/cn/w_000925.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000926": {
+      "cn": "audio/cn/w_000926.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000927": {
+      "cn": "audio/cn/w_000927.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000928": {
+      "cn": "audio/cn/w_000928.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000929": {
+      "cn": "audio/cn/w_000929.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000930": {
+      "cn": "audio/cn/w_000930.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000931": {
+      "cn": "audio/cn/w_000931.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000932": {
+      "cn": "audio/cn/w_000932.ogg",
+      "source": "kokoro"
+    },
+    "w_000933": {
+      "cn": "audio/cn/w_000933.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000934": {
+      "cn": "audio/cn/w_000934.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000935": {
+      "cn": "audio/cn/w_000935.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000936": {
+      "cn": "audio/cn/w_000936.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000937": {
+      "cn": "audio/cn/w_000937.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000938": {
+      "cn": "audio/cn/w_000938.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000939": {
+      "cn": "audio/cn/w_000939.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000940": {
+      "cn": "audio/cn/w_000940.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000941": {
+      "cn": "audio/cn/w_000941.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000942": {
+      "cn": "audio/cn/w_000942.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000943": {
+      "cn": "audio/cn/w_000943.ogg",
+      "source": "kokoro"
+    },
+    "w_000944": {
+      "cn": "audio/cn/w_000944.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000945": {
+      "cn": "audio/cn/w_000945.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000946": {
+      "cn": "audio/cn/w_000946.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000947": {
+      "cn": "audio/cn/w_000947.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000948": {
+      "cn": "audio/cn/w_000948.ogg",
+      "source": "kokoro"
+    },
+    "w_000949": {
+      "cn": "audio/cn/w_000949.ogg",
+      "source": "kokoro"
+    },
+    "w_000950": {
+      "cn": "audio/cn/w_000950.ogg",
+      "source": "kokoro"
+    },
+    "w_000951": {
+      "cn": "audio/cn/w_000951.ogg",
+      "source": "kokoro"
+    },
+    "w_000952": {
+      "cn": "audio/cn/w_000952.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000953": {
+      "cn": "audio/cn/w_000953.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000954": {
+      "cn": "audio/cn/w_000954.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000955": {
+      "cn": "audio/cn/w_000955.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000956": {
+      "cn": "audio/cn/w_000956.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000957": {
+      "cn": "audio/cn/w_000957.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000958": {
+      "cn": "audio/cn/w_000958.ogg",
+      "source": "kokoro"
+    },
+    "w_000959": {
+      "cn": "audio/cn/w_000959.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000960": {
+      "cn": "audio/cn/w_000960.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000961": {
+      "cn": "audio/cn/w_000961.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000962": {
+      "cn": "audio/cn/w_000962.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000963": {
+      "cn": "audio/cn/w_000963.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000964": {
+      "cn": "audio/cn/w_000964.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000965": {
+      "cn": "audio/cn/w_000965.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000966": {
+      "cn": "audio/cn/w_000966.ogg",
+      "source": "kokoro"
+    },
+    "w_000967": {
+      "cn": "audio/cn/w_000967.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000968": {
+      "cn": "audio/cn/w_000968.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000969": {
+      "cn": "audio/cn/w_000969.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000970": {
+      "cn": "audio/cn/w_000970.ogg",
+      "source": "kokoro"
+    },
+    "w_000971": {
+      "cn": "audio/cn/w_000971.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000972": {
+      "cn": "audio/cn/w_000972.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000973": {
+      "cn": "audio/cn/w_000973.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000974": {
+      "cn": "audio/cn/w_000974.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000975": {
+      "cn": "audio/cn/w_000975.ogg",
+      "source": "kokoro"
+    },
+    "w_000976": {
+      "cn": "audio/cn/w_000976.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000977": {
+      "cn": "audio/cn/w_000977.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000978": {
+      "cn": "audio/cn/w_000978.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000979": {
+      "cn": "audio/cn/w_000979.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000980": {
+      "cn": "audio/cn/w_000980.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000981": {
+      "cn": "audio/cn/w_000981.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000982": {
+      "cn": "audio/cn/w_000982.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000983": {
+      "cn": "audio/cn/w_000983.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000984": {
+      "cn": "audio/cn/w_000984.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000985": {
+      "cn": "audio/cn/w_000985.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000986": {
+      "cn": "audio/cn/w_000986.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000987": {
+      "cn": "audio/cn/w_000987.ogg",
+      "source": "kokoro"
+    },
+    "w_000988": {
+      "cn": "audio/cn/w_000988.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000989": {
+      "cn": "audio/cn/w_000989.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000990": {
+      "cn": "audio/cn/w_000990.ogg",
+      "source": "kokoro"
+    },
+    "w_000991": {
+      "cn": "audio/cn/w_000991.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000992": {
+      "cn": "audio/cn/w_000992.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000993": {
+      "cn": "audio/cn/w_000993.ogg",
+      "source": "kokoro"
+    },
+    "w_000994": {
+      "cn": "audio/cn/w_000994.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000995": {
+      "cn": "audio/cn/w_000995.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000996": {
+      "cn": "audio/cn/w_000996.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000997": {
+      "cn": "audio/cn/w_000997.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000998": {
+      "cn": "audio/cn/w_000998.ogg",
+      "source": "audio-cmn"
+    },
+    "w_000999": {
+      "cn": "audio/cn/w_000999.ogg",
+      "source": "kokoro"
+    },
+    "w_001000": {
+      "cn": "audio/cn/w_001000.ogg",
+      "source": "kokoro"
+    },
+    "w_001001": {
+      "cn": "audio/cn/w_001001.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001002": {
+      "cn": "audio/cn/w_001002.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001003": {
+      "cn": "audio/cn/w_001003.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001004": {
+      "cn": "audio/cn/w_001004.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001005": {
+      "cn": "audio/cn/w_001005.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001006": {
+      "cn": "audio/cn/w_001006.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001007": {
+      "cn": "audio/cn/w_001007.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001008": {
+      "cn": "audio/cn/w_001008.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001009": {
+      "cn": "audio/cn/w_001009.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001010": {
+      "cn": "audio/cn/w_001010.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001011": {
+      "cn": "audio/cn/w_001011.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001012": {
+      "cn": "audio/cn/w_001012.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001013": {
+      "cn": "audio/cn/w_001013.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001014": {
+      "cn": "audio/cn/w_001014.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001015": {
+      "cn": "audio/cn/w_001015.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001016": {
+      "cn": "audio/cn/w_001016.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001017": {
+      "cn": "audio/cn/w_001017.ogg",
+      "source": "kokoro"
+    },
+    "w_001018": {
+      "cn": "audio/cn/w_001018.ogg",
+      "source": "kokoro"
+    },
+    "w_001019": {
+      "cn": "audio/cn/w_001019.ogg",
+      "source": "kokoro"
+    },
+    "w_001020": {
+      "cn": "audio/cn/w_001020.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001021": {
+      "cn": "audio/cn/w_001021.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001022": {
+      "cn": "audio/cn/w_001022.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001023": {
+      "cn": "audio/cn/w_001023.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001024": {
+      "cn": "audio/cn/w_001024.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001025": {
+      "cn": "audio/cn/w_001025.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001026": {
+      "cn": "audio/cn/w_001026.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001027": {
+      "cn": "audio/cn/w_001027.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001028": {
+      "cn": "audio/cn/w_001028.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001029": {
+      "cn": "audio/cn/w_001029.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001030": {
+      "cn": "audio/cn/w_001030.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001031": {
+      "cn": "audio/cn/w_001031.ogg",
+      "source": "kokoro"
+    },
+    "w_001032": {
+      "cn": "audio/cn/w_001032.ogg",
+      "source": "kokoro"
+    },
+    "w_001033": {
+      "cn": "audio/cn/w_001033.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001034": {
+      "cn": "audio/cn/w_001034.ogg",
+      "source": "kokoro"
+    },
+    "w_001035": {
+      "cn": "audio/cn/w_001035.ogg",
+      "source": "kokoro"
+    },
+    "w_001036": {
+      "cn": "audio/cn/w_001036.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001037": {
+      "cn": "audio/cn/w_001037.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001038": {
+      "cn": "audio/cn/w_001038.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001039": {
+      "cn": "audio/cn/w_001039.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001040": {
+      "cn": "audio/cn/w_001040.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001041": {
+      "cn": "audio/cn/w_001041.ogg",
+      "source": "kokoro"
+    },
+    "w_001042": {
+      "cn": "audio/cn/w_001042.ogg",
+      "source": "kokoro"
+    },
+    "w_001043": {
+      "cn": "audio/cn/w_001043.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001044": {
+      "cn": "audio/cn/w_001044.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001045": {
+      "cn": "audio/cn/w_001045.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001046": {
+      "cn": "audio/cn/w_001046.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001047": {
+      "cn": "audio/cn/w_001047.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001048": {
+      "cn": "audio/cn/w_001048.ogg",
+      "source": "kokoro"
+    },
+    "w_001049": {
+      "cn": "audio/cn/w_001049.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001050": {
+      "cn": "audio/cn/w_001050.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001051": {
+      "cn": "audio/cn/w_001051.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001052": {
+      "cn": "audio/cn/w_001052.ogg",
+      "source": "kokoro"
+    },
+    "w_001053": {
+      "cn": "audio/cn/w_001053.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001054": {
+      "cn": "audio/cn/w_001054.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001055": {
+      "cn": "audio/cn/w_001055.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001056": {
+      "cn": "audio/cn/w_001056.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001057": {
+      "cn": "audio/cn/w_001057.ogg",
+      "source": "kokoro"
+    },
+    "w_001058": {
+      "cn": "audio/cn/w_001058.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001059": {
+      "cn": "audio/cn/w_001059.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001060": {
+      "cn": "audio/cn/w_001060.ogg",
+      "source": "kokoro"
+    },
+    "w_001061": {
+      "cn": "audio/cn/w_001061.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001062": {
+      "cn": "audio/cn/w_001062.ogg",
+      "source": "kokoro"
+    },
+    "w_001063": {
+      "cn": "audio/cn/w_001063.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001064": {
+      "cn": "audio/cn/w_001064.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001065": {
+      "cn": "audio/cn/w_001065.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001066": {
+      "cn": "audio/cn/w_001066.ogg",
+      "source": "kokoro"
+    },
+    "w_001067": {
+      "cn": "audio/cn/w_001067.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001068": {
+      "cn": "audio/cn/w_001068.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001069": {
+      "cn": "audio/cn/w_001069.ogg",
+      "source": "kokoro"
+    },
+    "w_001070": {
+      "cn": "audio/cn/w_001070.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001071": {
+      "cn": "audio/cn/w_001071.ogg",
+      "source": "kokoro"
+    },
+    "w_001072": {
+      "cn": "audio/cn/w_001072.ogg",
+      "source": "kokoro"
+    },
+    "w_001073": {
+      "cn": "audio/cn/w_001073.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001074": {
+      "cn": "audio/cn/w_001074.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001075": {
+      "cn": "audio/cn/w_001075.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001076": {
+      "cn": "audio/cn/w_001076.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001077": {
+      "cn": "audio/cn/w_001077.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001078": {
+      "cn": "audio/cn/w_001078.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001079": {
+      "cn": "audio/cn/w_001079.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001080": {
+      "cn": "audio/cn/w_001080.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001081": {
+      "cn": "audio/cn/w_001081.ogg",
+      "source": "kokoro"
+    },
+    "w_001082": {
+      "cn": "audio/cn/w_001082.ogg",
+      "source": "kokoro"
+    },
+    "w_001083": {
+      "cn": "audio/cn/w_001083.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001084": {
+      "cn": "audio/cn/w_001084.ogg",
+      "source": "kokoro"
+    },
+    "w_001085": {
+      "cn": "audio/cn/w_001085.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001086": {
+      "cn": "audio/cn/w_001086.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001087": {
+      "cn": "audio/cn/w_001087.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001088": {
+      "cn": "audio/cn/w_001088.ogg",
+      "source": "kokoro"
+    },
+    "w_001089": {
+      "cn": "audio/cn/w_001089.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001090": {
+      "cn": "audio/cn/w_001090.ogg",
+      "source": "kokoro"
+    },
+    "w_001091": {
+      "cn": "audio/cn/w_001091.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001092": {
+      "cn": "audio/cn/w_001092.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001093": {
+      "cn": "audio/cn/w_001093.ogg",
+      "source": "kokoro"
+    },
+    "w_001094": {
+      "cn": "audio/cn/w_001094.ogg",
+      "source": "kokoro"
+    },
+    "w_001095": {
+      "cn": "audio/cn/w_001095.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001096": {
+      "cn": "audio/cn/w_001096.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001097": {
+      "cn": "audio/cn/w_001097.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001098": {
+      "cn": "audio/cn/w_001098.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001099": {
+      "cn": "audio/cn/w_001099.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001100": {
+      "cn": "audio/cn/w_001100.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001101": {
+      "cn": "audio/cn/w_001101.ogg",
+      "source": "kokoro"
+    },
+    "w_001102": {
+      "cn": "audio/cn/w_001102.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001103": {
+      "cn": "audio/cn/w_001103.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001104": {
+      "cn": "audio/cn/w_001104.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001105": {
+      "cn": "audio/cn/w_001105.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001106": {
+      "cn": "audio/cn/w_001106.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001107": {
+      "cn": "audio/cn/w_001107.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001108": {
+      "cn": "audio/cn/w_001108.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001109": {
+      "cn": "audio/cn/w_001109.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001110": {
+      "cn": "audio/cn/w_001110.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001111": {
+      "cn": "audio/cn/w_001111.ogg",
+      "source": "kokoro"
+    },
+    "w_001112": {
+      "cn": "audio/cn/w_001112.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001113": {
+      "cn": "audio/cn/w_001113.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001114": {
+      "cn": "audio/cn/w_001114.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001115": {
+      "cn": "audio/cn/w_001115.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001116": {
+      "cn": "audio/cn/w_001116.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001117": {
+      "cn": "audio/cn/w_001117.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001118": {
+      "cn": "audio/cn/w_001118.ogg",
+      "source": "kokoro"
+    },
+    "w_001119": {
+      "cn": "audio/cn/w_001119.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001120": {
+      "cn": "audio/cn/w_001120.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001121": {
+      "cn": "audio/cn/w_001121.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001122": {
+      "cn": "audio/cn/w_001122.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001123": {
+      "cn": "audio/cn/w_001123.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001124": {
+      "cn": "audio/cn/w_001124.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001125": {
+      "cn": "audio/cn/w_001125.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001126": {
+      "cn": "audio/cn/w_001126.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001127": {
+      "cn": "audio/cn/w_001127.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001128": {
+      "cn": "audio/cn/w_001128.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001129": {
+      "cn": "audio/cn/w_001129.ogg",
+      "source": "kokoro"
+    },
+    "w_001130": {
+      "cn": "audio/cn/w_001130.ogg",
+      "source": "kokoro"
+    },
+    "w_001131": {
+      "cn": "audio/cn/w_001131.ogg",
+      "source": "kokoro"
+    },
+    "w_001132": {
+      "cn": "audio/cn/w_001132.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001133": {
+      "cn": "audio/cn/w_001133.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001134": {
+      "cn": "audio/cn/w_001134.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001135": {
+      "cn": "audio/cn/w_001135.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001136": {
+      "cn": "audio/cn/w_001136.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001137": {
+      "cn": "audio/cn/w_001137.ogg",
+      "source": "kokoro"
+    },
+    "w_001138": {
+      "cn": "audio/cn/w_001138.ogg",
+      "source": "kokoro"
+    },
+    "w_001139": {
+      "cn": "audio/cn/w_001139.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001140": {
+      "cn": "audio/cn/w_001140.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001141": {
+      "cn": "audio/cn/w_001141.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001142": {
+      "cn": "audio/cn/w_001142.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001143": {
+      "cn": "audio/cn/w_001143.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001144": {
+      "cn": "audio/cn/w_001144.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001145": {
+      "cn": "audio/cn/w_001145.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001146": {
+      "cn": "audio/cn/w_001146.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001147": {
+      "cn": "audio/cn/w_001147.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001148": {
+      "cn": "audio/cn/w_001148.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001149": {
+      "cn": "audio/cn/w_001149.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001150": {
+      "cn": "audio/cn/w_001150.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001151": {
+      "cn": "audio/cn/w_001151.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001152": {
+      "cn": "audio/cn/w_001152.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001153": {
+      "cn": "audio/cn/w_001153.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001154": {
+      "cn": "audio/cn/w_001154.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001155": {
+      "cn": "audio/cn/w_001155.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001156": {
+      "cn": "audio/cn/w_001156.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001157": {
+      "cn": "audio/cn/w_001157.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001158": {
+      "cn": "audio/cn/w_001158.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001159": {
+      "cn": "audio/cn/w_001159.ogg",
+      "source": "kokoro"
+    },
+    "w_001160": {
+      "cn": "audio/cn/w_001160.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001161": {
+      "cn": "audio/cn/w_001161.ogg",
+      "source": "kokoro"
+    },
+    "w_001162": {
+      "cn": "audio/cn/w_001162.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001163": {
+      "cn": "audio/cn/w_001163.ogg",
+      "source": "kokoro"
+    },
+    "w_001164": {
+      "cn": "audio/cn/w_001164.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001165": {
+      "cn": "audio/cn/w_001165.ogg",
+      "source": "kokoro"
+    },
+    "w_001166": {
+      "cn": "audio/cn/w_001166.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001167": {
+      "cn": "audio/cn/w_001167.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001168": {
+      "cn": "audio/cn/w_001168.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001169": {
+      "cn": "audio/cn/w_001169.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001170": {
+      "cn": "audio/cn/w_001170.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001171": {
+      "cn": "audio/cn/w_001171.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001172": {
+      "cn": "audio/cn/w_001172.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001173": {
+      "cn": "audio/cn/w_001173.ogg",
+      "source": "kokoro"
+    },
+    "w_001174": {
+      "cn": "audio/cn/w_001174.ogg",
+      "source": "kokoro"
+    },
+    "w_001175": {
+      "cn": "audio/cn/w_001175.ogg",
+      "source": "kokoro"
+    },
+    "w_001176": {
+      "cn": "audio/cn/w_001176.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001177": {
+      "cn": "audio/cn/w_001177.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001178": {
+      "cn": "audio/cn/w_001178.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001179": {
+      "cn": "audio/cn/w_001179.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001180": {
+      "cn": "audio/cn/w_001180.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001181": {
+      "cn": "audio/cn/w_001181.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001182": {
+      "cn": "audio/cn/w_001182.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001183": {
+      "cn": "audio/cn/w_001183.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001184": {
+      "cn": "audio/cn/w_001184.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001185": {
+      "cn": "audio/cn/w_001185.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001186": {
+      "cn": "audio/cn/w_001186.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001187": {
+      "cn": "audio/cn/w_001187.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001188": {
+      "cn": "audio/cn/w_001188.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001189": {
+      "cn": "audio/cn/w_001189.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001190": {
+      "cn": "audio/cn/w_001190.ogg",
+      "source": "kokoro"
+    },
+    "w_001191": {
+      "cn": "audio/cn/w_001191.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001192": {
+      "cn": "audio/cn/w_001192.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001193": {
+      "cn": "audio/cn/w_001193.ogg",
+      "source": "kokoro"
+    },
+    "w_001194": {
+      "cn": "audio/cn/w_001194.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001195": {
+      "cn": "audio/cn/w_001195.ogg",
+      "source": "kokoro"
+    },
+    "w_001196": {
+      "cn": "audio/cn/w_001196.ogg",
+      "source": "kokoro"
+    },
+    "w_001197": {
+      "cn": "audio/cn/w_001197.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001198": {
+      "cn": "audio/cn/w_001198.ogg",
+      "source": "kokoro"
+    },
+    "w_001199": {
+      "cn": "audio/cn/w_001199.ogg",
+      "source": "kokoro"
+    },
+    "w_001200": {
+      "cn": "audio/cn/w_001200.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001201": {
+      "cn": "audio/cn/w_001201.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001202": {
+      "cn": "audio/cn/w_001202.ogg",
+      "source": "kokoro"
+    },
+    "w_001203": {
+      "cn": "audio/cn/w_001203.ogg",
+      "source": "kokoro"
+    },
+    "w_001204": {
+      "cn": "audio/cn/w_001204.ogg",
+      "source": "kokoro"
+    },
+    "w_001205": {
+      "cn": "audio/cn/w_001205.ogg",
+      "source": "kokoro"
+    },
+    "w_001206": {
+      "cn": "audio/cn/w_001206.ogg",
+      "source": "kokoro"
+    },
+    "w_001207": {
+      "cn": "audio/cn/w_001207.ogg",
+      "source": "kokoro"
+    },
+    "w_001208": {
+      "cn": "audio/cn/w_001208.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001209": {
+      "cn": "audio/cn/w_001209.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001210": {
+      "cn": "audio/cn/w_001210.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001211": {
+      "cn": "audio/cn/w_001211.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001212": {
+      "cn": "audio/cn/w_001212.ogg",
+      "source": "kokoro"
+    },
+    "w_001213": {
+      "cn": "audio/cn/w_001213.ogg",
+      "source": "kokoro"
+    },
+    "w_001214": {
+      "cn": "audio/cn/w_001214.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001215": {
+      "cn": "audio/cn/w_001215.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001216": {
+      "cn": "audio/cn/w_001216.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001217": {
+      "cn": "audio/cn/w_001217.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001218": {
+      "cn": "audio/cn/w_001218.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001219": {
+      "cn": "audio/cn/w_001219.ogg",
+      "source": "kokoro"
+    },
+    "w_001220": {
+      "cn": "audio/cn/w_001220.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001221": {
+      "cn": "audio/cn/w_001221.ogg",
+      "source": "kokoro"
+    },
+    "w_001222": {
+      "cn": "audio/cn/w_001222.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001223": {
+      "cn": "audio/cn/w_001223.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001224": {
+      "cn": "audio/cn/w_001224.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001225": {
+      "cn": "audio/cn/w_001225.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001226": {
+      "cn": "audio/cn/w_001226.ogg",
+      "source": "kokoro"
+    },
+    "w_001227": {
+      "cn": "audio/cn/w_001227.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001228": {
+      "cn": "audio/cn/w_001228.ogg",
+      "source": "kokoro"
+    },
+    "w_001229": {
+      "cn": "audio/cn/w_001229.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001230": {
+      "cn": "audio/cn/w_001230.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001231": {
+      "cn": "audio/cn/w_001231.ogg",
+      "source": "kokoro"
+    },
+    "w_001232": {
+      "cn": "audio/cn/w_001232.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001233": {
+      "cn": "audio/cn/w_001233.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001234": {
+      "cn": "audio/cn/w_001234.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001235": {
+      "cn": "audio/cn/w_001235.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001236": {
+      "cn": "audio/cn/w_001236.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001237": {
+      "cn": "audio/cn/w_001237.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001238": {
+      "cn": "audio/cn/w_001238.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001239": {
+      "cn": "audio/cn/w_001239.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001240": {
+      "cn": "audio/cn/w_001240.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001241": {
+      "cn": "audio/cn/w_001241.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001242": {
+      "cn": "audio/cn/w_001242.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001243": {
+      "cn": "audio/cn/w_001243.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001244": {
+      "cn": "audio/cn/w_001244.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001245": {
+      "cn": "audio/cn/w_001245.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001246": {
+      "cn": "audio/cn/w_001246.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001247": {
+      "cn": "audio/cn/w_001247.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001248": {
+      "cn": "audio/cn/w_001248.ogg",
+      "source": "kokoro"
+    },
+    "w_001249": {
+      "cn": "audio/cn/w_001249.ogg",
+      "source": "kokoro"
+    },
+    "w_001250": {
+      "cn": "audio/cn/w_001250.ogg",
+      "source": "kokoro"
+    },
+    "w_001251": {
+      "cn": "audio/cn/w_001251.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001252": {
+      "cn": "audio/cn/w_001252.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001253": {
+      "cn": "audio/cn/w_001253.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001254": {
+      "cn": "audio/cn/w_001254.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001255": {
+      "cn": "audio/cn/w_001255.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001256": {
+      "cn": "audio/cn/w_001256.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001257": {
+      "cn": "audio/cn/w_001257.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001258": {
+      "cn": "audio/cn/w_001258.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001259": {
+      "cn": "audio/cn/w_001259.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001260": {
+      "cn": "audio/cn/w_001260.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001261": {
+      "cn": "audio/cn/w_001261.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001262": {
+      "cn": "audio/cn/w_001262.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001263": {
+      "cn": "audio/cn/w_001263.ogg",
+      "source": "kokoro"
+    },
+    "w_001264": {
+      "cn": "audio/cn/w_001264.ogg",
+      "source": "audio-cmn"
+    },
+    "w_001265": {
+      "cn": "audio/cn/w_001265.ogg",
+      "source": "kokoro"
+    }
+  }
+}

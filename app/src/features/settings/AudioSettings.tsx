@@ -38,6 +38,7 @@ function PackRow({ id, bytes }: { id: string; bytes: number }) {
       </div>
       <Button
         variant="secondary"
+        aria-label={`${NAMES[id] ?? id}: ${done ? 'offline' : 'download'}`}
         disabled={busy || !!done}
         onClick={async () => {
           setBusy(true);

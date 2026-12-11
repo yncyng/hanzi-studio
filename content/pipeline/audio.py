@@ -71,16 +71,26 @@ def download(name: str, lock: dict) -> bytes | None:
     return data
 
 
+_locks: dict[str, threading.Lock] = {}
+_locks_guard = threading.Lock()
+
+
 def encode(src: bytes, ext: str) -> bytes:
     key = hashlib.sha256(src + SETTINGS_KEY.encode()).hexdigest()
+    # Two items can share a key (identical TTS phonemes): encode each key once, one thread at a time.
+    with _locks_guard:
+        lock = _locks.setdefault(key, threading.Lock())
+    with lock:
+        return _encode(src, ext, key)
+
+
+def _encode(src: bytes, ext: str, key: str) -> bytes:
     cached = OUT_CACHE / f"{key}.ogg"
     if cached.exists():
         return cached.read_bytes()
     OUT_CACHE.mkdir(parents=True, exist_ok=True)
-    # Per-thread temp names: two items can share a key (identical TTS phonemes) and run at once.
-    tag = threading.get_ident()
-    tmp_in = OUT_CACHE / f"{key}.{tag}.in.{ext}"
-    tmp_out = OUT_CACHE / f"{key}.{tag}.out.ogg"
+    tmp_in = OUT_CACHE / f"{key}.in.{ext}"
+    tmp_out = OUT_CACHE / f"{key}.out.ogg"
     tmp_in.write_bytes(src)
     cmd = [
         ffmpeg(), "-v", "error", "-y", "-i", str(tmp_in), "-af", FILTER, "-ac", "1",
