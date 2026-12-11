@@ -660,14 +660,14 @@ The app is therefore always served at `http://localhost:5317`:
 | `--gold-300` | `#D6BE8A` | Subtle gold fills and highlights |
 | `--ink-900` | `#1F1A17` | Main text, hanzi |
 | `--ink-700` | `#4A403A` | Secondary text |
-| `--ink-500` | `#7A6E64` | Muted text, neutral tone |
+| `--ink-500` | `#6B6057` | Muted text, neutral tone |
 | `--jade-600` | `#2F6B4F` | Correct-answer feedback |
 | `--umber-600` | `#5A3E36` | Wrong-answer feedback (always with a ✕ icon and text) |
 | `--tone-1` | `#B5341E` | Vermilion |
-| `--tone-2` | `#94661A` | Ochre |
+| `--tone-2` | `#7F5B17` | Ochre |
 | `--tone-3` | `#2F6B4F` | Jade |
 | `--tone-4` | `#2E4A7D` | Indigo |
-| `--tone-5` | `#7A6E64` | Grey |
+| `--tone-5` | `#6B6057` | Grey |
 
 Colour rules:
 - **Red is never used for "wrong".** In Chinese design red reads as good and lucky, and here it is the brand colour.
