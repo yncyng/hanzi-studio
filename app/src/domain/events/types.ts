@@ -72,6 +72,7 @@ export type FsrsCardState = {
   stabilityFast: number;
   difficulty: number;
   state: 0 | 1 | 2 | 3; // New, Learning, Review, Relearning
+  scheduleStatus?: string;
   due: number;
   lastReview: number | null;
   reps: number;

@@ -110,3 +110,66 @@ describe('replay determinism (SPEC §6.3, §19)', () => {
     expect(b.state).toEqual(a.state);
   });
 });
+
+describe('replay determinism with SRS handlers', () => {
+  test('lesson completions, reviews and mark-known replay identically', async () => {
+    const { readFileSync } = await import('node:fs');
+    const { indexContent } = await import('../src/domain/content/types');
+    const { srsHandlers } = await import('../src/domain/srs/handlers');
+    const { createSrs } = await import('../src/domain/srs/scheduler');
+    const read = (f: string) => JSON.parse(readFileSync(new URL(`../public/content/v1/${f}`, import.meta.url), 'utf8'));
+    const content = indexContent(read('manifest.json'), [read('hsk1.json')]);
+    const ctx = { handlers: srsHandlers(content, await createSrs()) };
+    const l1 = content.lessons[0]!;
+    const cardIds = l1.wordIds.flatMap((w) => [`meaning:${w}`, `reading:${w}`, `listening:${w}`]);
+    const srsDraft: fc.Arbitrary<EventDraft> = fc.oneof(
+      {
+        weight: 1,
+        arbitrary: fc.record({
+          type: fc.constant('lesson.complete' as const),
+          payload: fc.record({ lessonId: fc.constantFrom(l1.id, content.lessons[1]!.id) }),
+        }),
+      },
+      {
+        weight: 1,
+        arbitrary: fc.record({
+          type: fc.constant('items.markKnown' as const),
+          payload: fc.record({ itemIds: fc.subarray(content.lessons[2]!.wordIds, { minLength: 1 }) }),
+        }),
+      },
+      {
+        weight: 6,
+        arbitrary: fc.record({
+          type: fc.constant('review' as const),
+          payload: fc.record({
+            cardId: fc.constantFrom(...cardIds),
+            rating: fc.constantFrom(1 as const, 2 as const, 3 as const, 4 as const),
+            grader: fc.constant('auto' as const),
+            responseMs: fc.nat(20000),
+            errorTags: fc.constant<string[]>([]),
+          }),
+        }),
+      },
+      { weight: 1, arbitrary: draft },
+    );
+    await fc.assert(
+      fc.asyncProperty(
+        fc.array(fc.tuple(srsDraft, fc.integer({ min: 0, max: 3 * 86_400_000 })), { maxLength: 60 }),
+        async (steps) => {
+          const clock = { t: Date.parse('2026-03-01T00:00:00Z') };
+          const db = new HanziDb(`test-srs-${n++}`);
+          const store = new EventStore(db, 'dev', 1, ctx, () => clock.t);
+          await store.load();
+          for (const [d, dt] of steps) {
+            clock.t += dt;
+            await store.append(d);
+          }
+          const inc = structuredClone(store.state);
+          await store.rebuild();
+          expect(store.state).toEqual(inc);
+        },
+      ),
+      { numRuns: 30 },
+    );
+  }, 120_000);
+});

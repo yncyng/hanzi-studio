@@ -314,11 +314,11 @@ Dexie indexes:
 ## 7. SRS engine (FSRS)
 
 ### 7.1 Parameters
-- **ts-fsrs** with these settings:
-  - `request_retention = 0.90`
-  - `maximum_interval = 365` days
-  - `enable_fuzz = true`
-  - short-term (learning) steps on: learning steps `1m, 10m`; relearning step `10m`
+- **ts-fsrs** (v6, model **FSRS-7**, pinned in M5) with these settings (v6 option names in brackets):
+  - `request_retention = 0.90` (`desiredRetention`)
+  - `maximum_interval = 365` days (`maximumInterval`)
+  - `enable_fuzz = true` (`enableFuzz`; fuzz is seeded from the card state, so replay stays exact)
+  - short-term (learning) steps on: learning steps `1m, 10m`; relearning step `10m` (`allowModelOverride: false` keeps the steps)
 - Default weights at first. Personal weights are optimised once there are ≥ 1,000 reviews; the optimiser is run offline from an export (ROADMAP v2-M2). Weights are stored in `settings.fsrsWeights` with the date they were fitted.
 - The FSRS version and the weights in use are recorded with every review event, so replay is exact.
 
