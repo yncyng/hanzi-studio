@@ -14,7 +14,9 @@ test('Taiwan mode changes presentation only: card state is identical (ROADMAP M1
   await page.goto('/settings');
   await page.getByLabel(/^Region/).selectOption('taiwan');
   await page.getByLabel(/^Pronunciation display/).selectOption('both');
-  await page.goto('/library/' + (await page.evaluate('[...window.__hanzi.content.words.values()].find((w) => w.simp === "学生").id')));
+  await page.goto(
+    '/library/' + (await page.evaluate('[...window.__hanzi.content.words.values()].find((w) => w.simp === "学生").id')),
+  );
   await expect(page.locator('[lang="zh-TW"]').first()).toHaveText('學生'); // traditional leads in Taiwan mode
   await expect(page.getByText(/Taiwan reading/)).toBeVisible();
   await page.screenshot({ path: 'screenshots/taiwan-mode.png' });

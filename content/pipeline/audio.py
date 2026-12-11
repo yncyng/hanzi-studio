@@ -129,6 +129,13 @@ def run() -> None:
     out = APP_PUBLIC / f"v{CONTENT_VERSION}" / "audio"
     single = single_reading_words(words)
     tts = jsonio.load(BUILD / "tts.json") if (BUILD / "tts.json").exists() else {}
+    # Guard: without the TTS run, this stage would drop every committed Kokoro clip from the index.
+    if (
+        not tts
+        and AUDIO_INDEX.exists()
+        and any(v.get("source") == "kokoro" for v in jsonio.load(AUDIO_INDEX)["words"].values())
+    ):
+        raise SystemExit("run `uv sync --extra tts && uv run pipeline tts` first (Kokoro clips would be lost)")
 
     jobs: list[tuple[str, str, str]] = []  # (output path, source kind, source key)
     for syl in syllable_list():

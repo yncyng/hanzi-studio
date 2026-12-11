@@ -7,7 +7,9 @@ test('the syllables pack downloads into the offline audio cache (ROADMAP M6)', a
   await page.goto('/settings');
   await expect(page.getByText('Syllables (tone drills)')).toBeVisible();
   await page.getByRole('button', { name: 'Syllables (tone drills): download' }).click();
-  await expect(page.getByRole('button', { name: 'Syllables (tone drills): offline' })).toBeVisible({ timeout: 150_000 });
+  await expect(page.getByRole('button', { name: 'Syllables (tone drills): offline' })).toBeVisible({
+    timeout: 150_000,
+  });
   const cached = await page.evaluate(async () => (await (await caches.open('hs-audio-v1')).keys()).length);
   expect(cached).toBeGreaterThan(1600);
   // Served from the cache with the network off.

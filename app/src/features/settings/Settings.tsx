@@ -127,6 +127,21 @@ function DataSection() {
           Import…
         </Button>
       </Row>
+      <Row label="Flagged sentences and words (for the next authoring pass)">
+        <Button
+          variant="secondary"
+          onClick={act(async () => {
+            const ids = [
+              ...((store.state.settings.sentenceFlags?.value as string[]) ?? []),
+              ...((store.state.settings.itemFlags?.value as string[]) ?? []),
+            ];
+            downloadBlob(new Blob([JSON.stringify(ids, null, 2)], { type: 'application/json' }), 'content-flags.json');
+            return `Exported ${ids.length} flags.`;
+          })}
+        >
+          Export flags
+        </Button>
+      </Row>
       <Row label={`Rebuild projections from ${events ?? '…'} events`}>
         <Button variant="ghost" onClick={act(async () => (await store.rebuild(), 'Projections rebuilt.'))}>
           Rebuild

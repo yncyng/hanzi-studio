@@ -2,11 +2,10 @@
 
 import shutil
 
-from . import jsonio
-from . import registry
+from . import jsonio, registry
 from .audio import AUDIO_INDEX
-from .pinyin import to_zhuyin
 from .paths import APP_PUBLIC, BUILD, CONTENT_VERSION, GENERATED_AT, LOCK, REPORTS, STAGES_IN_V1
+from .pinyin import to_zhuyin
 from .plan import load_grammar
 
 
@@ -66,7 +65,15 @@ def attach_audio(words: list[dict], sentences: list[dict]) -> list[dict]:
             zy = to_zhuyin(f"{base}{tone}")
         except ValueError:
             continue
-        syllables.append({"id": registry.get(reg, "y", f"{base}{tone}"), "pinyin": f"{base}{tone}", "tone": tone, "zhuyin": zy, "audio": f"audio/syllables/{y}.ogg"})
+        syllables.append(
+            {
+                "id": registry.get(reg, "y", f"{base}{tone}"),
+                "pinyin": f"{base}{tone}",
+                "tone": tone,
+                "zhuyin": zy,
+                "audio": f"audio/syllables/{y}.ogg",
+            }
+        )
     registry.save(reg)
     jsonio.dump(out / "syllables.json", syllables, compact=True)
     packs = []

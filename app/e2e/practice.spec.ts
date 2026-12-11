@@ -25,7 +25,10 @@ test('weak-spots attempts are practice only: they never create review events (RO
     } else {
       await page.keyboard.press('3');
     }
-    await page.getByRole('status').getByRole('button', { name: /Continue/ }).click();
+    await page
+      .getByRole('status')
+      .getByRole('button', { name: /Continue/ })
+      .click();
   }
   const after = (await page.evaluate(readCounts)) as { reviews: number; practice: number };
   expect(after.reviews).toBe(before.reviews);

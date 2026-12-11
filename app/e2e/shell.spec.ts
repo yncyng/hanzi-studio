@@ -4,7 +4,13 @@ import { onboard } from './helpers';
 test('app shell renders on the pinned port with every route', async ({ page }) => {
   await onboard(page);
   await expect(page.getByText('Hanzi Studio').first()).toBeVisible();
-  const headings: Record<string, string> = { Path: 'Contents', Practice: 'Practice', Library: 'Library', Stats: 'Stats', Settings: 'Settings' };
+  const headings: Record<string, string> = {
+    Path: 'Contents',
+    Practice: 'Practice',
+    Library: 'Library',
+    Stats: 'Stats',
+    Settings: 'Settings',
+  };
   for (const [name, heading] of Object.entries(headings)) {
     await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name }).click();
     await expect(page.getByRole('heading', { level: 1, name: heading })).toBeVisible();
