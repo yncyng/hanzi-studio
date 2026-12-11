@@ -102,6 +102,8 @@ Aesthetic: a premium Chinese editorial look in deep lacquer red, rice-paper crea
 
 The official totals are 500, 772 and 973 words. The small differences come from deduplicating variant forms. The pipeline reports both counts.
 
+*Updated in M2:* nine source entries carry two official HSK 1–2 readings (homographs such as 得 dé / de, 地 de / dì, 还 hái / huán). Each reading becomes its own word, so v1 emits **1,265 words** (`content/reports/readings.md`).
+
 - **TOCFL** (Taiwan's test) is not used, because its word list is not openly licensed.
 
 ### 4.2 Structure
@@ -121,7 +123,7 @@ Stage (HSK 1, 2, 3) → Lesson (~8 words) → Items (words, characters, 1 gramma
 - The "mark these as known" bulk action marks a lesson's words, or a selection of them, as known. Their cards are created with an initial "Easy" review.
 
 ### 4.3 Handwriting subset
-HSK 3.0 publishes a separate handwriting character list, about 300 characters across levels 1–3. **Only characters on this list get a write-from-memory card.** Every other character gets stroke-order animation and guided tracing when it is introduced. A setting can turn on writing cards for all characters. The exact list is verified in ROADMAP M2.
+HSK 3.0 publishes a separate handwriting character list, about 300 characters across levels 1–3 (verified in M2: exactly 300, of which **297** are HSK 1–2 characters; source `ivankra/hsk30`, column `WritingLevel = 1`). **Only characters on this list get a write-from-memory card.** Every other character gets stroke-order animation and guided tracing when it is introduced. A setting can turn on writing cards for all characters. The exact list is verified in ROADMAP M2.
 
 ## 5. Architecture
 
@@ -330,7 +332,7 @@ Dexie indexes:
 | `writing` | character on the handwriting list | English + pinyin + audio → write with no outline | Its lesson is completed and the intro trace is done | Auto (stroke mistakes) |
 | `tradReading` | word with `tradDiffers` | Traditional form → recall the meaning | Setting on **and** `meaning` stability ≥ 21 days | Self |
 
-Expected v1 card count: about 1,256 × 3 word facets plus about 200 writing cards, so **≈ 4,000 cards**. The optional traditional-reading card adds up to about 1,000 more.
+Expected v1 card count: about 1,265 × 3 word facets plus 297 writing cards, so **≈ 4,100 cards**. The optional traditional-reading card adds up to about 1,000 more.
 
 ### 7.3 Rating maps (auto graders)
 
