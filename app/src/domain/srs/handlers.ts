@@ -1,6 +1,7 @@
 /** Projection handlers for scheduling events (SPEC §7). Pure: content and the scheduler come in, time comes from events. */
 import type { Content } from '../content/types';
-import { applyBase, dailyStat, eventDay, type ProjectCtx, type Touched } from '../events/project';
+import { applyBase, dailyStat, eventDay, type ProjectCtx, TONE_WINDOW, type Touched } from '../events/project';
+import { confusionKey, pairKey, recordTone, singleKey, WEAK_CLEAR_STREAK, weakTriggers } from '../remediation/weak';
 import type { AppEvent, Facet, ProjectionState } from '../events/types';
 import type { Srs } from './scheduler';
 import { cardId, lessonCards, stabilityUnlocks, type UnlockSettings } from './unlock';
@@ -25,6 +26,52 @@ function unlockFromMeaning(s: ProjectionState, content: Content, srs: Srs, itemI
   for (const u of stabilityUnlocks(content, meaning, settingsOf(s))) ensureCard(s, srs, u.facet, u.itemId, ts, t);
 }
 
+/** Reading-card tones feed ToneStat like drills do (§13.2). */
+function toneObservations(s: ProjectionState, tones: [number, number][] | undefined, t: Touched) {
+  if (!tones?.length) return;
+  const touch = (k: string) => t.add('toneStats', k);
+  for (const [exp, got] of tones) {
+    recordTone(s, singleKey(exp), exp === got, touch, TONE_WINDOW);
+    recordTone(s, confusionKey(exp, got), true, touch, TONE_WINDOW);
+  }
+  if (tones.length === 2)
+    recordTone(
+      s,
+      pairKey(tones[0]![0], tones[1]![0]),
+      tones.every(([a, b]) => a === b),
+      touch,
+      TONE_WINDOW,
+    );
+}
+
+/**
+ * §13.1: a failing review can mark its item weak (difficulty ≥ 7, or ≥ 2 lapses in 30 days);
+ * 3 successful reviews in a row clear it. The 14-day quiet exit is applied at read time (isWeakItem).
+ */
+function updateWeak(s: ProjectionState, itemId: string, rating: number, ts: number, t: Touched) {
+  const existing = s.weakItems[itemId];
+  if (rating <= 2) {
+    const reasons = weakTriggers(
+      Object.values(s.cards).filter((c) => c.itemId === itemId),
+      ts,
+    );
+    if (reasons.length) {
+      const w = (s.weakItems[itemId] ??= { itemId, reasons: [], since: ts });
+      w.reasons = [...new Set([...w.reasons, ...reasons])];
+      w.lastTrigger = ts;
+      w.streak = 0;
+      t.add('weakItems', itemId);
+    } else if (existing) {
+      existing.streak = 0;
+      t.add('weakItems', itemId);
+    }
+  } else if (existing) {
+    existing.streak = (existing.streak ?? 0) + 1;
+    if (existing.streak >= WEAK_CLEAR_STREAK) delete s.weakItems[itemId];
+    t.add('weakItems', itemId);
+  }
+}
+
 export function srsHandlers(content: Content, srs: Srs): NonNullable<ProjectCtx['handlers']> {
   const review = (s: ProjectionState, e: Extract<AppEvent, { type: 'review' }>, t: Touched) => {
     const card = s.cards[e.payload.cardId];
@@ -44,7 +91,10 @@ export function srsHandlers(content: Content, srs: Srs): NonNullable<ProjectCtx[
     const day = dailyStat(s, eventDay(e), t);
     day.reviews += 1;
     if (before.state === 0) day.newCards += 1;
+    if (before.state === 2 && e.payload.rating === 1) card.lapseTimes = [...(card.lapseTimes ?? []), e.ts].slice(-5);
     if (card.facet === 'meaning') unlockFromMeaning(s, content, srs, card.itemId, e.ts, t);
+    toneObservations(s, e.payload.tones, t);
+    updateWeak(s, card.itemId, e.payload.rating, e.ts, t);
   };
 
   return {

@@ -101,7 +101,9 @@ def single_reading_words(words: list[dict]) -> set[str]:
 
 def syllable_list() -> list[str]:
     names = jsonio.load(CONTENT / "vendor" / "audio-cmn-syllables.json")
-    return sorted(n.removeprefix("cmn-").removesuffix(".mp3") for n in names)
+    # Plain toned syllables only (the set also holds interjections such as _hm1).
+    syls = (n.removeprefix("cmn-").removesuffix(".mp3") for n in names)
+    return sorted(s for s in syls if re.fullmatch(r"[a-zü]+[1-5]", s))
 
 
 def run() -> None:
@@ -115,12 +117,12 @@ def run() -> None:
 
     jobs: list[tuple[str, str, str]] = []  # (output path, source kind, source key)
     for syl in syllable_list():
-        jobs.append((f"syllables/{syl}.ogg", "cmn", f"cmn-{syl}.mp3"))
+        jobs.append((f"syllables/{syl}.ogg", "cmn", f"syllabs/cmn-{syl}.mp3"))
     word_src: dict[str, str] = {}
     for w in words:
         name = f"cmn-{w['simp']}.mp3"
         if w["id"] in single and name in hsk_files:
-            jobs.append((f"cn/{w['id']}.ogg", "cmn", name))
+            jobs.append((f"cn/{w['id']}.ogg", "cmn", f"hsk/{name}"))
             word_src[w["id"]] = "audio-cmn"
         elif w["id"] in tts:
             jobs.append((f"cn/{w['id']}.ogg", "tts", tts[w["id"]]))

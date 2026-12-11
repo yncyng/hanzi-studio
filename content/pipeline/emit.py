@@ -3,7 +3,9 @@
 import shutil
 
 from . import jsonio
+from . import registry
 from .audio import AUDIO_INDEX
+from .pinyin import to_zhuyin
 from .paths import APP_PUBLIC, BUILD, CONTENT_VERSION, GENERATED_AT, LOCK, REPORTS, STAGES_IN_V1
 from .plan import load_grammar
 
@@ -55,6 +57,18 @@ def attach_audio(words: list[dict], sentences: list[dict]) -> list[dict]:
     for s in sentences:
         if "audio" in s:
             files.setdefault(f"hsk{stage_of[s['lessonId']]}-audio", []).append(s["audio"]["cn"])
+    # §6.2 Syllable list for tone drills: only syllables that have a human recording.
+    reg = registry.load()
+    syllables = []
+    for y in idx["syllables"]:
+        base, tone = y[:-1].replace("v", "ü"), int(y[-1])
+        try:
+            zy = to_zhuyin(f"{base}{tone}")
+        except ValueError:
+            continue
+        syllables.append({"id": registry.get(reg, "y", f"{base}{tone}"), "pinyin": f"{base}{tone}", "tone": tone, "zhuyin": zy, "audio": f"audio/syllables/{y}.ogg"})
+    registry.save(reg)
+    jsonio.dump(out / "syllables.json", syllables, compact=True)
     packs = []
     for pid in sorted(files):
         present = [f for f in sorted(files[pid]) if (out / f).exists()]

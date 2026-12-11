@@ -11,6 +11,8 @@ export type ReviewPayload = {
   responseMs: number;
   answer?: string;
   errorTags: string[];
+  /** Reading cards: per syllable [expected tone, given tone], feeding ToneStat (§13.2). */
+  tones?: [number, number][];
   /** Recorded so replay is exact (§7.1). */
   fsrsVersion?: string;
   weightsHash?: string;
@@ -23,6 +25,8 @@ export type PracticeKind =
   | 'tone-single'
   | 'tone-pair'
   | 'trace'
+  | 'word-reading'
+  | 'word-listen'
   | 'zhuyin-symbol'
   | 'zhuyin-spell'
   | 'zhuyin-type';
@@ -88,6 +92,8 @@ export type CardRow = {
   fsrs: FsrsCardState;
   unlockedAt: number;
   suspended: boolean;
+  /** Times of the last few lapses (Again on a card in review), for the weak-item rule (§13.1). */
+  lapseTimes?: number[];
 };
 
 export type DailyStat = {

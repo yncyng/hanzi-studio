@@ -1,4 +1,4 @@
-import { indexContent, type Content, type Manifest, type StageBundle } from '../domain/content/types';
+import { indexContent, type Content, type Manifest, type StageBundle, type Syllable } from '../domain/content/types';
 
 export const CONTENT_VERSION = 1;
 export const contentBase = (v = CONTENT_VERSION) => `/content/v${v}`;
@@ -12,7 +12,9 @@ export async function loadContent(fetchFn: typeof fetch = fetch): Promise<Conten
   };
   const manifest = await get<Manifest>('manifest.json');
   const bundles = await Promise.all(manifest.stages.map((s) => get<StageBundle>(`hsk${s}.json`)));
-  return indexContent(manifest, bundles);
+  // Syllables arrive with the audio packs; older content has none.
+  const syllables = manifest.packs.some((p) => p.id === 'syllables') ? await get<Syllable[]>('syllables.json') : [];
+  return indexContent(manifest, bundles, syllables);
 }
 
 /** Stroke data URL for HanziWriter's charDataLoader. */

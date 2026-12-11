@@ -119,6 +119,7 @@ export function Session() {
           responseMs: a.responseMs,
           answer: a.answer,
           errorTags: a.errorTags,
+          tones: a.tones,
           fsrsVersion: srs.version,
           weightsHash: srs.weightsHash,
         },

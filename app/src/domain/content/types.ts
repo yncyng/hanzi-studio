@@ -42,6 +42,8 @@ export type Character = {
   strokeOrderNote?: string;
 };
 
+export type Syllable = { id: string; pinyin: string; tone: 1 | 2 | 3 | 4 | 5; zhuyin: string; audio: string };
+
 export type Sentence = {
   id: string;
   simp: string;
@@ -109,9 +111,10 @@ export type Content = {
   lessons: Lesson[]; // global order
   lessonById: Map<string, Lesson>;
   sentencesByWord: Map<string, Sentence[]>;
+  syllables: Syllable[];
 };
 
-export function indexContent(manifest: Manifest, bundles: StageBundle[]): Content {
+export function indexContent(manifest: Manifest, bundles: StageBundle[], syllables: Syllable[] = []): Content {
   const words = new Map<string, Word>();
   const chars = new Map<string, Character>();
   const sentences = new Map<string, Sentence>();
@@ -142,5 +145,6 @@ export function indexContent(manifest: Manifest, bundles: StageBundle[]): Conten
     lessons,
     lessonById: new Map(lessons.map((l) => [l.id, l])),
     sentencesByWord,
+    syllables,
   };
 }

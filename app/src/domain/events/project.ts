@@ -3,6 +3,7 @@
  * events in the same (ts, id) order always produce the same state (SPEC §5.3, §6.3). The incremental path
  * (events.append) and rebuildProjections() both use it, so they cannot drift apart.
  */
+import { recordTone, singleKey } from '../remediation/weak';
 import { studyDay, studyDayEnd } from '../studyDay';
 import type { AppEvent, DailyStat, ProjectionState, ProjectionTable } from './types';
 
@@ -133,11 +134,13 @@ export function applyBase(s: ProjectionState, e: AppEvent, t: Touched) {
           t.add('weakItems', id);
         }
       const key = e.payload.toneKey;
-      if (key) {
-        const st = (s.toneStats[key] ??= { key, recent: [] });
-        st.recent = [...st.recent, e.payload.correct].slice(-TONE_WINDOW);
-        t.add('toneStats', key);
-      }
+      const touch = (k: string) => t.add('toneStats', k);
+      const single = key && /^T(\d)>T(\d)$/.exec(key);
+      if (single) {
+        // A single-syllable drill: the heard tone’s accuracy, plus the heard>answered confusion count.
+        recordTone(s, singleKey(Number(single[1])), single[1] === single[2], touch, TONE_WINDOW);
+        recordTone(s, key!, true, touch, TONE_WINDOW);
+      } else if (key) recordTone(s, key, e.payload.correct, touch, TONE_WINDOW);
       break;
     }
     default:

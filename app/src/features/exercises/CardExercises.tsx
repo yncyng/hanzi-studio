@@ -28,6 +28,8 @@ export type Answer = {
   correct: boolean;
   title: string;
   note?: string;
+  /** Reading cards: per syllable [expected tone, given tone] (0 = missing). */
+  tones?: [number, number][];
 };
 
 export type ExerciseProps = { word: Word; onAnswer: (a: Answer) => void; answered: Answer | null };
@@ -143,6 +145,7 @@ export function ReadingExercise({ word, onAnswer, answered }: ExerciseProps) {
       correct: r.correct,
       title: r.correct ? (rating === 2 ? 'Correct — but slow' : 'Correct') : 'Not quite',
       note: r.note,
+      tones: r.syllables.map((x) => [x.expected.tone, x.given?.tone ?? 0]),
     });
   };
   return (

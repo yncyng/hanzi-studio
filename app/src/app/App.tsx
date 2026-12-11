@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react';
-import { createBrowserRouter, Navigate, RouterProvider } from 'react-router';
+import { createBrowserRouter, RouterProvider } from 'react-router';
 import { Layout, PageHeader } from './Layout';
 import { AppDataProvider } from './AppData';
 import { Settings } from '../features/settings/Settings';
@@ -9,6 +9,7 @@ import { Lesson } from '../features/lesson/Lesson';
 import { Onboarding } from '../features/onboarding/Onboarding';
 import { SentencePractice } from '../features/practice/SentencePractice';
 import { Path } from '../features/path/Path';
+import { FreeWritingPage, Practice, ToneDrillPage, WeakSpotsPage } from '../features/practice/Practice';
 
 /** Dev-only pages: on in `npm run dev`, or in a built app after localStorage['hs.dev'] = '1'. */
 export const isDev = () => import.meta.env.DEV || localStorage.getItem('hs.dev') === '1';
@@ -24,14 +25,16 @@ const routes = [
   { path: '/welcome', element: <Onboarding /> },
   { path: '/session/:block', element: <Session /> },
   { path: '/practice/sentences', element: <SentencePractice /> },
-  { path: '/practice/weak', element: <Navigate to="/practice" replace /> },
+  { path: '/practice/weak', element: <WeakSpotsPage /> },
+  { path: '/practice/tones/:mode', element: <ToneDrillPage /> },
+  { path: '/practice/write/:charId', element: <FreeWritingPage /> },
   { path: '/lesson/:id', element: <Lesson /> },
   {
     element: <Layout />,
     children: [
       { path: '/', element: <Today /> },
       { path: '/path', element: <Path /> },
-      { path: '/practice', element: <Placeholder title="Practice" /> },
+      { path: '/practice', element: <Practice /> },
       { path: '/library', element: <Placeholder title="Library" /> },
       { path: '/stats', element: <Placeholder title="Stats" /> },
       { path: '/settings', element: <Settings /> },
