@@ -1,0 +1,276 @@
+# HSK 1 grammar points (CC0). `official` is the row number in the HSK 3.0 grammar outline
+# (ivankra/hsk30 hsk30-grammar.csv, level 1). Examples are sentences "tokens | English"; they are added
+# to the lesson that teaches the point and must pass the same vocabulary check as other sentences.
+points:
+  shi-sentence:
+    official: [36]
+    title: "A 是 B — A is B"
+    pattern: "Subject + 是 + Noun"
+    explanation: >-
+      是 (shì) links two nouns: "A is B". It is not used with adjectives (say 我很好, not 我是好).
+      Negate it with 不: 不是 "is not".
+    examples: ["我 是 学生 。 | I am a student.", "我 不 是 老师 。 | I am not a teacher."]
+  personal-pronouns:
+    official: [5]
+    title: "Personal pronouns and 们"
+    pattern: "我 / 你 / 他 / 她 + 们"
+    explanation: >-
+      Add 们 (men) to a pronoun to make it plural: 我们 "we", 你们 "you (all)", 他们 "they".
+      Chinese verbs do not change with the person: 我是, 他是, 我们是.
+    examples: ["我们 是 学生 。 | We are students.", "他们 也 是 学生 。 | They are students too."]
+  ma-question:
+    official: [45]
+    title: "Yes/no questions with 吗"
+    pattern: "Statement + 吗？"
+    explanation: >-
+      Put 吗 (ma) at the end of a statement to turn it into a yes/no question. The word order does not change.
+      Answer by repeating the verb: 是 / 不是.
+    examples: ["你 是 老师 吗 ？ | Are you a teacher?", "这 是 你 的 吗 ？ | Is this yours?"]
+  ne-question:
+    official: [22]
+    title: "Follow-up questions with 呢"
+    pattern: "Noun + 呢？"
+    explanation: >-
+      After talking about one person or thing, "Noun + 呢？" asks "and what about …?".
+      我叫…，你呢？ — "My name is …, and you?"
+    examples: ["我 是 学生 ， 你 呢 ？ | I'm a student, and you?", "我 去 中国 ， 他 呢 ？ | I'm going to China. What about him?"]
+  number-measure:
+    official: [7, 23]
+    title: "Number + measure word + noun"
+    pattern: "Number + 个 + Noun"
+    explanation: >-
+      A number cannot go straight before a noun: a measure word sits between them. 个 (gè) is the general one:
+      三个人 "three people". Ask "how many" (small numbers) with 几: 几个？
+    examples: ["我们 是 五 个 人 。 | There are five of us.", "你们 是 几 个 人 ？ | How many of you are there?"]
+  dates:
+    official: [44]
+    title: "Dates: 年, 月, 号"
+    pattern: "Year 年 + Month 月 + Day 号"
+    explanation: >-
+      Dates go from big to small: year, month, day. Months are numbers + 月 (一月 January, 十月 October).
+      Spoken dates use 号 for the day; written dates use 日.
+    examples: ["我 是 十 月 来 的 。 | I came in October.", "他 九 月 八 号 来 。 | He is coming on September 8th."]
+  you-sentence:
+    official: [37]
+    title: "有 — to have, there is"
+    pattern: "Subject + 有 + Noun; negative 没有"
+    explanation: >-
+      有 (yǒu) means "to have", and with a place as subject "there is". Its negative is always 没有, never 不有.
+    examples: ["我 有 一 个 哥哥 。 | I have an older brother.", "她 没有 姐姐 。 | She doesn't have an older sister."]
+  dou:
+    official: [10]
+    title: "都 — all, both"
+    pattern: "Plural subject + 都 + Verb"
+    explanation: >-
+      都 (dōu) sums up the subject before it: "all / both". It always comes after the subject and before the verb.
+    examples: ["我们 都 是 学生 。 | We are all students.", "她 和 他 都 是 老师 。 | She and he are both teachers."]
+  xiang-yao:
+    official: [3]
+    title: "想 and 要 — would like, want"
+    pattern: "想 / 要 + Verb or Noun"
+    explanation: >-
+      想 (xiǎng) "would like to" is softer; 要 (yào) "want to, going to" is firmer. Before a noun, 要 means
+      "want (to have)": 我要茶. The negative of 要 "want" is usually 不想.
+    examples: ["我 想 喝 茶 。 | I'd like to drink tea.", "你 要 吃 什么 ？ | What do you want to eat?"]
+  degree-adverbs:
+    official: [9]
+    title: "很, 太, 真, 最, 非常"
+    pattern: "Degree adverb + Adjective"
+    explanation: >-
+      Adjectives act as verbs, and a plain statement normally takes 很 even when "very" isn't meant: 他很好.
+      太 … 了 "too / so …", 真 "really", 最 "most", 非常 "extremely".
+    examples: ["这 个 很 大 。 | This one is big.", "那 个 太 小 了 。 | That one is too small."]
+  zai-location:
+    official: [16]
+    title: "在 — to be at"
+    pattern: "Subject + 在 + Place"
+    explanation: >-
+      在 (zài) says where someone or something is. Ask with 哪儿: 你在哪儿？ "Where are you?"
+    examples: ["我 在 学校 。 | I'm at school.", "老师 在 哪儿 ？ | Where is the teacher?"]
+  clock-time:
+    official: [44]
+    title: "Telling the time"
+    pattern: "Number 点 (+ Number 分 / 半)"
+    explanation: >-
+      点 (diǎn) is the hour and 分 (fēn) the minute: 八点十分 8:10. 半 is "half past": 三点半 3:30.
+      Ask with 几点？
+    examples: ["现在 几 点 ？ | What time is it now?", "现在 八 点 半 。 | It's half past eight."]
+  time-before-verb:
+    official: [28]
+    title: "Time words go before the verb"
+    pattern: "Subject + Time + Verb (or Time + Subject + Verb)"
+    explanation: >-
+      When something happens comes before the action, never at the end: 我早上八点起床 "I get up at 8 in the morning".
+    examples: ["我 早上 六 点 起床 。 | I get up at six in the morning.", "他 晚上 十 点 睡觉 。 | He goes to bed at ten at night."]
+  le-change:
+    official: [40]
+    title: "了 at the end: a new situation"
+    pattern: "Sentence + 了"
+    explanation: >-
+      了 (le) at the end of a sentence marks a change: something is now the case that wasn't before.
+      我不饿了 "I'm not hungry anymore".
+    examples: ["他 是 老师 了 。 | He's a teacher now.", "现在 我 有 两 个 孩子 了 。 | I have two children now."]
+  imperatives:
+    official: [34]
+    title: "Requests and commands: 请, 别"
+    pattern: "请 + Verb; 别 + Verb"
+    explanation: >-
+      请 (qǐng) before a verb makes a polite request: 请坐 "please sit". 别 (bié) before a verb means "don't".
+    examples: ["请 坐 。 | Please sit down.", "别 去 ！ | Don't go!"]
+  hui-neng:
+    official: [2]
+    title: "会 and 能 — can"
+    pattern: "会 / 能 + Verb"
+    explanation: >-
+      会 (huì) is a learned skill: 我会说汉语 "I can speak Chinese". 能 (néng) is being able or allowed:
+      今天我能去 "I can go today".
+    examples: ["我 会 说 汉语 。 | I can speak Chinese.", "你 能 写 汉字 吗 ？ | Can you write Chinese characters?"]
+  verb-predicate:
+    official: [29, 26]
+    title: "Subject + Verb + Object"
+    pattern: "Subject + Verb + Object"
+    explanation: >-
+      The basic Chinese sentence order is the same as English: who + does + what. 老师教我们 "The teacher teaches us".
+    examples: ["老师 教 我们 汉语 。 | The teacher teaches us Chinese.", "我们 上课 。 | We have class."]
+  adjective-predicate:
+    official: [30]
+    title: "Adjective sentences"
+    pattern: "Subject + 很 + Adjective"
+    explanation: >-
+      An adjective is the predicate on its own, with no 是: 他很认真 "He is very conscientious".
+    examples: ["他 很 认真 。 | He is very conscientious.", "这 个 学院 很 大 。 | This college is big."]
+  locality-nouns:
+    official: [1]
+    title: "Place words: 上, 下, 前, 后, 左, 右"
+    pattern: "Noun + 上 / 下 / 前 / 后 / 里"
+    explanation: >-
+      Position words follow the noun they relate to: 桌子上 "on the table", 学校前 "in front of the school".
+      English puts "on / in front of" first; Chinese puts it last.
+    examples: ["书 在 中间 。 | The book is in the middle.", "老师 在 我 旁边 。 | The teacher is next to me."]
+  attributes:
+    official: [27]
+    title: "Describing nouns with 的"
+    pattern: "Adjective / Noun + 的 + Noun"
+    explanation: >-
+      Descriptions come before the noun, joined by 的: 有名的国家 "a famous country". Single-syllable adjectives
+      often skip 的: 新书 "new book".
+    examples: ["北京 是 一 个 有名 的 地方 。 | Beijing is a famous place.", "这 是 我 的 新 书 。 | This is my new book."]
+  exclamations:
+    official: [35]
+    title: "Exclamations with 太 … 了 and 真"
+    pattern: "太 + Adjective + 了！ / 真 + Adjective！"
+    explanation: >-
+      太 … 了 and 真 … turn a description into an exclamation: 太热了！ "It's so hot!"
+    examples: ["今天 太 热 了 ！ | It's so hot today!", "天气 真 好 ！ | The weather is really nice!"]
+  money:
+    official: [43]
+    title: "Prices: 块 and 元"
+    pattern: "Number + 块 / 元 (+ Number + 毛)"
+    explanation: >-
+      元 (yuán) is the written unit; in speech people say 块 (kuài). 毛 (máo) is a tenth: 三块五毛 ¥3.50.
+      Ask the price with 多少钱？
+    examples: ["这 个 三 块 钱 。 | This one is three kuai.", "那 个 非常 贵 。 | That one is very expensive."]
+  demonstratives:
+    official: [6]
+    title: "这些, 那些, 哪些"
+    pattern: "这 / 那 / 哪 + 些 + Noun"
+    explanation: >-
+      这些 "these", 那些 "those", 哪些 "which ones" are plural; they need no measure word.
+    examples: ["这些 是 我 的 东西 。 | These are my things.", "你 要 哪些 ？ | Which ones do you want?"]
+  measure-words:
+    official: [8]
+    title: "Measure words: 本, 页, 间, 杯, 口"
+    pattern: "Number + Measure + Noun"
+    explanation: >-
+      Many nouns have their own measure word: 一本书 "a book", 一间房间 "a room", 一杯茶 "a cup of tea".
+      第 before a number makes an ordinal: 第二 "second".
+    examples: ["我 有 两 本 书 。 | I have two books.", "这 是 第二 页 。 | This is the second page."]
+  affirmative-negative:
+    official: [48]
+    title: "A-not-A questions"
+    pattern: "Verb / Adjective + 不 + Verb / Adjective？"
+    explanation: >-
+      Saying a verb or adjective twice with 不 between them asks yes-or-no without 吗: 好看不好看？ "Does it look good?"
+    examples: ["这 个 电影 好看 不 好看 ？ | Is this movie good?", "你 看 不 看 电视 ？ | Do you watch TV?"]
+  objects:
+    official: [26]
+    title: "Two objects: 给 someone something"
+    pattern: "Subject + 给 / 送 + Person + Thing"
+    explanation: >-
+      Verbs of giving take the person first and then the thing: 我给他一本书 "I give him a book".
+    examples: ["我 给 他 一 本 书 。 | I give him a book.", "妈妈 送 我 一 个 手机 。 | Mom gave me a phone."]
+  side-by-side:
+    official: [39]
+    title: "Two clauses side by side"
+    pattern: "Clause 1，Clause 2"
+    explanation: >-
+      Chinese often joins two related clauses with just a comma and no "and": 他很忙，我也很忙 "He's busy, and so am I".
+    examples: ["他 很 忙 ， 我 也 很 忙 。 | He's busy, and I'm busy too.", "今天 很 冷 ， 明天 很 热 。 | Today is cold; tomorrow will be hot."]
+  bi-comparison:
+    official: [38, 18]
+    title: "Comparisons with 比"
+    pattern: "A 比 B + Adjective; A 没有 B + Adjective"
+    explanation: >-
+      A 比 B 大 "A is bigger than B". Don't add 很 after 比. To say "not as … as", use 没有: 我没有他高.
+    examples: ["哥哥 比 我 高 。 | My older brother is taller than me.", "我 没有 他 高 。 | I'm not as tall as him."]
+  haishi-question:
+    official: [47, 19]
+    title: "Either-or questions with 还是"
+    pattern: "A 还是 B？"
+    explanation: >-
+      还是 (háishi) between two options asks which one: 你喝茶还是喝水？ "Tea or water?" Don't add 吗.
+    examples: ["你 喝 茶 还是 喝 水 ？ | Do you want tea or water?", "他 是 老师 还是 学生 ？ | Is he a teacher or a student?"]
+  frequency-adverbs:
+    official: [12]
+    title: "How often: 常常, 有时候, 再"
+    pattern: "Subject + 常常 / 有时候 + Verb"
+    explanation: >-
+      常常 "often" and 有时候 "sometimes" go before the verb. 再 "again" is for something that will happen again.
+    examples: ["我 常常 去 图书馆 。 | I often go to the library.", "明天 再 来 吧 。 | Come again tomorrow."]
+  progressive:
+    official: [42, 11]
+    title: "In progress: 在 / 正在 + Verb"
+    pattern: "Subject + 在 / 正在 + Verb"
+    explanation: >-
+      在 or 正在 before a verb says the action is going on right now: 他正在看书 "He's reading".
+      着 after a verb describes an ongoing state.
+    examples: ["他 正在 看 书 。 | He is reading a book.", "妈妈 在 做 饭 。 | Mom is cooking."]
+  le-completed:
+    official: [41, 21]
+    title: "了 after the verb: completed"
+    pattern: "Verb + 了 + (Number +) Object"
+    explanation: >-
+      了 right after a verb says the action has been completed: 我买了两本书 "I bought two books".
+      The negative uses 没 and drops 了: 我没买.
+    examples: ["我 买 了 两 本 书 。 | I bought two books.", "他 告诉 了 我 。 | He told me."]
+  question-words:
+    official: [4, 46]
+    title: "Question words stay in place"
+    pattern: "Put the question word where the answer goes"
+    explanation: >-
+      Chinese question words (什么, 谁, 哪儿, 哪里, 几) sit where the answer would go, with no change of word order
+      and no 吗: 你去哪儿？ "Where are you going?"
+    examples: ["你 在 哪里 ？ | Where are you?", "我 在 这里 。 | I'm here."]
+  de-possessive:
+    official: [20]
+    title: "的 for possession"
+    pattern: "Person + 的 + Noun"
+    explanation: >-
+      的 (de) marks possession like "'s": 我的书 "my book". With close family and friends it is often dropped:
+      我妈妈, 我朋友.
+    examples: ["这 是 他 的 女朋友 。 | This is his girlfriend.", "那 是 别人 的 。 | That belongs to someone else."]
+  hai-ye:
+    official: [13]
+    title: "也 and 还 — also, still"
+    pattern: "Subject + 也 / 还 + Verb"
+    explanation: >-
+      也 (yě) "also, too" and 还 (hái) "still, in addition" both go right before the verb, never at the end
+      of the sentence.
+    examples: ["我 也 想 去 。 | I want to go too.", "他 还|hai2 在 家 。 | He's still at home."]
+  negation:
+    official: [14]
+    title: "不 or 没"
+    pattern: "不 + Verb (now, habit, will); 没 + Verb (didn't, hasn't)"
+    explanation: >-
+      不 negates the present, habits and the future, and adjectives. 没 negates what did not happen, and 有.
+    examples: ["这 个 字 不 对 。 | This character isn't right.", "我 没 去 。 | I didn't go."]

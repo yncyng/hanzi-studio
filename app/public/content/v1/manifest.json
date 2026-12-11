@@ -1,8 +1,14 @@
 {
   "counts": {
     "hsk1.characters": 300,
+    "hsk1.grammar": 36,
+    "hsk1.lessons": 63,
+    "hsk1.sentences": 911,
     "hsk1.words": 511,
     "hsk2.characters": 298,
+    "hsk2.grammar": 0,
+    "hsk2.lessons": 0,
+    "hsk2.sentences": 0,
     "hsk2.words": 754
   },
   "generatedAt": "2026-12-12",
@@ -48,7 +54,7 @@
       "license": "CC BY-SA 4.0",
       "name": "cc-cedict",
       "sha256": "9ae19d23c0e0012c3657218236d2cad0486a46f5a4b76b23934b0a8cf4402755",
-      "version": "rolling (pinned by sha256)"
+      "version": "2026-12-11T09:06:54Z"
     },
     {
       "license": "Arphic Public License",

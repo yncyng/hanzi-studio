@@ -3,13 +3,17 @@
 import sys
 from collections.abc import Callable
 
-from . import emit, enrich, fetch, normalize, validate
+from . import convert, emit, enrich, fetch, fonts, normalize, plan, sentences, validate
 
 STAGES: dict[str, Callable[[], None]] = {
     "fetch": fetch.run,
     "normalize": normalize.run,
     "enrich": enrich.run,
+    "plan": plan.run,
+    "sentences": sentences.run,
+    "convert": convert.run,
     "validate": validate.run,
+    "fonts": fonts.run,
     "emit": emit.run,
 }
 

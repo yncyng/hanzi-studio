@@ -1,0 +1,4 @@
+@font-face { font-family: 'Noto Serif SC'; font-style: normal; font-weight: 400 600; font-display: swap; src: url('./serif-sc.woff2') format('woff2'); }
+@font-face { font-family: 'Noto Serif TC'; font-style: normal; font-weight: 400; font-display: swap; src: url('./serif-tc.woff2') format('woff2'); }
+@font-face { font-family: 'Noto Sans SC'; font-style: normal; font-weight: 400; font-display: swap; src: url('./sans-sc.woff2') format('woff2'); }
+@font-face { font-family: 'Noto Sans'; font-style: normal; font-weight: 400 600; font-display: swap; src: url('./sans.woff2') format('woff2'); }

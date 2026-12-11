@@ -14,6 +14,8 @@ Every shipped asset is listed here (SPEC §21). The in-app **Settings → Licenc
 | [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) | npm | MIT | © Open Spaced Repetition |
 | [pinyin-pro](https://github.com/zh-lx/pinyin-pro) | npm | MIT | © zh-lx |
 | [Dexie](https://dexie.org) | npm | Apache-2.0 | © David Fahlander |
+| [Noto Serif SC/TC, Noto Sans SC, Noto Sans](https://github.com/google/fonts) (subset, `app/public/content/v1/fonts/`) | see lock | SIL OFL 1.1 (`fonts/OFL.txt`) | © Google LLC / Adobe; subsetting is permitted |
+| [OpenCC](https://github.com/BYVoid/OpenCC) (build-time conversion of traditional forms) | PyPI 1.4.x | Apache-2.0 | © Carbo Kuo and contributors |
 | React, React Router, Zustand, Vite, Tailwind CSS, Workbox | npm | MIT | respective authors |
 
-Rows for audio (audio-cmn, Kokoro), Tatoeba, OpenCC, jieba and Noto fonts are added in the milestone that first ships them (ROADMAP standing rule 4).
+Rows for audio (audio-cmn, Kokoro), Tatoeba and jieba are added in the milestone that first ships them (ROADMAP standing rule 4).

@@ -4,15 +4,47 @@ import shutil
 
 from . import jsonio
 from .paths import APP_PUBLIC, BUILD, CONTENT_VERSION, GENERATED_AT, LOCK, REPORTS, STAGES_IN_V1
+from .plan import load_grammar
 
 
 def stroke_file(ch: str) -> str:
     return f"strokes/{ord(ch):x}.json"
 
 
+def grammar_points(lessons: list[dict], sentences: list[dict]) -> list[dict]:
+    out = []
+    for stage in STAGES_IN_V1:
+        points = load_grammar(stage)
+        for lesson in lessons:
+            key = lesson.get("_grammarKey")
+            if lesson["stage"] != stage or not key:
+                continue
+            g = points[key]
+            out.append(
+                {
+                    "id": lesson["grammarId"],
+                    "level": stage,
+                    "title": g["title"],
+                    "pattern": g["pattern"],
+                    "explanation": g["explanation"],
+                    "official": g.get("official", []),
+                    "exampleIds": [x["id"] for x in sentences if x.get("grammarId") == lesson["grammarId"]],
+                }
+            )
+    return out
+
+
 def run() -> None:
-    words = jsonio.load(BUILD / "words.json")
-    chars = jsonio.load(BUILD / "characters.json")
+    planned = (BUILD / "words.planned.json").exists() and (BUILD / "sentences.json").exists()
+    words = jsonio.load(BUILD / ("words.planned.json" if planned else "words.json"))
+    chars = jsonio.load(BUILD / ("characters.planned.json" if planned else "characters.json"))
+    lessons = jsonio.load(BUILD / "lessons.json") if planned else []
+    sentences = jsonio.load(BUILD / "sentences.json") if planned else []
+    grammar = grammar_points(lessons, sentences)
+    for lesson in lessons:
+        lesson.pop("_grammarKey", None)
+        if lesson["grammarId"] is None:
+            del lesson["grammarId"]
     strokes = jsonio.load(BUILD / "strokes.json")
     out = APP_PUBLIC / f"v{CONTENT_VERSION}"
     if (out / "strokes").exists():
@@ -21,9 +53,15 @@ def run() -> None:
     for stage in STAGES_IN_V1:
         sw = [w for w in words if w["hsk3"] == stage]
         sc = [c for c in chars if c["hsk3"] == stage]
-        jsonio.dump(out / f"hsk{stage}.json", {"stage": stage, "words": sw, "characters": sc}, compact=True)
-        counts[f"hsk{stage}.words"] = len(sw)
-        counts[f"hsk{stage}.characters"] = len(sc)
+        sl = [x for x in lessons if x["stage"] == stage]
+        lesson_ids = {x["id"] for x in sl}
+        ss = [x for x in sentences if x["lessonId"] in lesson_ids]
+        sg = [x for x in grammar if x["level"] == stage]
+        bundle = {"stage": stage, "words": sw, "characters": sc, "lessons": sl, "sentences": ss, "grammar": sg}
+        jsonio.dump(out / f"hsk{stage}.json", bundle, compact=True)
+        for k, v in bundle.items():
+            if isinstance(v, list):
+                counts[f"hsk{stage}.{k}"] = len(v)
     for ch, data in strokes.items():
         jsonio.dump(out / stroke_file(ch), data, compact=True)
     lock = jsonio.load(LOCK)

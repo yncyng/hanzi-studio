@@ -62,6 +62,41 @@
       "sha256": "72baf3d82b114e60d6e40ea05f24d2262a05cd39d544e2f322ba2fceb7beff15",
       "url": "https://registry.npmjs.org/hanzi-writer-data/-/hanzi-writer-data-2.0.1.tgz",
       "version": "2.0.1"
+    },
+    {
+      "license": "SIL OFL 1.1",
+      "name": "noto-serif-sc",
+      "sha256": "050080d9255a86808f2945bffac582b31ef32bc36411ce29563b4961670c66f9",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/notoserifsc/NotoSerifSC%5Bwght%5D.ttf",
+      "version": "97b86ff6f36da243cc5de16185f9e82eebec2970"
+    },
+    {
+      "license": "SIL OFL 1.1",
+      "name": "noto-serif-tc",
+      "sha256": "0077e18f57c6908f4a000969880940bdb0dad057c0e8d98b49dc364c3d1b09c6",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/notoseriftc/NotoSerifTC%5Bwght%5D.ttf",
+      "version": "97b86ff6f36da243cc5de16185f9e82eebec2970"
+    },
+    {
+      "license": "SIL OFL 1.1",
+      "name": "noto-sans-sc",
+      "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf",
+      "version": "97b86ff6f36da243cc5de16185f9e82eebec2970"
+    },
+    {
+      "license": "SIL OFL 1.1",
+      "name": "noto-sans",
+      "sha256": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/notosans/NotoSans%5Bwdth,wght%5D.ttf",
+      "version": "97b86ff6f36da243cc5de16185f9e82eebec2970"
+    },
+    {
+      "license": "SIL OFL 1.1",
+      "name": "noto-ofl",
+      "sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/notoserifsc/OFL.txt",
+      "version": "97b86ff6f36da243cc5de16185f9e82eebec2970"
     }
   ]
 }
