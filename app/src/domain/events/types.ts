@@ -109,6 +109,8 @@ export type DailyStat = {
   /** Practice attempts that day by kind (sentence-bank, tone-single, …). */
   practice?: Record<string, number>;
   lessonsCompleted?: number;
+  /** Per facet: [Good-or-better, total] over reviews of cards in the Review state (true retention, §14). */
+  retention?: Partial<Record<Facet, [number, number]>>;
 };
 
 export type ToneStat = { key: string; recent: boolean[] };
@@ -120,6 +122,9 @@ export type SettingRow = { key: string; value: unknown };
 /** The last review of a card, kept so an override can re-schedule from the pre-review state. */
 export type LastReview = {
   cardId: string;
+  /** Study day of the review and whether it counted toward retention (so an override can fix the count). */
+  day?: string;
+  inRetention?: boolean;
   eventId: string;
   before: FsrsCardState;
   rating: Rating;

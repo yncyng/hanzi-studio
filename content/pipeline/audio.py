@@ -14,6 +14,7 @@ import os
 import re
 import shutil
 import subprocess
+import threading
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -76,15 +77,19 @@ def encode(src: bytes, ext: str) -> bytes:
     if cached.exists():
         return cached.read_bytes()
     OUT_CACHE.mkdir(parents=True, exist_ok=True)
-    tmp_in = OUT_CACHE / f"{key}.in.{ext}"
+    # Per-thread temp names: two items can share a key (identical TTS phonemes) and run at once.
+    tag = threading.get_ident()
+    tmp_in = OUT_CACHE / f"{key}.{tag}.in.{ext}"
+    tmp_out = OUT_CACHE / f"{key}.{tag}.out.ogg"
     tmp_in.write_bytes(src)
     cmd = [
         ffmpeg(), "-v", "error", "-y", "-i", str(tmp_in), "-af", FILTER, "-ac", "1",
         "-c:a", "libopus", "-b:a", "32k", "-map_metadata", "-1",
-        "-fflags", "+bitexact", "-flags:a", "+bitexact", "-serial_offset", "1", str(cached),
+        "-fflags", "+bitexact", "-flags:a", "+bitexact", "-serial_offset", "1", str(tmp_out),
     ]  # fmt: skip
     subprocess.run(cmd, check=True)
     tmp_in.unlink()
+    os.replace(tmp_out, cached)
     return cached.read_bytes()
 
 

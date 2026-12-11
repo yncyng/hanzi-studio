@@ -79,6 +79,7 @@ export function srsHandlers(content: Content, srs: Srs): NonNullable<ProjectCtx[
     const before = card.fsrs;
     card.fsrs = srs.review(card.id, before, e.payload.rating, e.ts);
     t.add('cards', card.id);
+    const inRetention = before.state === 2;
     s.lastReviews[card.id] = {
       cardId: card.id,
       eventId: e.id,
@@ -86,11 +87,17 @@ export function srsHandlers(content: Content, srs: Srs): NonNullable<ProjectCtx[
       rating: e.payload.rating,
       ts: e.ts,
       overridden: false,
+      day: eventDay(e),
+      inRetention,
     };
     t.add('lastReviews', card.id);
     const day = dailyStat(s, eventDay(e), t);
     day.reviews += 1;
     if (before.state === 0) day.newCards += 1;
+    if (inRetention) {
+      const [good, total] = day.retention?.[card.facet] ?? [0, 0];
+      day.retention = { ...day.retention, [card.facet]: [good + (e.payload.rating >= 3 ? 1 : 0), total + 1] };
+    }
     if (before.state === 2 && e.payload.rating === 1) card.lapseTimes = [...(card.lapseTimes ?? []), e.ts].slice(-5);
     if (card.facet === 'meaning') unlockFromMeaning(s, content, srs, card.itemId, e.ts, t);
     toneObservations(s, e.payload.tones, t);
@@ -110,6 +117,12 @@ export function srsHandlers(content: Content, srs: Srs): NonNullable<ProjectCtx[
       card.fsrs = srs.review(card.id, lr.before, e.payload.newRating, lr.ts);
       lr.overridden = true;
       lr.rating = e.payload.newRating;
+      const d = lr.day ? s.dailyStats[lr.day] : undefined;
+      const r = d?.retention?.[card.facet];
+      if (lr.inRetention && d && r) {
+        d.retention = { ...d.retention, [card.facet]: [r[0] + 1, r[1]] };
+        t.add('dailyStats', lr.day!);
+      }
       t.add('cards', card.id);
       t.add('lastReviews', card.id);
       if (card.facet === 'meaning') unlockFromMeaning(s, content, srs, card.itemId, e.ts, t);

@@ -1,6 +1,6 @@
 import { lazy, Suspense } from 'react';
 import { createBrowserRouter, RouterProvider } from 'react-router';
-import { Layout, PageHeader } from './Layout';
+import { Layout } from './Layout';
 import { AppDataProvider } from './AppData';
 import { Settings } from '../features/settings/Settings';
 import { Today } from '../features/today/Today';
@@ -9,6 +9,8 @@ import { Lesson } from '../features/lesson/Lesson';
 import { Onboarding } from '../features/onboarding/Onboarding';
 import { SentencePractice } from '../features/practice/SentencePractice';
 import { Path } from '../features/path/Path';
+import { Library, LibraryDetail } from '../features/library/Library';
+import { Stats } from '../features/stats/Stats';
 import { FreeWritingPage, Practice, ToneDrillPage, WeakSpotsPage } from '../features/practice/Practice';
 
 /** Dev-only pages: on in `npm run dev`, or in a built app after localStorage['hs.dev'] = '1'. */
@@ -16,10 +18,6 @@ export const isDev = () => import.meta.env.DEV || localStorage.getItem('hs.dev')
 
 const Styleguide = lazy(() => import('../features/dev/Styleguide'));
 const AudioQA = lazy(() => import('../features/dev/AudioQA'));
-
-function Placeholder({ title }: { title: string }) {
-  return <PageHeader eyebrow="Hanzi Studio" title={title} />;
-}
 
 const routes = [
   { path: '/welcome', element: <Onboarding /> },
@@ -35,8 +33,9 @@ const routes = [
       { path: '/', element: <Today /> },
       { path: '/path', element: <Path /> },
       { path: '/practice', element: <Practice /> },
-      { path: '/library', element: <Placeholder title="Library" /> },
-      { path: '/stats', element: <Placeholder title="Stats" /> },
+      { path: '/library', element: <Library /> },
+      { path: '/library/:id', element: <LibraryDetail /> },
+      { path: '/stats', element: <Stats /> },
       { path: '/settings', element: <Settings /> },
       ...(isDev()
         ? [
