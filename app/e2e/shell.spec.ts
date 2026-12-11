@@ -11,6 +11,7 @@ test('app shell renders on the pinned port with every route', async ({ page }) =
 
 test('G then P navigates to Path', async ({ page }) => {
   await page.goto('/');
+  await expect(page.getByRole('navigation', { name: 'Main' })).toBeVisible();
   await page.keyboard.press('g');
   await page.keyboard.press('p');
   await expect(page).toHaveURL(/\/path$/);

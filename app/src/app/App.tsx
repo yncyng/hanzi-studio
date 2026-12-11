@@ -1,6 +1,8 @@
 import { lazy, Suspense } from 'react';
 import { createBrowserRouter, RouterProvider } from 'react-router';
 import { Layout, PageHeader } from './Layout';
+import { AppDataProvider } from './AppData';
+import { Settings } from '../features/settings/Settings';
 
 /** Dev-only pages: on in `npm run dev`, or in a built app after localStorage['hs.dev'] = '1'. */
 export const isDev = () => import.meta.env.DEV || localStorage.getItem('hs.dev') === '1';
@@ -20,7 +22,7 @@ const routes = [
       { path: '/practice', element: <Placeholder title="Practice" /> },
       { path: '/library', element: <Placeholder title="Library" /> },
       { path: '/stats', element: <Placeholder title="Stats" /> },
-      { path: '/settings', element: <Placeholder title="Settings" /> },
+      { path: '/settings', element: <Settings /> },
       ...(isDev()
         ? [
             {
@@ -40,5 +42,9 @@ const routes = [
 const router = createBrowserRouter(routes);
 
 export function App() {
-  return <RouterProvider router={router} />;
+  return (
+    <AppDataProvider>
+      <RouterProvider router={router} />
+    </AppDataProvider>
+  );
 }

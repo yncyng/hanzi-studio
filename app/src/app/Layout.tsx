@@ -1,6 +1,8 @@
 import { useEffect, useRef } from 'react';
 import { NavLink, Outlet, useNavigate } from 'react-router';
 import { isTyping } from './useKeys';
+import { APP_ORIGIN, useApp } from './AppData';
+import { Banner } from '../design/components/Banner';
 
 const NAV = [
   { to: '/', label: 'Today', key: 't' },
@@ -48,6 +50,31 @@ export function BrandMark() {
   );
 }
 
+/** §16.1: data lives at one origin; anywhere else it looks like it vanished. §16.2: storage persistence. */
+function GlobalBanners() {
+  const { persisted, backup } = useApp();
+  const wrongOrigin = location.origin !== APP_ORIGIN && !import.meta.env.DEV;
+  return (
+    <div className="mb-6 flex flex-col gap-3 empty:hidden">
+      {wrongOrigin && (
+        <Banner kind="error" title={`Wrong address: ${location.origin}`}>
+          Your progress lives at {APP_ORIGIN}. Open the app there (or from the Start menu).
+        </Banner>
+      )}
+      {persisted === false && (
+        <Banner kind="warning" title="Storage is not persistent">
+          Edge may clear your progress under storage pressure. Settings → Setup explains how to fix it.
+        </Banner>
+      )}
+      {backup === 'needs-permission' && (
+        <Banner kind="info" title="Today’s backup is waiting">
+          Open Settings → Data and press “Back up now”.
+        </Banner>
+      )}
+    </div>
+  );
+}
+
 export function Layout() {
   useGoKeys();
   return (
@@ -77,6 +104,7 @@ export function Layout() {
       </aside>
       <main className="flex-1 px-12 py-10">
         <div className="mx-auto max-w-[1200px]">
+          <GlobalBanners />
           <Outlet />
         </div>
       </main>
