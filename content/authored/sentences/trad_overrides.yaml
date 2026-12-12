@@ -1,3 +1,25 @@
 # Reviewed traditional forms (CC0): simplified sentence → traditional. Also marks a round-trip
 # difference as triaged when the OpenCC output was already right.
 这儿有很多工人。: 這兒有很多工人。  # tw2sp turns 工人 into 任务人 on the way back; s2twp output is correct
+# HSK 2: s2twp picked the wrong traditional character for these.
+早上我只吃了一片面包。: 早上我只吃了一片麵包。
+这家的面很好吃。: 這家的麵很好吃。
+天很蓝，没有云。: 天很藍，沒有雲。
+大家一起干杯！: 大家一起乾杯！
+你的表几点了？: 你的錶幾點了？
+# HSK 2: output already right; only the way back differs (乾 → 干; 影片 is "video" in mainland phrasing).
+为我们的健康干杯！: 為我們的健康乾杯！
+这个影片很有名。: 這個影片很有名。
+他看过许多外国影片。: 他看過許多外國影片。
+# Found by the word-form check: s2twp swapped in an IT term (開啟, 選單, 高階) or a wrong homograph.
+请打开门。: 請打開門。
+打开你的书。: 打開你的書。
+打开门，让空气进来。: 打開門，讓空氣進來。
+商场里人太多了。: 商場裡人太多了。
+衣服干了。: 衣服乾了。
+他一出门就下雨了。: 他一出門就下雨了。
+请给我菜单。: 請給我菜單。
+菜单上有照片，很方便。: 菜單上有照片，很方便。
+这是一家高级酒店。: 這是一家高級酒店。
+学完中级课就可以上高级课了。: 學完中級課就可以上高級課了。
+你别气我了！: 你別氣我了！

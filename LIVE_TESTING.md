@@ -264,5 +264,5 @@ Copy this block for each problem and paste it below. Short notes are fine.
 ```
 
 ### Found while testing
-
-<!-- paste entries here -->
+- In tracing, i found out how plain and non-engaging the tracing part is. I think I would like to add cards like meaning and all of that beside the characters, as well as a tts that triggers when i go to a specific character to trace, then an option to hear that tts again while i am in the process of tracing, you know just for retention and all.
+- i was only able to accomplish the testing to about part b, so add to this document whenever there are new implementations that are going to be tested again with markers as new, as well as tje ones i have not tested yet. 

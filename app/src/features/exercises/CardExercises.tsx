@@ -48,9 +48,19 @@ function useStartTime(key: string) {
   return () => Math.round(performance.now() - start.current);
 }
 
+/** 长 is both cháng and zhǎng: such a card needs a cue to say which word it tests (§11.3). */
+function useIsHomograph(word: Word) {
+  const { content } = useApp();
+  return useMemo(
+    () => [...content.words.values()].some((w) => w.id !== word.id && w.simp === word.simp),
+    [content, word],
+  );
+}
+
 /** EX-MEANING / EX-TRAD-READ: see the hanzi, recall, reveal, grade yourself. */
 export function MeaningExercise({ word, onAnswer, trad = false }: ExerciseProps & { trad?: boolean }) {
   const { region } = usePrefs();
+  const homograph = useIsHomograph(word);
   const [revealed, setRevealed] = useState(false); // components are keyed by card, so state resets per card
   const elapsed = useStartTime(word.id);
   const reveal = () => {
@@ -80,6 +90,7 @@ export function MeaningExercise({ word, onAnswer, trad = false }: ExerciseProps 
       ) : (
         <HanziDisplay simp={word.simp} trad={word.trad} region={region} size="hero" />
       )}
+      {homograph && !revealed && <Pinyin numbered={word.pinyin} className="text-2xl" />}
       {!revealed ? (
         <Button onClick={reveal} keyHint="Space">
           Show answer
@@ -125,6 +136,7 @@ function SyllableFeedback({ result }: { result: ReadingResult }) {
 /** EX-READING: type the pinyin with tone numbers; each syllable and tone is marked (§11.3). */
 export function ReadingExercise({ word, onAnswer, answered }: ExerciseProps) {
   const { region } = usePrefs();
+  const homograph = useIsHomograph(word);
   const [raw, setRaw] = useState('');
   const [result, setResult] = useState<ReadingResult | null>(null);
   const elapsed = useStartTime(word.id);
@@ -152,6 +164,7 @@ export function ReadingExercise({ word, onAnswer, answered }: ExerciseProps) {
     <div className="flex flex-col items-center gap-8">
       <div className="label-caps">Type the pinyin with tone numbers</div>
       <HanziDisplay simp={word.simp} trad={word.trad} region={region} size="hero" />
+      {homograph && !answered && <div className="text-xl text-ink-900">{word.meanings[0]}</div>}
       <div className="w-[420px]">
         <PinyinInput value={raw} onChange={setRaw} onSubmit={submit} disabled={!!answered} autoFocus />
       </div>

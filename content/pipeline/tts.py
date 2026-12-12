@@ -15,7 +15,7 @@ from .paths import BUILD, CACHE, CONTENT
 REPO = "hexgrad/Kokoro-82M"
 VOICE = "zf_xiaobei"
 SPEED = 0.9
-PUNCT = {"，": ",", "、": ",", "。": ".", "？": "?", "！": "!", "：": ":", "；": ";", "…": "…"}
+PUNCT = {"，": ",", "、": ",", "。": ".", "？": "?", "！": "!", "：": ":", "；": ";", "…": "…", "“": "", "”": ""}
 
 
 def split(py: str) -> tuple[str, int]:
@@ -93,7 +93,7 @@ def sentence_phonemes(sentence: dict) -> str:
         k += len(tile)
     flush()
     out += [PUNCT[c] for c in text[k:] if c in PUNCT]
-    return " ".join(out).replace(" ,", ",").replace(" .", ".").replace(" ?", "?").replace(" !", "!")
+    return " ".join(x for x in out if x).replace(" ,", ",").replace(" .", ".").replace(" ?", "?").replace(" !", "!")
 
 
 def run() -> None:

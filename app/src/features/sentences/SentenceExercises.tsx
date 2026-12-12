@@ -44,7 +44,7 @@ function SentenceLine({ s }: { s: Sentence }) {
       <div lang="zh-CN" className="font-hanzi text-3xl text-ink-900">
         {region === 'taiwan' ? s.trad : s.simp}
       </div>
-      <Pinyin numbered={s.pinyin.replace(/[，。？！、：；]/g, '')} toneColors={toneColors} className="text-base" />
+      <Pinyin numbered={s.pinyin.replace(/[，。？！、：；“”]/g, '')} toneColors={toneColors} className="text-base" />
     </div>
   );
 }
