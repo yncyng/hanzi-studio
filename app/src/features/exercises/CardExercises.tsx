@@ -52,7 +52,7 @@ function useStartTime(key: string) {
 function useIsHomograph(word: Word) {
   const { content } = useApp();
   return useMemo(
-    () => [...content.words.values()].some((w) => w.id !== word.id && w.simp === word.simp),
+    () => [...content.words.values()].some((w) => w.id !== word.id && w.simp === word.simp && w.lessonId),
     [content, word],
   );
 }

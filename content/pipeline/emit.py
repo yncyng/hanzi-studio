@@ -6,7 +6,7 @@ import tarfile
 from . import jsonio, registry
 from .audio import AUDIO_INDEX
 from .fetch import cache_path
-from .paths import APP_PUBLIC, BUILD, CONTENT_VERSION, GENERATED_AT, LOCK, REPORTS, STAGES_IN_V1
+from .paths import APP_PUBLIC, BUILD, CONTENT_VERSION, GENERATED_AT, LOCK, REPORTS, STAGES
 from .pinyin import to_zhuyin
 from .plan import load_grammar
 
@@ -17,7 +17,7 @@ def stroke_file(ch: str) -> str:
 
 def grammar_points(lessons: list[dict], sentences: list[dict]) -> list[dict]:
     out = []
-    for stage in STAGES_IN_V1:
+    for stage in STAGES:
         points = load_grammar(stage)
         for lesson in lessons:
             key = lesson.get("_grammarKey")
@@ -103,7 +103,7 @@ def run() -> None:
     if (out / "strokes").exists():
         shutil.rmtree(out / "strokes")
     counts: dict[str, int] = {}
-    for stage in STAGES_IN_V1:
+    for stage in STAGES:
         sw = [w for w in words if w["hsk3"] == stage]
         sc = [c for c in chars if c["hsk3"] == stage]
         sl = [x for x in lessons if x["stage"] == stage]
@@ -124,7 +124,7 @@ def run() -> None:
         "version": CONTENT_VERSION,
         "generatedAt": GENERATED_AT,
         "counts": counts,
-        "stages": list(STAGES_IN_V1),
+        "stages": list(STAGES),
         "sources": [{k: s[k] for k in ("name", "version", "license", "sha256")} for s in lock["sources"]],
         "packs": packs,
     }
@@ -137,7 +137,7 @@ def write_coverage(words: list[dict], chars: list[dict]) -> None:
     src = jsonio.load(BUILD / "source_counts.json")
     lines = ["# Content coverage", "", f"Content version {CONTENT_VERSION}.", ""]
     lines += ["| Stage | Source words | Emitted words | New characters | Handwriting chars |", "|---|---|---|---|---|"]
-    for stage in STAGES_IN_V1:
+    for stage in STAGES:
         lines.append(
             f"| HSK {stage} | {src[str(stage)]} | {sum(w['hsk3'] == stage for w in words)} | "
             f"{sum(c['hsk3'] == stage for c in chars)} | {sum(c['hsk3'] == stage and c['handwriting'] for c in chars)} |"

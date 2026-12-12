@@ -9,7 +9,12 @@
     "hsk2.grammar": 50,
     "hsk2.lessons": 92,
     "hsk2.sentences": 1508,
-    "hsk2.words": 754
+    "hsk2.words": 754,
+    "hsk3.characters": 301,
+    "hsk3.grammar": 0,
+    "hsk3.lessons": 0,
+    "hsk3.sentences": 0,
+    "hsk3.words": 961
   },
   "generatedAt": "2026-12-12",
   "packs": [
@@ -22,6 +27,11 @@
       "bytes": 16433791,
       "files": 2262,
       "id": "hsk2-audio"
+    },
+    {
+      "bytes": 3785460,
+      "files": 961,
+      "id": "hsk3-audio"
     },
     {
       "bytes": 5580493,
@@ -40,6 +50,12 @@
       "license": "MIT",
       "name": "hsk-vocab-new-2",
       "sha256": "77f325f8a664a6179e664a94e810c36c134963a8cc575cc2b6a8e3eed2342997",
+      "version": "7ac65bf1a6387d35f1ade478906172a19311c7f9"
+    },
+    {
+      "license": "MIT",
+      "name": "hsk-vocab-new-3",
+      "sha256": "ee322faf86bab14d719f356748b3adb4f07000d8dfa6e73d3ba60cefa938f0d5",
       "version": "7ac65bf1a6387d35f1ade478906172a19311c7f9"
     },
     {
@@ -117,7 +133,8 @@
   ],
   "stages": [
     1,
-    2
+    2,
+    3
   ],
   "version": 1
 }

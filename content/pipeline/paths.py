@@ -13,4 +13,4 @@ APP_PUBLIC = ROOT / "app" / "public" / "content"
 CONTENT_VERSION = 1
 # Fixed, so two runs are byte-identical; bump together with CONTENT_VERSION.
 GENERATED_AT = "2026-12-12"
-STAGES_IN_V1 = (1, 2)
+STAGES = (1, 2, 3)

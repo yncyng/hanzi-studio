@@ -16,6 +16,13 @@
     },
     {
       "license": "MIT",
+      "name": "hsk-vocab-new-3",
+      "sha256": "ee322faf86bab14d719f356748b3adb4f07000d8dfa6e73d3ba60cefa938f0d5",
+      "url": "https://raw.githubusercontent.com/drkameleon/complete-hsk-vocabulary/7ac65bf1a6387d35f1ade478906172a19311c7f9/wordlists/exclusive/new/3.json",
+      "version": "7ac65bf1a6387d35f1ade478906172a19311c7f9"
+    },
+    {
+      "license": "MIT",
       "name": "hsk-vocab-complete",
       "sha256": "52d8e64ba65a6db4a38ea34302c6de5df53cdb5145254b25edcbf93b80676434",
       "url": "https://raw.githubusercontent.com/drkameleon/complete-hsk-vocabulary/7ac65bf1a6387d35f1ade478906172a19311c7f9/complete.min.json",

@@ -6,15 +6,16 @@ Content version 1.
 |---|---|---|---|---|
 | HSK 1 | 506 | 511 | 300 | 273 |
 | HSK 2 | 750 | 754 | 298 | 24 |
+| HSK 3 | 953 | 961 | 301 | 3 |
 
 Emitted words exceed source words where one source entry has two official HSK readings
 (homographs such as 得 dé / de); see `readings.md`.
 
-- Characters: 598 (all with stroke data: True)
-- Traditional form differs: 644 words
-- Taiwan readings: 55 words
+- Characters: 899 (all with stroke data: True)
+- Traditional form differs: 1194 words
+- Taiwan readings: 56 words
 - Taiwan terms: 49 words
-- With etymology: 528 characters
+- With etymology: 801 characters
 
 ## Taiwan readings
 
@@ -73,20 +74,35 @@ Emitted words exceed source words where one source entry has two official HSK re
 - 月亮 yue4 liang5 → yue4 liang4
 - 照顾 zhao4 gu5 → zhao4 gu4
 - 这时候 zhe4 shi2 hou5 → zhe4 shi2 hou4
+- 成熟 cheng2 shu2 → cheng2 shou2
 
 ## Traditional forms that differ from the source list (OpenCC s2tw is used)
 
 - 上周 → 上週 (source: 上周)
+- 世界杯 → 世界盃 (source: 世界杯)
 - 云 → 雲 (source: 云)
+- 准 → 準 (source: 准)
 - 占 → 佔 (source: 占)
+- 只 → 只 (source: 秖)
+- 台 → 臺 (source: 台)
 - 后 → 後 (source: 后)
 - 周 → 週 (source: 周)
 - 哪里 → 哪裡 (source: 哪裏)
 - 复习 → 複習 (source: 復習)
+- 宣布 → 宣佈 (source: 宣布)
+- 家具 → 傢俱 (source: 家具)
 - 岁 → 歲 (source: 嵗)
+- 布 → 布 (source: 佈)
 - 当 → 當 (source: 噹)
+- 录 → 錄 (source: 彔)
+- 期 → 期 (source: 朞)
+- 游 → 遊 (source: 游)
+- 照 → 照 (source: 炤)
+- 系 → 系 (source: 係)
 - 考 → 考 (source: 攷)
 - 药 → 藥 (source: 葯)
 - 表 → 錶 (source: 表)
+- 裤子 → 褲子 (source: 袴子)
+- 证 → 證 (source: 証)
 - 那里 → 那裡 (source: 那裏)
 - 面 → 麵 (source: 面)

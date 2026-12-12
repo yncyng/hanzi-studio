@@ -5,15 +5,23 @@ Words whose source entry had several readings, or that were split into homograph
 | L | Word | How | Chosen | Source forms |
 |---|---|---|---|---|
 | 1 | 弟 | fallback | di4 | di4, ti4 |
+| 1 | 了 | official | le5 / liao3 | le5, liao3, liao3, liao4 |
 | 1 | 地 | official | de5 / di4 | de5, di4 |
 | 1 | 干 | official | gan1 / gan4 | gan1, Gan1, gan1, gan1, Gan1, gan1, gan4 |
+| 1 | 行 | official | xing2 / hang2 | hang2, xing2 |
 | 1 | 起来 | official | qi3 lai5 / qi5 lai5 | qi3 lai5, qi5 lai5 |
 | 1 | 过 | official | guo4 / guo5 | Guo1, guo4, guo5 |
 | 1 | 还 | official | hai2 / huan2 | Huan2, hai2, huan2 |
+| 1 | 重 | official | zhong4 / chong2 | chong2, zhong4 |
+| 2 | 为 | official | wei4 / wei2 | wei2, wei4, wei2, wei4 |
 | 2 | 倒 | official | dao3 / dao4 | dao3, dao4 |
+| 2 | 只 | official | zhi3 / zhi1 | zhi3, zhi3, zhi1, zhi3, zhi1 |
 | 2 | 头 | official | tou2 / tou5 | tou2, tou5 |
 | 2 | 得 | official | de2 / de5 | de2, de5, dei3 |
+| 2 | 背 | official | bei4 / bei1 | bei1, bei1, bei4 |
 | 2 | 长 | official | chang2 / zhang3 | chang2, zhang3 |
+| 3 | 精神 | official | jing1 shen2 / jing1 shen5 | jing1 shen2, jing1 shen5 |
+| 3 | 调 | official | diao4 / tiao2 | diao4, tiao2 |
 | 1 | 三 | official | san1 | San1, san1 |
 | 1 | 上 | official | shang4 | shang3, shang4 |
 | 1 | 东 | official | dong1 | Dong1, dong1 |
@@ -22,7 +30,6 @@ Words whose source entry had several readings, or that were split into homograph
 | 1 | 中 | official | zhong1 | Zhong1, zhong1, zhong4 |
 | 1 | 也 | official | ye3 | Ye3, ye3 |
 | 1 | 书 | official | shu1 | Shu1, shu1 |
-| 1 | 了 | official | le5 | le5, liao3, liao3, liao4 |
 | 1 | 从 | official | cong2 | cong2, Cong2, cong2 |
 | 1 | 会 | official | hui4 | hui4, kuai4 |
 | 1 | 你 | official | ni3 | ni3, ni3 |
@@ -100,7 +107,6 @@ Words whose source entry had several readings, or that were split into homograph
 | 1 | 考 | official | kao3 | kao3, kao3 |
 | 1 | 能 | official | neng2 | Neng2, neng2 |
 | 1 | 花 | official | hua1 | Hua1, hua1, hua1, hua1 |
-| 1 | 行 | official | xing2 | hang2, xing2 |
 | 1 | 西 | official | xi1 | Xi1, xi1 |
 | 1 | 要 | official | yao4 | yao1, yao4 |
 | 1 | 见 | official | jian4 | jian4, xian4 |
@@ -116,7 +122,6 @@ Words whose source entry had several readings, or that were split into homograph
 | 1 | 那里 | official | na4 li5 | na4 li5, na4 li5 |
 | 1 | 都 | official | dou1 | Du1, dou1, du1 |
 | 1 | 里 | official | li3 | li3, li3, Li3, li3 |
-| 1 | 重 | official | zhong4 | chong2, zhong4 |
 | 1 | 钱 | official | qian2 | Qian2, qian2 |
 | 1 | 错 | official | cuo4 | Cuo4, cuo4 |
 | 1 | 门 | official | men2 | Men2, men2 |
@@ -129,7 +134,6 @@ Words whose source entry had several readings, or that were split into homograph
 | 2 | 不一会儿 | override | bu4 yi1 hui4 r5 | bu4 yīhuǐr5 |
 | 2 | 东北 | official | dong1 bei3 | Dong1 bei3, dong1 bei3 |
 | 2 | 东方 | official | dong1 fang1 | Dong1 fang1, dong1 fang1 |
-| 2 | 为 | official | wei4 | wei2, wei4, wei2, wei4 |
 | 2 | 举 | official | ju3 | ju3, ju3 |
 | 2 | 云 | official | yun2 | yun2, Yun2, yun2 |
 | 2 | 便宜 | official | pian2 yi5 | bian4 yi2, pian2 yi5 |
@@ -146,7 +150,6 @@ Words whose source entry had several readings, or that were split into homograph
 | 2 | 友好 | official | you3 hao3 | You3 hao3, you3 hao3 |
 | 2 | 发 | official | fa1 | fa1, fa4 |
 | 2 | 句 | official | ju4 | gou1, ju4 |
-| 2 | 只 | official | zhi3 | zhi3, zhi3, zhi1, zhi3, zhi1 |
 | 2 | 向 | official | xiang4 | Xiang4, xiang4, xiang4, xiang4 |
 | 2 | 周 | official | zhou1 | Zhou1, zhou1, zhou1 |
 | 2 | 咱 | official | zan2 | zan2, za2, zan2, zan2 |
@@ -193,7 +196,6 @@ Words whose source entry had several readings, or that were split into homograph
 | 2 | 纸 | official | zhi3 | zhi3, zhi3 |
 | 2 | 组 | official | zu3 | Zu3, zu3 |
 | 2 | 结果 | official | jie2 guo3 | jie1 guo3, jie2 guo3 |
-| 2 | 背 | official | bei4 | bei1, bei1, bei4 |
 | 2 | 脏 | official | zang1 | zang4, zang1 |
 | 2 | 脚 | official | jiao3 | jiao3, jue2 |
 | 2 | 腿 | official | tui3 | tui3, tui3 |
@@ -230,3 +232,98 @@ Words whose source entry had several readings, or that were split into homograph
 | 2 | 鸟 | official | niao3 | diao3, niao3 |
 | 2 | 黄 | official | huang2 | Huang2, huang2 |
 | 2 | 黑 | official | hei1 | Hei1, hei1 |
+| 3 | 下面 | official | xia4 mian4 | xia4 mian4, xia4 mian4 |
+| 3 | 乐 | official | le4 | Le4, Yue4, le4, yue4 |
+| 3 | 亲 | official | qin1 | qin1, qing4 |
+| 3 | 付 | official | fu4 | Fu4, fu4 |
+| 3 | 任 | official | ren4 | Ren2, ren4 |
+| 3 | 传 | official | chuan2 | chuan2, zhuan4 |
+| 3 | 保 | official | bao3 | Bao3, bao3 |
+| 3 | 修 | official | xiu1 | Xiu1, xiu1, xiu1 |
+| 3 | 关系 | official | guan1 xi5 | guan1 xi5, guan1 xi5 |
+| 3 | 准 | official | zhun3 | zhun3, zhun3 |
+| 3 | 刀 | official | dao1 | Dao1, dao1 |
+| 3 | 力 | official | li4 | Li4, li4 |
+| 3 | 化 | official | hua4 | hua1, hua4 |
+| 3 | 区 | official | qu1 | Ou1, qu1 |
+| 3 | 升 | official | sheng1 | sheng1, sheng1, sheng1 |
+| 3 | 厂 | official | chang3 | han3, chang3 |
+| 3 | 压 | official | ya1 | ya1, ya4 |
+| 3 | 双 | official | shuang1 | Shuang1, shuang1 |
+| 3 | 反复 | official | fan3 fu4 | fan3 fu4, fan3 fu4 |
+| 3 | 古 | official | gu3 | Gu3, gu3 |
+| 3 | 台 | official | tai2 | Tai2, tai2, tai2, Tai2, tai2, tai2 |
+| 3 | 合 | official | he2 | ge3, he2, he2 |
+| 3 | 和平 | official | he2 ping2 | He2 ping2, he2 ping2 |
+| 3 | 团 | official | tuan2 | tuan2, tuan2 |
+| 3 | 困 | official | kun4 | kun4, kun4 |
+| 3 | 围 | official | wei2 | Wei2, wei2 |
+| 3 | 土 | official | tu3 | Tu3, tu3 |
+| 3 | 大夫 | official | dai4 fu5 | da4 fu1, dai4 fu5 |
+| 3 | 室 | official | shi4 | Shi4, shi4 |
+| 3 | 富 | official | fu4 | Fu4, fu4 |
+| 3 | 尽量 | official | jin3 liang4 | jin3 liang4, jin4 liang4 |
+| 3 | 属 | official | shu3 | shu3, zhu3 |
+| 3 | 工夫 | official | gong1 fu5 | gong1 fu1, gong1 fu5 |
+| 3 | 布 | official | bu4 | bu4, bu4 |
+| 3 | 并 | official | bing4 | bing4, bing4, Bing1, bing4 |
+| 3 | 张 | official | zhang1 | Zhang1, zhang1 |
+| 3 | 强 | official | qiang2 | Qiang2, jiang4, qiang2, qiang3, jiang4, qiang2, qiang3 |
+| 3 | 录 | official | lu4 | lu4, Lu4, lu4 |
+| 3 | 念 | official | nian4 | nian4, nian4 |
+| 3 | 成功 | official | cheng2 gong1 | Cheng2 gong1, cheng2 gong1 |
+| 3 | 所长 | official | suo3 zhang3 | suo3 chang2, suo3 zhang3 |
+| 3 | 把 | official | ba3 | ba3, ba4 |
+| 3 | 支 | official | zhi1 | Zhi1, zhi1 |
+| 3 | 救 | official | jiu4 | jiu4, jiu4 |
+| 3 | 时 | official | shi2 | shi2, Shi2, shi2 |
+| 3 | 时代 | official | shi2 dai4 | Shi2 dai4, shi2 dai4 |
+| 3 | 朝 | official | chao2 | Chao2, chao2, zhao1 |
+| 3 | 期 | official | qi1 | qi1, qi1 |
+| 3 | 本事 | official | ben3 shi5 | ben3 shi4, ben3 shi5 |
+| 3 | 村 | official | cun1 | cun1, cun1 |
+| 3 | 束 | official | shu4 | Shu4, shu4 |
+| 3 | 板 | official | ban3 | ban3, ban3, pan4 |
+| 3 | 步 | official | bu4 | Bu4, bu4 |
+| 3 | 汤 | official | tang1 | Tang1, shang1, tang1 |
+| 3 | 深 | official | shen1 | shen1, shen1 |
+| 3 | 游 | official | you2 | You2, you2, you2 |
+| 3 | 火 | official | huo3 | Huo3, huo3 |
+| 3 | 照 | official | zhao4 | zhao4, zhao4 |
+| 3 | 牛 | official | niu2 | Niu2, niu2 |
+| 3 | 环 | official | huan2 | Huan2, huan2 |
+| 3 | 现代 | official | xian4 dai4 | Xian4 dai4, xian4 dai4 |
+| 3 | 生意 | official | sheng1 yi5 | sheng1 yi4, sheng1 yi5 |
+| 3 | 皮 | official | pi2 | Pi2, pi2 |
+| 3 | 直 | official | zhi2 | Zhi2, zhi2 |
+| 3 | 祝 | official | zhu4 | Zhu4, zhu4 |
+| 3 | 福 | official | fu2 | Fu2, fu2 |
+| 3 | 种 | official | zhong3 | zhong3, zhong4 |
+| 3 | 空 | official | kong1 | kong1, kong4 |
+| 3 | 管 | official | guan3 | guan3, Guan3, guan3 |
+| 3 | 糖 | official | tang2 | tang2, tang2 |
+| 3 | 系 | official | xi4 | xi4, xi4, ji4, xi4 |
+| 3 | 约 | official | yue1 | yao1, yue1 |
+| 3 | 线 | official | xian4 | xian4, xian4 |
+| 3 | 结实 | official | jie1 shi5 | jie1 shi2, jie1 shi5 |
+| 3 | 羊 | official | yang2 | Yang2, yang2 |
+| 3 | 美 | official | mei3 | Mei3, mei3 |
+| 3 | 群 | official | qun2 | qun2, qun2 |
+| 3 | 老板 | official | lao3 ban3 | lao3 ban3, Lao3 ban3, lao3 ban3 |
+| 3 | 联系 | official | lian2 xi4 | lian2 xi4, lian2 xi4 |
+| 3 | 胖 | official | pang4 | pan2, pang4 |
+| 3 | 能不能 | override | neng2 bu4 neng2 | neng2 bùnéng |
+| 3 | 裤子 | official | ku4 zi5 | ku4 zi5, ku4 zi5 |
+| 3 | 证 | official | zheng4 | zheng4, zheng4 |
+| 3 | 谈 | official | tan2 | Tan2, tan2 |
+| 3 | 费 | official | fei4 | Fei4, fei4 |
+| 3 | 转 | official | zhuan3 | zhuai3, zhuan3, zhuan4 |
+| 3 | 连 | official | lian2 | Lian2, lian2 |
+| 3 | 追 | official | zhui1 | dui1, zhui1 |
+| 3 | 金 | official | jin1 | Jin1, jin1 |
+| 3 | 钟 | official | zhong1 | Zhong1, zhong1, zhong1 |
+| 3 | 铁 | official | tie3 | Tie3, tie3 |
+| 3 | 随 | official | sui2 | Sui2, sui2 |
+| 3 | 马 | official | ma3 | Ma3, ma3 |
+| 3 | 齐 | official | qi2 | Qi2, qi2 |
+| 3 | 龙 | official | long2 | Long2, long2 |

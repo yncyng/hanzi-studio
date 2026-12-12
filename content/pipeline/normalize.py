@@ -14,7 +14,7 @@ import yaml
 
 from . import jsonio, registry
 from .fetch import cache_path
-from .paths import AUTHORED, BUILD, REPORTS, STAGES_IN_V1
+from .paths import AUTHORED, BUILD, REPORTS, STAGES
 from .pinyin import loose_key, normalize_numbered, sandhi_equal
 
 _JUNK = re.compile(r"^(surname|variant of|old variant of|see |used in|\(old\)|archaic|Japanese variant)", re.I)
@@ -85,7 +85,7 @@ def choose(simp: str, forms: list[dict], official: list[tuple[str, int]], overri
 
 
 def run() -> None:
-    official = official_readings(max(STAGES_IN_V1))
+    official = official_readings(max(STAGES))
     overrides = load_overrides()
     reg = registry.load()
     old_level = {
@@ -95,7 +95,7 @@ def run() -> None:
     }
     words, report, seen = [], [], set()
     source_counts = {}
-    for level in STAGES_IN_V1:
+    for level in STAGES:
         src = jsonio.load(cache_path(f"hsk-vocab-new-{level}"))
         source_counts[level] = len(src)
         for entry in src:
@@ -117,7 +117,8 @@ def run() -> None:
                         "meanings": form["meanings"],
                         "classifiers": form["classifiers"],
                         "pos": entry.get("pos", []),
-                        "hsk3": min(lvl, level) if lvl in STAGES_IN_V1 else level,
+                        # 行 háng is official HSK 3 though 行 is listed at 1. 过 guo5 (official 2) stays with 过 in HSK 1.
+                        "hsk3": lvl if lvl > 2 else min(lvl, level),
                         "hsk2": old_level.get(simp),
                         "freqRank": entry.get("frequency"),
                         "sourceTrad": form["traditional"],
