@@ -112,7 +112,7 @@ The official totals are 500, 772 and 973 words. The small differences come from 
 Stage (HSK 1, 2, 3) → Lesson (~8 words) → Items (words, characters, 1 grammar point, sentences)
 ```
 
-- **About 8 words per lesson.** HSK 1 has about 63 lessons and HSK 2 about 94. HSK 3 will have about 120 (v2).
+- **About 8 words per lesson.** HSK 1 has 63 lessons and HSK 2 has 92. HSK 3 will have about 120 (v2).
 - The lessons are strictly sequential, but you can run ahead of the 1-lesson-a-day pace as long as the backlog rule (§8.3) allows.
 - **Ordering rules**, which the lesson validator checks:
   1. Components before compounds: a character's components are taught before the character, where they are themselves HSK characters (口 before 吃).

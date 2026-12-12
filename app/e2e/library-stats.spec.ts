@@ -28,7 +28,7 @@ test('a seeded 30-day history displays correctly in Stats (ROADMAP M12)', async 
     ).__hanzi;
     const DAY = 86_400_000;
     const tz = -new Date().getTimezoneOffset();
-    const noon = new Date();
+    const noon = new Date(Date.now() - 4 * 3_600_000); // the study day starts at 04:00
     noon.setHours(12, 0, 0, 0);
     const start = noon.getTime() - 29 * DAY;
     const events: unknown[] = [];
