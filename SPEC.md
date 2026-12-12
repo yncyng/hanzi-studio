@@ -500,6 +500,8 @@ T1 vermilion, T2 ochre, T3 jade, T4 indigo, T5 (neutral) grey. The hex values ar
 | Accepted readings | Both | Both |
 | FSRS cards | Unchanged | **Unchanged** (same IDs, same schedule) |
 
+The Taiwan term leads on lesson intro cards, card answers and Library pages. A card's question still shows the word it schedules, in traditional, because the reading and the recording belong to that word. Sentence tiles are traditional too.
+
 Taiwan mode changes only *presentation*. Because grading always accepts both readings, switching modes never invalidates review history.
 
 ### 12.2 Variant data
@@ -638,6 +640,7 @@ The app is therefore always served at `http://localhost:5317`:
   - On the first app start of each study day, or at end of session, the app writes `hanzi-studio-YYYY-MM-DD.json.gz` to the backup folder chosen through the File System Access API. The folder handle is kept in Dexie, and Edge's "Allow on every visit" means no prompt each day.
   - Contents: every event (as NDJSON), the settings, and a projection snapshot for fast restore.
   - Retention: the last 30 daily files plus the first file of each month.
+- **Review log:** Settings → Data also exports the reviews as CSV (`card_id, review_time, review_rating, review_duration`) for the open-source FSRS optimiser.
 - **Manual export and import** in Settings → Data. Import **merges by event ID**: duplicates are ignored, and projections are rebuilt afterwards.
 - **Schema migrations** use Dexie version upgrades. They are never allowed to modify `events`; projections are simply rebuilt.
 
