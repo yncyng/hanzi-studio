@@ -26,22 +26,14 @@ function unlockFromMeaning(s: ProjectionState, content: Content, srs: Srs, itemI
   for (const u of stabilityUnlocks(content, meaning, settingsOf(s))) ensureCard(s, srs, u.facet, u.itemId, ts, t);
 }
 
-/** Reading-card tones feed ToneStat like drills do (§13.2). */
-function toneObservations(s: ProjectionState, tones: [number, number][] | undefined, t: Touched) {
-  if (!tones?.length) return;
-  const touch = (k: string) => t.add('toneStats', k);
-  for (const [exp, got] of tones) {
-    recordTone(s, singleKey(exp), exp === got, touch, TONE_WINDOW);
-    recordTone(s, confusionKey(exp, got), true, touch, TONE_WINDOW);
-  }
-  if (tones.length === 2)
-    recordTone(
-      s,
-      pairKey(tones[0]![0], tones[1]![0]),
-      tones.every(([a, b]) => a === b),
-      touch,
-      TONE_WINDOW,
-    );
+/** The ToneStat entries a reading card's tones add, like drills do (§13.2). */
+function toneObservations(tones: [number, number][] = []): [key: string, ok: boolean][] {
+  const out = tones.flatMap(([exp, got]): [string, boolean][] => [
+    [singleKey(exp), exp === got],
+    [confusionKey(exp, got), true],
+  ]);
+  if (tones.length === 2) out.push([pairKey(tones[0]![0], tones[1]![0]), tones.every(([a, b]) => a === b)]);
+  return out;
 }
 
 /**
@@ -90,6 +82,7 @@ export function srsHandlers(content: Content, srs: Srs): NonNullable<ProjectCtx[
       day: eventDay(e),
       inRetention,
       weakBefore: s.weakItems[card.itemId] && { ...s.weakItems[card.itemId]! },
+      tones: e.payload.tones,
     };
     t.add('lastReviews', card.id);
     const day = dailyStat(s, eventDay(e), t);
@@ -101,7 +94,8 @@ export function srsHandlers(content: Content, srs: Srs): NonNullable<ProjectCtx[
     }
     if (before.state === 2 && e.payload.rating === 1) card.lapseTimes = [...(card.lapseTimes ?? []), e.ts].slice(-5);
     if (card.facet === 'meaning') unlockFromMeaning(s, content, srs, card.itemId, e.ts, t);
-    toneObservations(s, e.payload.tones, t);
+    for (const [key, ok] of toneObservations(e.payload.tones))
+      recordTone(s, key, ok, (k) => t.add('toneStats', k), TONE_WINDOW);
     updateWeak(s, card.itemId, e.payload.rating, e.ts, t);
   };
 
@@ -118,7 +112,12 @@ export function srsHandlers(content: Content, srs: Srs): NonNullable<ProjectCtx[
       card.fsrs = srs.review(card.id, lr.before, e.payload.newRating, lr.ts);
       lr.overridden = true;
       lr.rating = e.payload.newRating;
-      // The slip never happened: drop its lapse and put the weak state back.
+      // The slip never happened: drop its tone entries and its lapse, and put the weak state back.
+      for (const [key] of toneObservations(lr.tones)) {
+        const st = s.toneStats[key];
+        if (st) st.recent = st.recent.slice(0, -1);
+        t.add('toneStats', key);
+      }
       card.lapseTimes = card.lapseTimes?.filter((ts) => ts !== lr.ts);
       if (lr.weakBefore) s.weakItems[card.itemId] = { ...lr.weakBefore };
       else delete s.weakItems[card.itemId];

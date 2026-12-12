@@ -6,18 +6,19 @@ const hsk1 = JSON.parse(readFileSync(new URL('../public/content/v1/hsk1.json', i
 const words = new Map(hsk1.words.map((w: { id: string }) => [w.id, w]));
 const chars = new Map(hsk1.characters.map((c: { id: string }) => [c.id, c]));
 
-/** Backup files in the test folder: name → how many events of each type it holds. */
+/** Backup files in the test folder: name → how many events of each type it holds. Empty if read mid-write: poll it. */
 const readBackups = `(async () => {
   const dir = (await window.__hanzi.store.db.meta.get('backupDirHandle')).value;
   const out = {};
   for await (const [name, h] of dir.entries()) {
+    if (!name.endsWith('.json.gz')) continue; // the browser's temporary file
     const text = await new Response((await h.getFile()).stream().pipeThrough(new DecompressionStream('gzip'))).text();
     out[name] = {};
     for (const l of text.trim().split('\\n').map((x) => JSON.parse(x)))
       if (l.kind === 'event') out[name][l.type] = (out[name][l.type] ?? 0) + 1;
   }
   return out;
-})()`;
+})().catch(() => ({}))`;
 type Backups = Record<string, Record<string, number>>;
 
 test('onboarding → lesson 1 → a review session (ROADMAP M7)', async ({ page }) => {
@@ -45,7 +46,9 @@ test('onboarding → lesson 1 → a review session (ROADMAP M7)', async ({ page 
       await page.waitForTimeout(1500);
       await page.screenshot({ path: 'screenshots/lesson-intro.png' });
     }
-    await page.keyboard.press('Space');
+    await page.keyboard.down('Space');
+    for (let r = 0; r < 5; r++) await page.keyboard.down('Space'); // a held key moves on only once
+    await page.keyboard.up('Space');
   }
   for (const cid of lesson.newCharIds) {
     const ch = (chars.get(cid) as { char: string }).char;
@@ -103,7 +106,7 @@ test('onboarding → lesson 1 → a review session (ROADMAP M7)', async ({ page 
   await page.reload();
   await page.getByRole('button', { name: /Start: Reviews/ }).click();
   let reviewed = 0;
-  for (; reviewed < 40; reviewed++) {
+  for (; reviewed < 80; reviewed++) {
     if (await page.getByText(/All done for now|Short break/).isVisible()) break;
     if (await page.getByText('What does it mean?').isVisible()) {
       await page.getByRole('button', { name: /Show answer/ }).click();
@@ -118,6 +121,9 @@ test('onboarding → lesson 1 → a review session (ROADMAP M7)', async ({ page 
       await expect(page.getByText('Counted as known')).toBeVisible();
       await page.keyboard.press('Space');
       await expect(page.getByText('Counted as known')).toBeHidden();
+    } else if (await page.getByText('Which word do you hear?').isVisible()) {
+      await page.keyboard.press('1');
+      await page.getByRole('button', { name: /Continue/ }).click();
     } else {
       await page.waitForTimeout(200);
     }
@@ -131,9 +137,29 @@ test('onboarding → lesson 1 → a review session (ROADMAP M7)', async ({ page 
   const total = Object.values(state.dailyStats).reduce((a, d) => a + d.reviews, 0);
   expect(total).toBeGreaterThanOrEqual(lesson.wordIds.length * 2 + 5);
 
-  // Leaving the session backs up its reviews; a new study day gets its own file with the app still open.
-  await page.keyboard.press('Escape');
+  await expect(page.getByText(/All done for now|Short break/)).toBeVisible();
+  // The break screen already backs up the session's reviews; a new study day gets its own file with the app still open.
   await expect.poll(async () => Object.values((await page.evaluate(readBackups)) as Backups)[0]?.review).toBe(total);
   await page.clock.fastForward('24:00:00');
   await expect.poll(async () => Object.keys((await page.evaluate(readBackups)) as Backups).length).toBe(2);
+
+  // A missed card that comes straight back (nothing else is due) starts fresh.
+  await page.keyboard.press('Escape');
+  await page.evaluate(`(async () => {
+    const s = window.__hanzi.store;
+    const ids = Object.keys(s.state.cards);
+    const keep = ids.find((id) => id.startsWith('reading:'));
+    await s.append(...ids.filter((id) => id !== keep).map((cardId) => ({ type: 'card.suspend', payload: { cardId } })));
+  })()`);
+  await page.clock.fastForward(30 * 86_400_000);
+  await page.reload();
+  await page.getByRole('button', { name: /Start: Reviews/ }).click();
+  const field = page.getByLabel('Pinyin with tone numbers');
+  await field.pressSequentially('xx1');
+  await page.keyboard.press('Enter');
+  await expect(page.getByRole('button', { name: /I knew that/ })).toBeVisible();
+  await page.clock.fastForward('11:00');
+  await page.keyboard.press('Space');
+  await expect(field).toHaveValue('');
+  await expect(field).toBeFocused();
 });

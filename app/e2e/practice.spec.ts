@@ -46,6 +46,10 @@ test('weak-spots attempts are practice only: they never create review events (RO
   await page.keyboard.press('1');
   await page.keyboard.press('2');
   await expect(page.getByRole('alert')).toContainText('wasn’t saved');
+  // It doesn't cover Pause, follows the learner, and goes when dismissed.
+  await page.getByRole('button', { name: /Pause/ }).click();
+  await page.getByRole('button', { name: 'Dismiss' }).click();
+  await expect(page.getByRole('alert')).toBeHidden();
 });
 
 test('Practice screen lists tone drills, weak spots, sentences and free writing', async ({ page }) => {

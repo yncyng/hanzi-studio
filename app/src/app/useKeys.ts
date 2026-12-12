@@ -22,8 +22,8 @@ export function useKeys(map: Record<string, (e: KeyboardEvent) => void>) {
       if ((k === ' ' || k === 'Enter') && (e.target as HTMLElement | null)?.tagName === 'BUTTON') return;
       const fn = ref.current[k];
       if (fn) {
-        e.preventDefault();
-        fn(e);
+        e.preventDefault(); // also for repeats, or a held Space would scroll the page
+        if (!e.repeat) fn(e);
       }
     };
     window.addEventListener('keydown', onKey);

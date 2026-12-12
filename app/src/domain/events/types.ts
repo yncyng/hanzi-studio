@@ -129,6 +129,8 @@ export type LastReview = {
   inRetention?: boolean;
   /** The item's weak state before the review (absent = not weak), restored by an override. */
   weakBefore?: WeakItem;
+  /** The review's tone observations, taken back by an override. */
+  tones?: [number, number][];
   eventId: string;
   before: FsrsCardState;
   rating: Rating;

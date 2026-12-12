@@ -116,6 +116,9 @@ export async function runDailyBackup(
   let perm = await dir.queryPermission({ mode: 'readwrite' });
   if (perm !== 'granted' && opts.gesture) perm = await dir.requestPermission({ mode: 'readwrite' });
   if (perm !== 'granted') return 'needs-permission';
+  // Fails here if the folder is gone, before the costly export. The file is only created once its data is ready,
+  // so closing the app mid-export can't leave an empty backup.
+  await dir.entries()[Symbol.asyncIterator]().next();
   const blob = await exportBackup(store);
   const file = await dir.getFileHandle(backupName(today), { create: true });
   const w = await file.createWritable();

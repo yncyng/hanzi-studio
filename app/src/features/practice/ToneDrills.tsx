@@ -1,6 +1,5 @@
 /** Tone exercises (SPEC §9.3): EX-TONE-SINGLE and EX-TONE-PAIR. Practice attempts only; they feed ToneStat. */
-import { useEffect, useMemo, useState } from 'react';
-import { useApp } from '../../app/AppData';
+import { useEffect, useState } from 'react';
 import { useKeys } from '../../app/useKeys';
 import { playClip, speak } from '../../audio/player';
 import { wordAudio } from '../../audio/sources';
@@ -131,16 +130,13 @@ export function TonePair({ word, onResult }: { word: Word; onResult: (r: ToneRes
 }
 
 /** Syllables from the learner's words that have a recording (falls back to all recorded syllables). */
-export function useDrillSyllables(learnedWordIds: string[]): Syllable[] {
-  const { content } = useApp();
-  return useMemo(() => {
-    const have = new Map(content.syllables.map((s) => [s.pinyin, s]));
-    const out = new Map<string, Syllable>();
-    for (const id of learnedWordIds)
-      for (const p of content.words.get(id)?.pinyin.split(' ') ?? []) {
-        const s = have.get(p);
-        if (s) out.set(p, s);
-      }
-    return out.size >= 8 ? [...out.values()] : content.syllables.filter((s) => s.tone <= 4);
-  }, [content, learnedWordIds]);
+export function drillSyllables(all: Syllable[], learned: Word[]): Syllable[] {
+  const have = new Map(all.map((s) => [s.pinyin, s]));
+  const out = new Map<string, Syllable>();
+  for (const w of learned)
+    for (const p of w.pinyin.split(' ')) {
+      const s = have.get(p);
+      if (s) out.set(p, s);
+    }
+  return out.size >= 8 ? [...out.values()] : all.filter((s) => s.tone <= 4);
 }

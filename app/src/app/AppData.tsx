@@ -16,6 +16,7 @@ import { HanziDb } from '../data/db';
 import { EventStore } from '../data/events';
 import { buildCtx } from '../data/ctx';
 import { Banner } from '../design/components/Banner';
+import { Button } from '../design/components/Button';
 import { useActivityTracker } from './activity';
 
 export const APP_ORIGIN = 'http://localhost:5317';
@@ -109,9 +110,13 @@ function SaveErrorBanner() {
   useProjection();
   if (!store.saveError) return null;
   return (
-    <div className="fixed inset-x-0 top-0 z-50 p-4">
+    // Clear of the Pause button (top right) and the feedback bar (bottom edge).
+    <div className="fixed bottom-24 left-4 z-50 max-w-sm">
       <Banner kind="error" title="Your last answer wasn’t saved">
-        Check that the disk has free space, then reload the app and repeat it. ({store.saveError})
+        <p>Free some space, then open the lesson or card again. ({store.saveError})</p>
+        <Button variant="secondary" className="mt-3" onClick={() => store.dismissSaveError()}>
+          Dismiss
+        </Button>
       </Banner>
     </div>
   );

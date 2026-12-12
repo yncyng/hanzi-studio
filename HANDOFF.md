@@ -8,16 +8,10 @@ Written 2026-12-12 at the end of an overnight autonomous run. `SPEC.md` and `ROA
 
 ## 0. Branches and merging (read first)
 
-No `gh` CLI was available, so **no PRs were opened**. Each milestone is a branch pushed to `origin`, and **each branch is stacked on the previous one**:
+**Everything (M0–M13 and the review fixes) is merged to `main`** through [PR #1](https://github.com/yncyng/hanzi-studio/pull/1). Start new work on a branch from `main`; the old milestone branches are history.
 
-```
-main (M0) ← m1-design-system ← m2-content-pipeline ← m3-hsk1-curriculum ← m4-storage-events
-  ← m5-srs-engine ← m7-m8-lessons-writing ← m6-m9-audio-sentences (also M10, M11, M12, M6 audio) ← m13-taiwan-layer
-```
-
-- CI (`.github/workflows/ci.yml`) runs only on `push` to `main` and on `pull_request`. **The branches have not run CI**: open a PR per branch, in order, to get CI runs. Merging `m13-taiwan-layer` alone brings in everything.
-- M0 is on `main`, and its CI run was green.
-- Everything CI runs was run locally and passes on the tip (`m13-taiwan-layer`, re-run after the second review-fix commit): typecheck, lint, 128 Vitest tests, build, 14 Playwright e2e tests, ruff, 31 pytest tests, and `pipeline all` reproducing the committed content byte for byte.
+- CI (`.github/workflows/ci.yml`) runs on `push` to `main` and on `pull_request`. It passed on PR #1, including the check that the pipeline output is identical on Linux.
+- Everything CI runs was run locally and passes (re-run after the third round of review fixes): typecheck, lint, 128 Vitest tests, build, 14 Playwright e2e tests, ruff, 31 pytest tests, and `pipeline all` reproducing the committed content byte for byte.
 
 ## 1. Completed work
 
@@ -126,7 +120,7 @@ main (M0) ← m1-design-system ← m2-content-pipeline ← m3-hsk1-curriculum �
 - **Manual checks are still yours:** R5 (Edge remembers the backup folder after restarts), R6 (Intuos reports `pointerType: 'pen'`), and an Audio QA listening pass for Kokoro (R3). Kokoro is the voice for all sentences and every multi-reading word.
 - Synthetic e2e strokes use mouse events. A real pen was never tested.
 - Paused lessons and sessions keep their place only until the tab closes or reloads (in memory). A lesson paused during its sentence step restarts that step.
-- If a save fails, a red banner stays up until the app is reloaded. The lost answer has to be repeated.
+- If a save fails, a red banner stays up until dismissed. Reopening the lesson or card repeats the lost answer; reloading instead loses a paused lesson's place.
 - The onboarding audio step is text only; packs are downloaded in Settings → Audio.
 - The font CSS path is pinned to `/content/v1/` in `index.html` (a `shortcut:` comment marks it); move it to the loader when the content version bumps.
 - Today's "Weak spots" and "Sentences" done-thresholds (10 and 8 attempts) are my choice; the spec gives none.
@@ -137,9 +131,9 @@ main (M0) ← m1-design-system ← m2-content-pipeline ← m3-hsk1-curriculum �
 **Code review (2026-12-12):** findings 1–13 and 15 are fixed.
 - Fixed behaviour worth knowing:
   - Saves run one at a time; failures show in a red banner above every screen.
-  - Backups also run at lesson or session end and when the study day changes.
+  - Backups also run at lesson or session end, on the short-break screen, and when the study day changes.
   - Esc in a lesson keeps the place.
-  - "I knew that" also undoes the weak-word mark.
+  - "I knew that" also undoes the weak-word mark and the tone mistakes.
   - "New words per day" pauses new lessons on Today. Words marked as known don't count, and Path still lets the learner run ahead.
   - The audio stage stops on any download error except 404, before it replaces the clips.
 - **Still open, for M16 (finding 14):** `EventStore` copies the whole state on every save (≈ 35 ms with 4,092 cards; the §19 budget is 50 ms per card change), and a rebuild of 100k events would take ≈ 18 s against a 5 s budget.
@@ -200,19 +194,19 @@ main (M0) ← m1-design-system ← m2-content-pipeline ← m3-hsk1-curriculum �
 - HSK 2 entries in `tw_variants.yaml`.
 - Then run `pipeline all`, `tts`, `audio` and `emit`.
 - Path should unlock HSK 2 once HSK 1 is complete. It already shows lessons by stage in global order. Check the 'available' logic across the stage boundary.
-- Also: add `word-reading`/`word-listen` to SPEC §6.3, and open the PRs for the stacked branches.
+- Also: add `word-reading`/`word-listen` to SPEC §6.3, and open a PR into `main`.
 
 After that: M16 (restore drill, performance budgets, axe checks, the Settings → Licences page rendering `LICENSES.md`, an offline-install test, the README, an FSRS export for the v2 optimiser), and optionally M15 (zhuyin).
 
 ### Ready-to-paste prompt for the next session
 ```
 Read HANDOFF.md, SPEC.md and ROADMAP.md in D:\Hanzi Studio\hanzi-studio. Work on branch
-m14-hsk2-content stacked on m13-taiwan-layer. Execute ROADMAP M14: author
+m14-hsk2-content, created from an up-to-date main. Execute ROADMAP M14: author
 content/authored/lessons/hsk2.yaml (~94 lessons, all 754 HSK 2 words, component-first rule),
 grammar/hsk2.yaml (from the 82 official level-2 rows), sentences/hsk2/*.yaml (>= 5 per lesson,
 every new word in >= 2 sentences within 4 lessons, only known words), and HSK 2 tw_variants. Make
 `uv run pipeline all` pass, then generate audio (tts → audio → emit), check Path unlocks HSK 2 after
 HSK 1, add an e2e for that, update SPEC §6.3 with the word-reading/word-listen practice kinds,
-run all checks (typecheck, lint, vitest, playwright, ruff, pytest, pipeline determinism), commit
-and push. Keep HANDOFF.md current.
+run all checks (typecheck, lint, vitest, playwright, ruff, pytest, pipeline determinism), commit,
+push and open a PR. Keep HANDOFF.md current.
 ```
