@@ -36,24 +36,26 @@ export function SessionFrame({
   useKeys({ Escape: onPause });
   return (
     <div className="flex min-h-screen min-w-[1280px] flex-col bg-paper-50">
-      <div
-        className="h-1 bg-paper-200"
-        role="progressbar"
-        aria-valuenow={Math.round(progress * 100)}
-        aria-valuemin={0}
-        aria-valuemax={100}
-        aria-label={`${title} progress`}
-      >
+      <header>
         <div
-          className="h-full bg-gold-500 transition-[width] duration-200"
-          style={{ width: `${Math.round(progress * 100)}%` }}
-        />
-      </div>
-      <header className="flex items-center justify-between px-10 py-4">
-        <span className="label-caps">{title}</span>
-        <Button variant="ghost" onClick={onPause} keyHint="Esc">
-          Pause
-        </Button>
+          className="h-1 bg-paper-200"
+          role="progressbar"
+          aria-valuenow={Math.round(progress * 100)}
+          aria-valuemin={0}
+          aria-valuemax={100}
+          aria-label={`${title} progress`}
+        >
+          <div
+            className="h-full bg-gold-500 transition-[width] duration-200"
+            style={{ width: `${Math.round(progress * 100)}%` }}
+          />
+        </div>
+        <div className="flex items-center justify-between px-10 py-4">
+          <h1 className="label-caps">{title}</h1>
+          <Button variant="ghost" onClick={onPause} keyHint="Esc">
+            Pause
+          </Button>
+        </div>
       </header>
       <main className="flex flex-1 items-start justify-center px-10 pb-40 pt-6">{children}</main>
     </div>

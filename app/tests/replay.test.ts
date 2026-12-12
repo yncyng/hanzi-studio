@@ -41,6 +41,13 @@ const draft: fc.Arbitrary<EventDraft> = fc.oneof(
   }),
 );
 
+/** The store shares row contents between states, so a handler that changes one in place must throw here. */
+function deepFreeze(o: unknown) {
+  if (typeof o !== 'object' || o === null || Object.isFrozen(o)) return;
+  Object.freeze(o);
+  Object.values(o).forEach(deepFreeze);
+}
+
 let n = 0;
 async function freshStore(clock: { t: number }) {
   const db = new HanziDb(`test-${n++}`);
@@ -80,6 +87,7 @@ describe('replay determinism (SPEC §6.3, §19)', () => {
           const store = await freshStore(clock);
           for (const [d, dt] of steps) {
             clock.t += dt;
+            deepFreeze(store.state);
             await store.append(d);
           }
           const incState = structuredClone(store.state);
@@ -182,7 +190,11 @@ describe('with SRS handlers', () => {
           await store.load();
           for (const [d, dt] of steps) {
             clock.t += dt;
-            await store.append(d);
+            deepFreeze(store.state);
+            const [e] = await store.append(d);
+            // Half the failed reviews are overridden ("I knew that").
+            if (e?.type === 'review' && e.payload.rating === 1 && clock.t % 2)
+              await store.append({ type: 'review.override', payload: { reviewEventId: e.id, newRating: 3 } });
           }
           const inc = structuredClone(store.state);
           await store.rebuild();

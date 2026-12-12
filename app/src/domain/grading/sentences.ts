@@ -22,6 +22,17 @@ export function bankTiles(s: SentenceLike, known: W[], rand: () => number, extra
   return shuffle([...s.tokens, ...pool.slice(0, extra)], rand);
 }
 
+/** What a tile shows in Taiwan mode: the form used in this sentence, or the word's own for a distractor. */
+export function tradTile(
+  tile: string,
+  s: SentenceLike & { tokensTrad?: string[] },
+  known: { simp: string; trad: string }[],
+) {
+  const i = s.tokens.indexOf(tile);
+  if (i >= 0) return s.tokensTrad?.[i] ?? tile;
+  return known.find((w) => w.simp === tile)?.trad ?? tile;
+}
+
 /** Correct if the placed tiles equal the sentence order or any accepted alternative. */
 export function orderCorrect(placed: string[], s: SentenceLike): boolean {
   const eq = (a: string[]) => a.length === placed.length && a.every((t, i) => t === placed[i]);

@@ -15,6 +15,7 @@ export function TileBank({
   return (
     <div className="flex flex-col gap-6">
       <div
+        role="group"
         aria-label="Your answer"
         className="flex min-h-20 flex-wrap items-center gap-2 border-b border-gold-500 pb-3"
       >

@@ -51,6 +51,8 @@ export type Sentence = {
   pinyin: string;
   en: string;
   tokens: string[];
+  /** The tiles in traditional, where any differs (Taiwan mode, §12.1). */
+  tokensTrad?: string[];
   acceptedOrders?: string[][];
   wordIds: string[];
   minLessonIndex: number;

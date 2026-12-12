@@ -50,9 +50,16 @@ export function WordReveal({
         </div>
       )}
       {word.twVariant && (
-        <div className="rounded-sm border border-gold-500 px-3 py-1 text-sm text-ink-700">
+        // In Taiwan mode the Taiwan term comes first (§12.1).
+        <div
+          className={`rounded-sm border border-gold-500 px-3 py-1 text-ink-700 ${region === 'taiwan' ? 'order-first text-xl' : 'text-sm'}`}
+        >
           TW: <span className="font-hanzi-tc">{word.twVariant.trad}</span>{' '}
-          <Pinyin numbered={word.twVariant.pinyin} toneColors={toneColors} className="text-sm" />
+          <Pinyin
+            numbered={word.twVariant.pinyin}
+            toneColors={toneColors}
+            className={region === 'taiwan' ? 'text-xl' : 'text-sm'}
+          />
           {word.twVariant.note && <span> — {word.twVariant.note}</span>}
         </div>
       )}

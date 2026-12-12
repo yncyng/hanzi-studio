@@ -136,7 +136,7 @@ function CardTable({ cards }: { cards: CardRow[] }) {
           <th>Stability</th>
           <th>Difficulty</th>
           <th>Reps / lapses</th>
-          <th />
+          <td />
         </tr>
       </thead>
       <tbody>
@@ -237,7 +237,19 @@ export function LibraryDetail() {
       </PageHeader>
       <div className="grid grid-cols-[auto_1fr] gap-12">
         <div className="flex flex-col items-center gap-4">
-          <HanziDisplay simp={w.simp} trad={w.trad} region={region} size="hero" />
+          {region === 'taiwan' && w.twVariant && (
+            <div className="flex flex-col items-center gap-2 border-b border-paper-200 pb-4">
+              <HanziDisplay simp={w.twVariant.simp} trad={w.twVariant.trad} region={region} size="hero" />
+              <Pinyin numbered={w.twVariant.pinyin} toneColors={toneColors} className="text-2xl" />
+              <span className="label-caps mt-2">Mainland term</span>
+            </div>
+          )}
+          <HanziDisplay
+            simp={w.simp}
+            trad={w.trad}
+            region={region}
+            size={region === 'taiwan' && w.twVariant ? 'card' : 'hero'}
+          />
           <div className="flex items-center gap-3">
             <Pinyin numbered={w.pinyin} zhuyin={w.zhuyin} display={pron} toneColors={toneColors} className="text-2xl" />
             <AudioButton src={wordAudio(w, region)} text={w.simp} />

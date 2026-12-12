@@ -15,6 +15,17 @@ import { type HanziDb, PROJECTION_KEYS } from './db';
 
 type Listener = () => void;
 
+/**
+ * A new state whose rows can be changed without touching the old one, so a failed save changes nothing. Values
+ * inside a row are shared: handlers replace them, never change them in place (replay.test.ts freezes them to check).
+ */
+function copyRows(s: ProjectionState): ProjectionState {
+  const next = emptyState();
+  for (const table of PROJECTION_TABLES)
+    for (const [k, row] of Object.entries(s[table])) (next[table] as Record<string, object>)[k] = { ...row };
+  return next;
+}
+
 export class EventStore {
   state: ProjectionState = emptyState();
   version = 0; // bumps on every change, for React subscriptions
@@ -81,8 +92,7 @@ export class EventStore {
 
   private async write(drafts: EventDraft[]): Promise<AppEvent[]> {
     const events = drafts.map((d) => this.makeEvent(d));
-    // shortcut: copies the whole state on every save (≈35 ms at 4,092 cards, budget 50 ms), copy only touched rows in M16.
-    const next = structuredClone(this.state);
+    const next = copyRows(this.state);
     const touched = new Touched();
     for (const e of events) applyEvent(next, e, this.ctx, touched);
     await this.db.transaction('rw', [this.db.events, ...PROJECTION_TABLES.map((t) => this.db.table(t))], async () => {

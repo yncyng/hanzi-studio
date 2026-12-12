@@ -69,8 +69,9 @@ function openDay(s: ProjectionState, e: AppEvent, t: Touched) {
 function closeEvent(s: ProjectionState, e: AppEvent, t: Touched) {
   const day = eventDay(e);
   const d = s.dailyStats[day]!;
-  if (e.type === 'review' && d.pendingDue?.includes(e.payload.cardId)) {
-    d.pendingDue = d.pendingDue.filter((id) => id !== e.payload.cardId);
+  const pending = e.type === 'review' ? (d.pendingDue?.indexOf(e.payload.cardId) ?? -1) : -1;
+  if (pending >= 0) {
+    d.pendingDue = d.pendingDue!.toSpliced(pending, 1);
     if (d.pendingDue.length === 0) d.dueCleared = true;
   }
   if (e.type === 'practice.attempt')

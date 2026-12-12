@@ -2,6 +2,7 @@ import { lazy, Suspense } from 'react';
 import { createBrowserRouter, RouterProvider } from 'react-router';
 import { Layout } from './Layout';
 import { AppDataProvider } from './AppData';
+import { Licences } from '../features/settings/Licences';
 import { Settings } from '../features/settings/Settings';
 import { Today } from '../features/today/Today';
 import { Session } from '../features/session/Session';
@@ -44,6 +45,7 @@ const routes = [
       { path: '/library/:id', element: <LibraryDetail /> },
       { path: '/stats', element: <Stats /> },
       { path: '/settings', element: <Settings /> },
+      { path: '/licences', element: <Licences /> },
       ...(isDev()
         ? [
             {

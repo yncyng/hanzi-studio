@@ -395,7 +395,7 @@ Every exercise is a React component with the same shape: `{ item, onResult(resul
    - stroke animation for each new character
    - one example sentence
    - **record and compare** (EX-RECORD)
-2. **Trace (EX-TRACE)** each new character, with its outline shown. The result is recorded as a `practice.attempt`.
+2. **Trace (EX-TRACE)** each new character, with its outline shown. A card beside the pad shows the character's pinyin, meaning and parts, and the word that first teaches it; that word plays when the character opens, and again on `R`. The result is recorded as a `practice.attempt`.
 3. **Grammar card**, if the lesson has a grammar point: the pattern, the explanation and 2 examples.
 4. **Quick check:** each new word gets one `meaning` pass and one `reading` pass as learning steps. These become the cards' first reviews.
 5. **3–5 sentence exercises** using this lesson's words.
@@ -439,7 +439,7 @@ Every exercise is a React component with the same shape: `{ item, onResult(resul
   - Coverage is verified: all 899 simplified HSK 1–3 characters are present.
   - Every standard Taiwan traditional form is also present. The only missing forms are rare variants, such as 爲 and 説, which are not used.
 - **Stroke order** follows the mainland (PRC) standard that the data encodes. Where Taiwan's Ministry of Education order differs, `strokeOrderNote` says so. Grading always follows the data.
-- **Writing area:** 640 × 640 px CSS on a faint 米字格 (rice-grid) guide, centred, with nothing else clickable nearby.
+- **Writing area:** 640 × 640 px CSS on a faint 米字格 (rice-grid) guide, with nothing else clickable within 40 px. When tracing, the character card sits to its right.
 - **Pen handling:**
   - `touch-action: none` on the writing area; `contextmenu` is prevented there, which blocks the Windows Ink press-and-hold right-click.
   - Strokes begin only on `pointerdown` with a button pressed. Hover `pointermove` is ignored.

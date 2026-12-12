@@ -16,7 +16,7 @@ export function Heatmap({
     <table aria-label={label} className="border-separate border-spacing-[3px] text-xs text-ink-700">
       <thead>
         <tr>
-          <th />
+          <td />
           {cols.map((c) => (
             <th key={c} className="font-normal">
               {c}

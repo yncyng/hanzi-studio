@@ -1,9 +1,11 @@
 """Stage 10: write app/public/content/v{N}/ and the coverage report (SPEC §15.1.10)."""
 
 import shutil
+import tarfile
 
 from . import jsonio, registry
 from .audio import AUDIO_INDEX
+from .fetch import cache_path
 from .paths import APP_PUBLIC, BUILD, CONTENT_VERSION, GENERATED_AT, LOCK, REPORTS, STAGES_IN_V1
 from .pinyin import to_zhuyin
 from .plan import load_grammar
@@ -115,6 +117,8 @@ def run() -> None:
                 counts[f"hsk{stage}.{k}"] = len(v)
     for ch, data in strokes.items():
         jsonio.dump(out / stroke_file(ch), data, compact=True)
+    with tarfile.open(cache_path("hanzi-writer-data"), "r:gz") as t:  # the Arphic PL must ship with the data
+        (out / "strokes" / "ARPHICPL.TXT").write_bytes(t.extractfile("package/ARPHICPL.TXT").read())
     lock = jsonio.load(LOCK)
     manifest = {
         "version": CONTENT_VERSION,

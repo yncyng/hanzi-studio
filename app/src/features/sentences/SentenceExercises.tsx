@@ -16,7 +16,7 @@ import { TileBank } from '../../design/components/TileBank';
 import { Pinyin } from '../../design/components/Pinyin';
 import type { Lesson, Sentence, Word } from '../../domain/content/types';
 import type { PracticeKind } from '../../domain/events/types';
-import { bankTiles, fillQuestion, orderCorrect, shuffle } from '../../domain/grading/sentences';
+import { bankTiles, fillQuestion, orderCorrect, shuffle, tradTile } from '../../domain/grading/sentences';
 
 export type SentenceKind = 'bank' | 'fill' | 'trans';
 type Result = { correct: boolean; wordIds: string[]; detail: string };
@@ -55,6 +55,7 @@ export function BankExercise({ s, onResult }: { s: Sentence; onResult: (r: Resul
   const lessonIndex = content.lessonById.get(s.lessonId)!.index;
   const taught = useTaught(lessonIndex);
   const tiles = useMemo(() => bankTiles(s, taught, Math.random), [s, taught]);
+  const label = (t: string) => (region === 'taiwan' ? tradTile(t, s, taught) : t);
   const [placed, setPlaced] = useState<number[]>([]);
   const [done, setDone] = useState<boolean | null>(null);
   const pyOf = (t: string) => [...content.words.values()].find((w) => w.simp === t)?.pinyin ?? '';
@@ -66,7 +67,11 @@ export function BankExercise({ s, onResult }: { s: Sentence; onResult: (r: Resul
     );
     setDone(ok);
     playSentence(s, region);
-    onResult({ correct: ok, wordIds: s.wordIds, detail: ok ? 'Correct' : `Not quite — ${s.simp}` });
+    onResult({
+      correct: ok,
+      wordIds: s.wordIds,
+      detail: ok ? 'Correct' : `Not quite — ${region === 'taiwan' ? s.trad : s.simp}`,
+    });
   };
   const place = (i: number) => done === null && i < tiles.length && !placed.includes(i) && setPlaced((p) => [...p, i]);
   // Keys: the tile number, or a tile's pinyin initial (first unplaced match); Backspace undoes; Enter checks.
@@ -86,7 +91,7 @@ export function BankExercise({ s, onResult }: { s: Sentence; onResult: (r: Resul
       <div className="text-2xl text-ink-900">{s.en}</div>
       <div className="w-[760px]">
         <TileBank
-          tiles={tiles}
+          tiles={tiles.map(label)}
           placed={placed}
           onPlace={place}
           onRemoveLast={() => done === null && setPlaced((p) => p.slice(0, -1))}
@@ -124,24 +129,29 @@ export function FillExercise({
     });
     return fillQuestion(s, content.words, recent, Math.random, prefer);
   });
+  const label = (t: string) => (region === 'taiwan' ? tradTile(t, s, taught) : t);
   const [picked, setPicked] = useState<number | null>(null);
   const pick = (i: number) => {
     if (!q || picked !== null || i >= q.options.length) return;
     setPicked(i);
     const ok = q.options[i]!.id === q.answer.id;
     playSentence(s, region);
-    onResult({ correct: ok, wordIds: ok ? [] : [q.answer.id], detail: ok ? 'Correct' : `It was ${q.answer.simp}` });
+    onResult({
+      correct: ok,
+      wordIds: ok ? [] : [q.answer.id],
+      detail: ok ? 'Correct' : `It was ${label(q.answer.simp)}`,
+    });
   };
   useKeys(Object.fromEntries([...'1234'].map((k, i) => [k, () => pick(i)])));
   if (!q) return <BankExercise s={s} onResult={onResult} />;
-  const shown = s.tokens.map((t, i) => (i === q.blank ? (picked === null ? '＿＿' : q.answer.simp) : t)).join('');
+  const shown = s.tokens.map((t, i) => (i === q.blank ? (picked === null ? '＿＿' : label(t)) : label(t))).join('');
   const states: ChoiceState[] = q.options.map((o, i) =>
     picked === null ? 'idle' : o.id === q.answer.id ? 'correct' : i === picked ? 'wrong' : 'dim',
   );
   return (
     <div className="flex flex-col items-center gap-8">
       <div className="label-caps">Fill the blank</div>
-      <div lang="zh-CN" className="font-hanzi text-3xl text-ink-900">
+      <div lang={region === 'taiwan' ? 'zh-TW' : 'zh-CN'} className="font-hanzi text-3xl text-ink-900">
         {shown}
       </div>
       <div className="text-ink-700">{s.en}</div>
@@ -149,8 +159,8 @@ export function FillExercise({
         <ChoiceGrid
           columns={4}
           options={q.options.map((o) => (
-            <span key={o.id} lang="zh-CN" className="font-hanzi text-3xl">
-              {o.simp}
+            <span key={o.id} lang={region === 'taiwan' ? 'zh-TW' : 'zh-CN'} className="font-hanzi text-3xl">
+              {label(o.simp)}
             </span>
           ))}
           states={states}
