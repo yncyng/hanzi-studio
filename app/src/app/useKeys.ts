@@ -19,8 +19,10 @@ export function useKeys(map: Record<string, (e: KeyboardEvent) => void>) {
       const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
       // Esc still pauses from a text field, unless it is cancelling a Chinese-keyboard (IME) entry.
       if (isTyping(e) && (k !== 'Escape' || e.isComposing)) return;
-      // A focused button already activates on Space/Enter; handling it here too would act twice.
-      if ((k === ' ' || k === 'Enter') && (e.target as HTMLElement | null)?.tagName === 'BUTTON') return;
+      // A focused button already activates on Space/Enter; handling it here too would act twice. A disabled one
+      // (a tile just placed with the mouse keeps the focus) does nothing, so the key is ours.
+      const t = e.target as HTMLButtonElement | null;
+      if ((k === ' ' || k === 'Enter') && t?.tagName === 'BUTTON' && !t.disabled) return;
       const fn = ref.current[k];
       if (fn) {
         e.preventDefault(); // also for repeats, or a held Space would scroll the page

@@ -4,6 +4,7 @@
  * (events.append) and rebuildProjections() both use it, so they cannot drift apart.
  */
 import { recordTone, singleKey } from '../remediation/weak';
+import { SYMBOL_WINDOW, symbolKey } from '../zhuyin/zhuyin';
 import { studyDay, studyDayEnd } from '../studyDay';
 import type { AppEvent, DailyStat, ProjectionState, ProjectionTable } from './types';
 
@@ -141,6 +142,7 @@ export function applyBase(s: ProjectionState, e: AppEvent, t: Touched) {
         recordTone(s, singleKey(Number(single[1])), single[1] === single[2], touch, TONE_WINDOW);
         recordTone(s, key!, true, touch, TONE_WINDOW);
       } else if (key) recordTone(s, key, e.payload.correct, touch, TONE_WINDOW);
+      for (const [g, ok] of e.payload.symbols ?? []) recordTone(s, symbolKey(g), ok, touch, SYMBOL_WINDOW);
       break;
     }
     default:

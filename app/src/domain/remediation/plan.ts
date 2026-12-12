@@ -8,7 +8,10 @@ export type DrillItem =
   | { kind: 'single'; syl: Syl }
   | { kind: 'pair'; word: W }
   | { kind: 'word-reading'; word: W }
-  | { kind: 'word-listen'; word: W };
+  | { kind: 'word-listen'; word: W }
+  | { kind: 'zhuyin-symbol'; glyph: string }
+  | { kind: 'zhuyin-spell'; syl: Syl }
+  | { kind: 'zhuyin-type'; word: W };
 
 const pairOf = (w: W) => {
   const t = w.pinyin.split(' ').map((p) => parseSyllable(p).tone);

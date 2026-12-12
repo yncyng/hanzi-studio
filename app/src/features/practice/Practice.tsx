@@ -1,5 +1,5 @@
 /**
- * Practice (SPEC §18.5): free writing, tone drills, weak spots, sentence practice, zhuyin (later).
+ * Practice (SPEC §18.5): free writing, tone drills, weak spots, sentence practice, zhuyin.
  * Everything here is a practice attempt; nothing creates or changes an FSRS review.
  */
 import { useMemo, useState, type ReactNode } from 'react';
@@ -9,15 +9,17 @@ import { useApp, useProjection } from '../../app/AppData';
 import { useKeys } from '../../app/useKeys';
 import { Button } from '../../design/components/Button';
 import { FeedbackBar } from '../../design/components/FeedbackBar';
-import type { Character, Word } from '../../domain/content/types';
-import type { EventDraft, PracticeKind } from '../../domain/events/types';
+import type { Character, Syllable, Word } from '../../domain/content/types';
+import type { EventDraft, PayloadByType, PracticeKind } from '../../domain/events/types';
 import { type DrillItem, planToneDrills, planWeakWords } from '../../domain/remediation/plan';
 import { isWeakItem, weakTones } from '../../domain/remediation/weak';
 import { ListenExercise, ReadingExercise, type Answer } from '../exercises/CardExercises';
 import { SessionFrame } from '../session/Session';
 import { TraceExercise } from '../writing/WriteExercises';
 import { WritingPad } from '../writing/WritingPad';
+import { isMastered, itemsWith, SYMBOLS, TONE_MARKS, weakestSymbols } from '../../domain/zhuyin/zhuyin';
 import { TonePair, ToneSingle, drillSyllables, type ToneResult } from './ToneDrills';
+import { ZhuyinSpell, ZhuyinSymbol, ZhuyinType, type ZhuyinResult } from './ZhuyinDrills';
 import { Section } from '../settings/Settings';
 
 /** Learned words: those with a meaning card. */
@@ -34,6 +36,8 @@ function useLearned(): Word[] {
     [content],
   );
 }
+
+type PracticePayload = PayloadByType['practice.attempt'];
 
 /** Runs drill items; each answer becomes one practice.attempt. */
 export function DrillRunner({ title, items, onDone }: { title: string; items: DrillItem[]; onDone: () => void }) {
@@ -58,7 +62,7 @@ export function DrillRunner({ title, items, onDone }: { title: string; items: Dr
     kind: PracticeKind,
     itemId: string,
     correct: boolean,
-    extra: { toneKey?: string; errorTags?: string[]; responseMs?: number; wordIds?: string[] } = {},
+    extra: Partial<Pick<PracticePayload, 'toneKey' | 'errorTags' | 'responseMs' | 'wordIds' | 'symbols'>> = {},
   ): EventDraft => ({
     type: 'practice.attempt',
     payload: {
@@ -69,6 +73,7 @@ export function DrillRunner({ title, items, onDone }: { title: string; items: Dr
       responseMs: extra.responseMs ?? 0,
       toneKey: extra.toneKey,
       wordIds: extra.wordIds,
+      symbols: extra.symbols,
     },
   });
   const onTone = (kind: 'tone-single' | 'tone-pair') => (r: ToneResult) =>
@@ -81,6 +86,9 @@ export function DrillRunner({ title, items, onDone }: { title: string; items: Dr
     setAns(a);
     record(attempt(kind, w.id, a.correct, { errorTags: a.errorTags, responseMs: a.responseMs }), a.correct, a.title);
   };
+
+  const onZhuyin = (kind: PracticeKind) => (r: ZhuyinResult) =>
+    record(attempt(kind, r.itemId, r.correct, { symbols: r.symbols }), r.correct, r.correct ? 'Correct' : 'Not quite');
 
   let body: ReactNode = null;
   if (item?.kind === 'single') body = <ToneSingle key={i} syl={item.syl as never} onResult={onTone('tone-single')} />;
@@ -104,6 +112,12 @@ export function DrillRunner({ title, items, onDone }: { title: string; items: Dr
         answered={ans}
       />
     );
+  else if (item?.kind === 'zhuyin-symbol')
+    body = <ZhuyinSymbol key={i} glyph={item.glyph} onResult={onZhuyin('zhuyin-symbol')} />;
+  else if (item?.kind === 'zhuyin-spell')
+    body = <ZhuyinSpell key={i} syl={item.syl as Syllable} onResult={onZhuyin('zhuyin-spell')} />;
+  else if (item?.kind === 'zhuyin-type')
+    body = <ZhuyinType key={i} word={item.word as Word} onResult={onZhuyin('zhuyin-type')} />;
 
   return (
     <SessionFrame title={title} progress={i / Math.max(1, items.length)} onPause={onDone}>
@@ -149,6 +163,28 @@ export function ToneDrillPage() {
         : all;
   });
   return <DrillRunner title="Tone drills" items={items} onDone={() => nav('/practice')} />;
+}
+
+/** /practice/zhuyin/:mode — symbol, spell or type (§12.4), aimed at the symbols with the fewest right answers. */
+export function ZhuyinDrillPage() {
+  const { mode } = useParams();
+  const nav = useNavigate();
+  const { content } = useApp();
+  const s = useProjection();
+  const learned = useLearned();
+  const [items] = useState((): DrillItem[] => {
+    const targets = weakestSymbols(s.toneStats, [...SYMBOLS, ...TONE_MARKS], 12, Math.random);
+    if (mode === 'symbol') return targets.map((glyph) => ({ kind: 'zhuyin-symbol', glyph }));
+    if (mode === 'spell')
+      return itemsWith(targets, drillSyllables(content.syllables, learned), Math.random).map((syl) => ({
+        kind: 'zhuyin-spell',
+        syl,
+      }));
+    // 儿化 endings are not typed as a syllable of their own.
+    const words = learned.filter((w) => !w.pinyin.includes(' r5'));
+    return itemsWith(targets, words, Math.random).map((word) => ({ kind: 'zhuyin-type', word }));
+  });
+  return <DrillRunner title="Zhuyin & 大千" items={items} onDone={() => nav('/practice')} />;
 }
 
 /** /practice/weak — the Weak spots block (§13.3). */
@@ -233,6 +269,52 @@ function Card({ title, sub, children }: { title: string; sub: string; children: 
   );
 }
 
+/** The optional zhuyin module: unlocked once HSK 1 is done, complete when all 37 symbols are mastered (§12.4). */
+function ZhuyinCard() {
+  const nav = useNavigate();
+  const { content } = useApp();
+  const s = useProjection();
+  const unlocked = content.lessons.every((l) => l.stage !== 1 || s.lessonProgress[l.id]?.completedAt);
+  if (!unlocked)
+    return (
+      <Card title="Zhuyin & 大千" sub="Optional. Unlocks after HSK 1.">
+        <Button variant="secondary" disabled>
+          Locked
+        </Button>
+      </Card>
+    );
+  const mastered = SYMBOLS.filter((g) => isMastered(s.toneStats, g));
+  return (
+    <Card
+      title="Zhuyin & 大千"
+      sub={
+        mastered.length === SYMBOLS.length
+          ? '✓ Module complete: all 37 symbols mastered.'
+          : `${mastered.length} of 37 symbols mastered (last 10 answers all right).`
+      }
+    >
+      <ul className="mb-1 flex w-full flex-wrap gap-1 font-hanzi" aria-label="Symbols">
+        {SYMBOLS.map((g) => (
+          <li
+            key={g}
+            aria-label={mastered.includes(g) ? `${g} mastered` : g}
+            className={`h-7 w-7 rounded-sm border text-center text-ink-900 ${mastered.includes(g) ? 'border-gold-500 bg-gold-300' : 'border-paper-200'}`}
+          >
+            {g}
+          </li>
+        ))}
+      </ul>
+      <Button onClick={() => nav('/practice/zhuyin/symbol')}>Hear symbols</Button>
+      <Button variant="secondary" onClick={() => nav('/practice/zhuyin/spell')}>
+        Spell
+      </Button>
+      <Button variant="secondary" onClick={() => nav('/practice/zhuyin/type')}>
+        Type
+      </Button>
+    </Card>
+  );
+}
+
 export function Practice() {
   const nav = useNavigate();
   const { content } = useApp();
@@ -272,11 +354,7 @@ export function Practice() {
         <Card title="Sentence practice" sub="Build, fill and translate sentences from recent lessons.">
           <Button onClick={() => nav('/practice/sentences')}>Start sentences</Button>
         </Card>
-        <Card title="Zhuyin & 大千" sub="Unlocks after HSK 1 (optional module, M15).">
-          <Button variant="secondary" disabled>
-            Locked
-          </Button>
-        </Card>
+        <ZhuyinCard />
       </div>
       <Section title={`Free writing · ${chars.length} characters`}>
         {chars.length === 0 ? (
