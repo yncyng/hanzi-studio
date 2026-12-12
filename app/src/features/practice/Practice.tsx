@@ -137,7 +137,8 @@ export function ToneDrillPage() {
   const s = useProjection();
   const learned = useLearned();
   const syllables = useDrillSyllables(learned.map((w) => w.id));
-  const items = useMemo(() => {
+  // Planned once: every save re-renders this page, and a new random list would swap the question mid-answer.
+  const [items] = useState(() => {
     const weak = mode === 'weighted' ? weakTones(s.toneStats).map((w) => w.key) : [];
     const all = planToneDrills(weak, syllables, learned, 12, Math.random);
     return mode === 'single'
@@ -145,8 +146,7 @@ export function ToneDrillPage() {
       : mode === 'pair'
         ? planToneDrills([], [], learned, 12, Math.random)
         : all;
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [mode, syllables, learned]);
+  });
   return <DrillRunner title="Tone drills" items={items} onDone={() => nav('/practice')} />;
 }
 
@@ -158,7 +158,7 @@ export function WeakSpotsPage() {
   const s = useProjection();
   const learned = useLearned();
   const syllables = useDrillSyllables(learned.map((w) => w.id));
-  const items = useMemo(() => {
+  const [items] = useState(() => {
     const weakWords = Object.values(s.weakItems)
       .filter((w) => isWeakItem(w, now))
       .map((w) => content.words.get(w.itemId))
@@ -173,8 +173,7 @@ export function WeakSpotsPage() {
       ),
       ...planWeakWords(weakWords, 10),
     ];
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [content, syllables, learned]);
+  });
   return <DrillRunner title="Weak spots" items={items} onDone={() => nav('/')} />;
 }
 

@@ -20,6 +20,7 @@ export class EventStore {
   version = 0; // bumps on every change, for React subscriptions
   private lastTs = 0;
   private listeners = new Set<Listener>();
+  private tail: Promise<unknown> = Promise.resolve();
 
   constructor(
     readonly db: HanziDb,
@@ -59,7 +60,18 @@ export class EventStore {
     } as AppEvent;
   }
 
-  async append(...drafts: EventDraft[]): Promise<AppEvent[]> {
+  /** One write at a time: each starts from the state the previous one left. A failed write doesn't block the next. */
+  private enqueue<T>(job: () => Promise<T>): Promise<T> {
+    const run = this.tail.then(job);
+    this.tail = run.catch(() => {});
+    return run;
+  }
+
+  append(...drafts: EventDraft[]): Promise<AppEvent[]> {
+    return this.enqueue(() => this.write(drafts));
+  }
+
+  private async write(drafts: EventDraft[]): Promise<AppEvent[]> {
     const events = drafts.map((d) => this.makeEvent(d));
     const next = structuredClone(this.state);
     const touched = new Touched();
@@ -79,7 +91,11 @@ export class EventStore {
   }
 
   /** Clear every projection and replay `events` in (ts, id) order (SPEC §6.3 rebuild rule). */
-  async rebuild() {
+  rebuild(): Promise<void> {
+    return this.enqueue(() => this.replayAll());
+  }
+
+  private async replayAll() {
     const events = (await this.db.events.toArray()).sort(compareEvents);
     const s = replay(events, emptyState(), this.ctx);
     await this.db.transaction(

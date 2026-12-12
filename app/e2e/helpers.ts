@@ -1,4 +1,4 @@
-import type { Page } from '@playwright/test';
+import { expect, type Page } from '@playwright/test';
 
 type Strokes = { medians: [number, number][][] };
 
@@ -93,11 +93,16 @@ export async function answerSentence(page: Page, sentences: Sent[], opts: { wron
         x.tokens.some((t, i) => x.tokens.map((u, j) => (j === i ? '＿＿' : u)).join('') === shown),
       )!;
     const answer = s.tokens.find((t, i) => s.tokens.map((u, j) => (j === i ? '＿＿' : u)).join('') === shown)!;
+    const options = page.locator('main button:has(kbd) [lang="zh-CN"]');
+    const before = await options.allInnerTexts();
     await page
       .locator('button')
       .filter({ hasText: new RegExp(`^\\s*\\d\\s*${answer}\\s*$`) })
       .first()
       .click();
+    // The feedback marks the options that were answered, not a reshuffled set.
+    await expect(page.getByRole('status').filter({ hasText: 'Correct' })).toBeVisible();
+    expect(await options.allInnerTexts()).toEqual(before);
   }
   await page
     .getByRole('status')

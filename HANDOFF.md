@@ -17,7 +17,7 @@ main (M0) ← m1-design-system ← m2-content-pipeline ← m3-hsk1-curriculum �
 
 - CI (`.github/workflows/ci.yml`) runs only on `push` to `main` and on `pull_request`. **The branches have not run CI**: open a PR per branch, in order, to get CI runs. Merging `m13-taiwan-layer` alone brings in everything.
 - M0 is on `main`, and its CI run was green.
-- Everything CI runs was run locally and passes on the tip (`m13-taiwan-layer`, commit `e995a97`): typecheck, lint, 124 Vitest tests, build, 15 Playwright e2e tests, ruff, 29 pytest tests, and `pipeline all` reproducing the committed content byte for byte.
+- Everything CI runs was run locally and passes on the tip (`m13-taiwan-layer`, re-run after the must-fix review commit): typecheck, lint, 125 Vitest tests, build, 14 Playwright e2e tests, ruff, 29 pytest tests, and `pipeline all` reproducing the committed content byte for byte.
 
 ## 1. Completed work
 
@@ -107,8 +107,8 @@ main (M0) ← m1-design-system ← m2-content-pipeline ← m3-hsk1-curriculum �
 ## 2. Verification status
 
 **Working (automated):**
-- Unit tests (124): domain rules for §7.2, §7.3, §7.4, §8.3, §11.3, §13, §14, search, retention, IDs, and replay determinism.
-- E2E (15, `app/e2e/`):
+- Unit tests (125): domain rules for §7.2, §7.3, §7.4, §8.3, §11.3, §13, §14, search, retention, IDs, and replay determinism.
+- E2E (14, `app/e2e/`):
   - shell and routes; the styleguide
   - export → fresh profile → import
   - onboarding → lesson 1 (all characters traced with synthetic strokes) → a review session with override

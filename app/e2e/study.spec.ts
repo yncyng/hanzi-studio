@@ -6,6 +6,20 @@ const hsk1 = JSON.parse(readFileSync(new URL('../public/content/v1/hsk1.json', i
 const words = new Map(hsk1.words.map((w: { id: string }) => [w.id, w]));
 const chars = new Map(hsk1.characters.map((c: { id: string }) => [c.id, c]));
 
+/** Backup files in the test folder: name → how many events of each type it holds. */
+const readBackups = `(async () => {
+  const dir = (await window.__hanzi.store.db.meta.get('backupDirHandle')).value;
+  const out = {};
+  for await (const [name, h] of dir.entries()) {
+    const text = await new Response((await h.getFile()).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+    out[name] = {};
+    for (const l of text.trim().split('\\n').map((x) => JSON.parse(x)))
+      if (l.kind === 'event') out[name][l.type] = (out[name][l.type] ?? 0) + 1;
+  }
+  return out;
+})()`;
+type Backups = Record<string, Record<string, number>>;
+
 test('onboarding → lesson 1 → a review session (ROADMAP M7)', async ({ page }) => {
   test.setTimeout(240_000);
   await page.clock.install({ time: new Date('2026-03-02T10:00:00+08:00') });
@@ -15,6 +29,12 @@ test('onboarding → lesson 1 → a review session (ROADMAP M7)', async ({ page 
   await page.getByRole('button', { name: 'Start studying' }).click();
 
   await expect(page.getByText('Reviews due')).toBeVisible();
+  // The browser's private folder stands in for the backup folder; the minute check writes today's first file.
+  await page.evaluate(
+    "navigator.storage.getDirectory().then((value) => window.__hanzi.store.db.meta.put({ key: 'backupDirHandle', value }))",
+  );
+  await page.clock.fastForward('01:05');
+  await expect.poll(async () => Object.keys((await page.evaluate(readBackups)) as Backups).length).toBe(1);
   await page.screenshot({ path: 'screenshots/today.png' });
   await page.getByRole('button', { name: /Start: New lesson/ }).click();
   const lesson = hsk1.lessons[0];
@@ -52,6 +72,10 @@ test('onboarding → lesson 1 → a review session (ROADMAP M7)', async ({ page 
   for (let k = 0; k < 4; k++) await answerSentence(page, hsk1.sentences);
   await expect(page.getByText(`Lesson ${lesson.index} complete`)).toBeVisible();
   await page.screenshot({ path: 'screenshots/lesson-complete.png' });
+  // Finishing the lesson rewrites today's backup with the lesson in it.
+  await expect
+    .poll(async () => Object.values((await page.evaluate(readBackups)) as Backups)[0]?.['lesson.complete'])
+    .toBe(1);
   await page.getByRole('button', { name: 'Back to Today' }).click();
 
   // Learning steps (10 min) come due: run a review session.
@@ -86,4 +110,10 @@ test('onboarding → lesson 1 → a review session (ROADMAP M7)', async ({ page 
   );
   const total = Object.values(state.dailyStats).reduce((a, d) => a + d.reviews, 0);
   expect(total).toBeGreaterThanOrEqual(lesson.wordIds.length * 2 + 5);
+
+  // Leaving the session backs up its reviews; a new study day gets its own file with the app still open.
+  await page.keyboard.press('Escape');
+  await expect.poll(async () => Object.values((await page.evaluate(readBackups)) as Backups)[0]?.review).toBe(total);
+  await page.clock.fastForward('24:00:00');
+  await expect.poll(async () => Object.keys((await page.evaluate(readBackups)) as Backups).length).toBe(2);
 });

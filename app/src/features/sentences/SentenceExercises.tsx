@@ -115,11 +115,15 @@ export function FillExercise({
   const { content } = useApp();
   const { region } = usePrefs();
   const lessonIndex = content.lessonById.get(s.lessonId)!.index;
-  const recent = useTaught(lessonIndex).filter((w) => {
-    const l = content.lessonById.get(w.lessonId!);
-    return l && l.index > lessonIndex - 8;
+  const taught = useTaught(lessonIndex);
+  // Made once per mount (the runner keys by item): picking an answer re-renders, and must not reshuffle the options.
+  const [q] = useState(() => {
+    const recent = taught.filter((w) => {
+      const l = content.lessonById.get(w.lessonId!);
+      return l && l.index > lessonIndex - 8;
+    });
+    return fillQuestion(s, content.words, recent, Math.random, prefer);
   });
-  const q = useMemo(() => fillQuestion(s, content.words, recent, Math.random, prefer), [s, content, recent, prefer]);
   const [picked, setPicked] = useState<number | null>(null);
   const pick = (i: number) => {
     if (!q || picked !== null || i >= q.options.length) return;

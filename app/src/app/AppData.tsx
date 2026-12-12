@@ -1,4 +1,12 @@
-import { createContext, useContext, useEffect, useState, useSyncExternalStore, type ReactNode } from 'react';
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useState,
+  useSyncExternalStore,
+  type ReactNode,
+} from 'react';
 import type { Content } from '../domain/content/types';
 import type { ProjectionState } from '../domain/events/types';
 import { studyDay } from '../domain/studyDay';
@@ -11,7 +19,15 @@ import { useActivityTracker } from './activity';
 
 export const APP_ORIGIN = 'http://localhost:5317';
 
-type AppData = { content: Content; store: EventStore; backup: BackupResult | 'pending'; persisted: boolean | null };
+type Booted = { content: Content; store: EventStore };
+type AppData = Booted & {
+  backup: BackupResult | 'pending';
+  persisted: boolean | null;
+  /** Write the daily backup; `force` rewrites today's file (used when a lesson or session ends). */
+  backUp: (force?: boolean) => void;
+};
+
+const BACKUP_CHECK_MS = 60_000;
 
 const Ctx = createContext<AppData | null>(null);
 
@@ -23,7 +39,7 @@ async function deviceId(db: HanziDb): Promise<string> {
   return id;
 }
 
-async function boot(): Promise<Omit<AppData, 'backup' | 'persisted'>> {
+async function boot(): Promise<Booted> {
   const db = new HanziDb();
   const [content, dev] = await Promise.all([loadContent(), deviceId(db)]);
   const ctx = await buildCtx(content);
@@ -33,7 +49,7 @@ async function boot(): Promise<Omit<AppData, 'backup' | 'persisted'>> {
 }
 
 export function AppDataProvider({ children }: { children: ReactNode }) {
-  const [data, setData] = useState<Omit<AppData, 'backup' | 'persisted'> | null>(null);
+  const [data, setData] = useState<Booted | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [backup, setBackup] = useState<BackupResult | 'pending'>('pending');
   const [persisted, setPersisted] = useState<boolean | null>(null);
@@ -52,13 +68,23 @@ export function AppDataProvider({ children }: { children: ReactNode }) {
     if (data && localStorage.getItem('hs.dev') === '1') (window as unknown as { __hanzi: unknown }).__hanzi = data;
   }, [data]);
 
+  const backUp = useCallback(
+    (force = false) => {
+      if (!data) return;
+      const now = Date.now();
+      runDailyBackup(data.store, studyDay(now, -new Date(now).getTimezoneOffset()), { force }).then(setBackup, () =>
+        setBackup('needs-permission'),
+      );
+    },
+    [data],
+  );
+
+  // At start, then every minute so a new study day is noticed while the app stays open (no-op once today is done).
   useEffect(() => {
-    if (!data) return;
-    const now = Date.now();
-    runDailyBackup(data.store, studyDay(now, -new Date(now).getTimezoneOffset())).then(setBackup, () =>
-      setBackup('needs-permission'),
-    );
-  }, [data]);
+    backUp();
+    const id = setInterval(backUp, BACKUP_CHECK_MS);
+    return () => clearInterval(id);
+  }, [backUp]);
 
   if (error)
     return (
@@ -68,7 +94,7 @@ export function AppDataProvider({ children }: { children: ReactNode }) {
       </div>
     );
   if (!data) return <div className="p-10 text-ink-700">Loading…</div>;
-  return <Ctx.Provider value={{ ...data, backup, persisted }}>{children}</Ctx.Provider>;
+  return <Ctx.Provider value={{ ...data, backup, persisted, backUp }}>{children}</Ctx.Provider>;
 }
 
 export function useApp(): AppData {

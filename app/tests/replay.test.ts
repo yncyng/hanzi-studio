@@ -111,8 +111,8 @@ describe('replay determinism (SPEC §6.3, §19)', () => {
   });
 });
 
-describe('replay determinism with SRS handlers', () => {
-  test('lesson completions, reviews and mark-known replay identically', async () => {
+describe('with SRS handlers', () => {
+  async function setup() {
     const { readFileSync } = await import('node:fs');
     const { indexContent } = await import('../src/domain/content/types');
     const { srsHandlers } = await import('../src/domain/srs/handlers');
@@ -122,6 +122,11 @@ describe('replay determinism with SRS handlers', () => {
     const ctx = { handlers: srsHandlers(content, await createSrs()) };
     const l1 = content.lessons[0]!;
     const cardIds = l1.wordIds.flatMap((w) => [`meaning:${w}`, `reading:${w}`, `listening:${w}`]);
+    return { content, ctx, l1, cardIds };
+  }
+
+  test('lesson completions, reviews and mark-known replay identically', async () => {
+    const { content, ctx, l1, cardIds } = await setup();
     const srsDraft: fc.Arbitrary<EventDraft> = fc.oneof(
       {
         weight: 1,
@@ -172,4 +177,22 @@ describe('replay determinism with SRS handlers', () => {
       { numRuns: 30 },
     );
   }, 120_000);
+
+  // The 15 s study timer can fire while a review is being saved: both must land.
+  test('concurrent saves (review + timer tick + rebuild) all persist', async () => {
+    const { ctx, l1, cardIds } = await setup();
+    const store = new EventStore(new HanziDb('test-concurrent'), 'dev', 1, ctx);
+    await store.load();
+    await store.append({ type: 'lesson.complete', payload: { lessonId: l1.id } });
+    const review = { rating: 3, grader: 'self', responseMs: 1, errorTags: [] } as const;
+    await Promise.all([
+      store.append({ type: 'review', payload: { cardId: cardIds[0]!, ...review, errorTags: [] } }),
+      store.append({ type: 'activity.tick', payload: { activeMs: 15_000 } }),
+      store.rebuild(),
+      store.append({ type: 'review', payload: { cardId: cardIds[1]!, ...review, errorTags: [] } }),
+    ]);
+    expect(Object.values(store.state.dailyStats)).toMatchObject([{ reviews: 2, activeMs: 15_000 }]);
+    expect(store.state.cards[cardIds[0]!]!.fsrs.reps).toBe(1);
+    expect(await tables(store)).toMatchObject({ dailyStats: [{ reviews: 2, activeMs: 15_000 }] });
+  });
 });

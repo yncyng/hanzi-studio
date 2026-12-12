@@ -67,7 +67,7 @@ function blockFilter(block: string) {
 export function Session() {
   const { block = 'reviews' } = useParams();
   const nav = useNavigate();
-  const { content, store } = useApp();
+  const { content, store, backUp } = useApp();
   const state = useProjection();
   const known = useKnownWords();
   const history = useMemo(() => histories.get(block) ?? (histories.set(block, []), histories.get(block)!), [block]);
@@ -153,7 +153,15 @@ export function Session() {
     o: override,
   });
 
-  const pause = () => nav('/');
+  // The session ends when nothing more is due soon, or when the learner leaves before that.
+  const finished = done > 0 && !current && !(nextDue - now < WAIT_MS);
+  useEffect(() => {
+    if (finished) backUp(true);
+  }, [finished, backUp]);
+  const pause = () => {
+    if (done > 0 && !finished) backUp(true);
+    nav('/');
+  };
   const title = block === 'writing' ? 'Writing' : 'Reviews';
   const progress = done / Math.max(1, done + dueLeft);
 

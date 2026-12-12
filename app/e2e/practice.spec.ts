@@ -19,6 +19,10 @@ test('weak-spots attempts are practice only: they never create review events (RO
     const single = page.getByText('Which tone?');
     const pair = page.getByText(/Which tone pair/);
     await single.or(pair).first().waitFor();
+    // A background save (the 15 s study timer) must not swap the question mid-answer.
+    const question = await page.locator('main').innerText();
+    await page.evaluate("window.__hanzi.store.append({ type: 'activity.tick', payload: { activeMs: 1 } })");
+    expect(await page.locator('main').innerText()).toBe(question);
     if (await pair.isVisible()) {
       await page.keyboard.press('1');
       await page.keyboard.press('2');

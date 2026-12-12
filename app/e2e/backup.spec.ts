@@ -23,7 +23,7 @@ test('export → clear site data → import gives identical state (ROADMAP M4)',
 
   const [download] = await Promise.all([
     page.waitForEvent('download'),
-    page.getByRole('button', { name: 'Export' }).click(),
+    page.getByRole('button', { name: 'Export', exact: true }).click(),
   ]);
   const file = await download.path();
 

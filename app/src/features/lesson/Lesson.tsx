@@ -183,7 +183,7 @@ function GrammarCard({ lesson, onNext }: { lesson: LessonT; onNext: () => void }
 export function Lesson() {
   const { id } = useParams();
   const nav = useNavigate();
-  const { content, store } = useApp();
+  const { content, store, backUp } = useApp();
   const state = useProjection();
   const lesson = content.lessonById.get(id!);
   const steps = useMemo<Step[]>(() => {
@@ -242,8 +242,8 @@ export function Lesson() {
             weightsHash: srs.weightsHash,
           },
         });
-    void store.append(...drafts);
-  }, [step, lesson, store, state.lessonProgress]);
+    void store.append(...drafts).then(() => backUp(true));
+  }, [step, lesson, store, state.lessonProgress, backUp]);
 
   const onQuick = (cardId: string, a: Answer) => {
     checks.current.push({ cardId, a });
