@@ -237,6 +237,8 @@ Use the test profile only: G1 marks all of HSK 1 as finished.
   - **Expected:** the app still opens, and lessons still work. Recordings need their pack from **Settings** → **Audio**.
 - [ ] **G13. Restore drill (needed for v1.0).** Do F5 again, but import yesterday's `hanzi-studio-YYYY-MM-DD.json.gz` from your **backup folder** instead of an export.
   - **Expected:** Today, Path and Stats match what they were when that backup was written.
+- [ ] **G14. HSK 3 words** (only on branch `v2-m1-hsk3-words`). In **Library**, choose "HSK 3".
+  - **Expected:** 961 words, such as 把, 比较 and 环境. Their pages have meanings, stroke drawings and sound. **Path** says the HSK 3 lessons are being written.
 
 ## 3. Checks only a person can do ⏳
 
