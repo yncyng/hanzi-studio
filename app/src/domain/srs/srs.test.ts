@@ -183,6 +183,10 @@ describe('§7.3 rating maps', () => {
     const s = emptyState();
     run(s, { type: 'items.markKnown', payload: { itemIds: ['w_1'] } }, T0);
     const DAY = 86_400_000;
+    const tones: [number, number][] = [
+      [3, 2],
+      [3, 3],
+    ];
     const slip = (ts: number) => {
       const payload = {
         cardId: 'reading:w_1',
@@ -190,6 +194,7 @@ describe('§7.3 rating maps', () => {
         grader: 'auto' as const,
         responseMs: 1,
         errorTags: [],
+        tones,
       };
       const e = run(s, { type: 'review', payload }, ts);
       return () => run(s, { type: 'review.override', payload: { reviewEventId: e.id, newRating: 3 } }, ts + 1);
@@ -197,6 +202,13 @@ describe('§7.3 rating maps', () => {
     for (const day of [3, 6]) slip(T0 + day * DAY)();
     expect(s.weakItems['w_1']).toBeUndefined();
     expect(s.cards['reading:w_1']!.lapseTimes).toEqual([]);
+    // Its tone mistakes go too (T3 was added twice, the pair once).
+    expect(Object.values(s.toneStats).map((x) => [x.key, x.recent])).toEqual([
+      ['T3', []],
+      ['T3>T2', []],
+      ['T3>T3', []],
+      ['P3-3', []],
+    ]);
     expect(s.lastReviews['reading:w_1']!.overridden).toBe(true);
 
     const earlier = { itemId: 'w_1', reasons: ['sentence' as const], since: T0, streak: 2, lastTrigger: T0 };

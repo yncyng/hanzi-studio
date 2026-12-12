@@ -18,7 +18,7 @@ type Listener = () => void;
 export class EventStore {
   state: ProjectionState = emptyState();
   version = 0; // bumps on every change, for React subscriptions
-  /** Why a save failed. Stays set: later saves may work, but that answer is gone until the learner redoes it. */
+  /** Why a save failed. Stays set until dismissed: later saves may work, but that answer still has to be redone. */
   saveError: string | null = null;
   private lastTs = 0;
   private listeners = new Set<Listener>();
@@ -118,6 +118,11 @@ export class EventStore {
     );
     this.state = s;
     this.lastTs = events.at(-1)?.ts ?? 0;
+    this.emit();
+  }
+
+  dismissSaveError() {
+    this.saveError = null;
     this.emit();
   }
 

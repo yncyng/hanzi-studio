@@ -17,7 +17,7 @@ import { ListenExercise, ReadingExercise, type Answer } from '../exercises/CardE
 import { SessionFrame } from '../session/Session';
 import { TraceExercise } from '../writing/WriteExercises';
 import { WritingPad } from '../writing/WritingPad';
-import { TonePair, ToneSingle, useDrillSyllables, type ToneResult } from './ToneDrills';
+import { TonePair, ToneSingle, drillSyllables, type ToneResult } from './ToneDrills';
 import { Section } from '../settings/Settings';
 
 /** Learned words: those with a meaning card. */
@@ -134,11 +134,12 @@ export function DrillRunner({ title, items, onDone }: { title: string; items: Dr
 export function ToneDrillPage() {
   const { mode = 'weighted' } = useParams();
   const nav = useNavigate();
+  const { content } = useApp();
   const s = useProjection();
   const learned = useLearned();
-  const syllables = useDrillSyllables(learned.map((w) => w.id));
   // Planned once: every save re-renders this page, and a new random list would swap the question mid-answer.
   const [items] = useState(() => {
+    const syllables = drillSyllables(content.syllables, learned);
     const weak = mode === 'weighted' ? weakTones(s.toneStats).map((w) => w.key) : [];
     const all = planToneDrills(weak, syllables, learned, 12, Math.random);
     return mode === 'single'
@@ -157,7 +158,6 @@ export function WeakSpotsPage() {
   const { content } = useApp();
   const s = useProjection();
   const learned = useLearned();
-  const syllables = useDrillSyllables(learned.map((w) => w.id));
   const [items] = useState(() => {
     const weakWords = Object.values(s.weakItems)
       .filter((w) => isWeakItem(w, now))
@@ -166,7 +166,7 @@ export function WeakSpotsPage() {
     return [
       ...planToneDrills(
         weakTones(s.toneStats).map((w) => w.key),
-        syllables,
+        drillSyllables(content.syllables, learned),
         learned,
         10,
         Math.random,

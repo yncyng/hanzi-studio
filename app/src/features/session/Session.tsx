@@ -159,8 +159,8 @@ export function Session() {
     o: override,
   });
 
-  // The session ends when nothing more is due soon, or when the learner leaves before that.
-  const finished = done > 0 && !current && !(nextDue - now < WAIT_MS);
+  // Nothing to show: all done, or a short break (many sessions end there), so back up now.
+  const finished = done > 0 && !current;
   useEffect(() => {
     if (finished) backUp(true);
   }, [finished, backUp]);
@@ -171,6 +171,8 @@ export function Session() {
   const title = block === 'writing' ? 'Writing' : 'Reviews';
   const progress = done / Math.max(1, done + dueLeft);
 
+  // Changes on every step, so a card that comes straight back starts fresh.
+  const cardKey = `${current?.id}:${history.length}`;
   let body: ReactNode;
   if (!current) {
     const waiting = nextDue - now < WAIT_MS;
@@ -194,19 +196,19 @@ export function Session() {
     );
   } else if (current.facet === 'writing') {
     const ch = content.chars.get(current.itemId)!;
-    body = <WriteCardExercise key={current.id} char={ch} onAnswer={onAnswer} answered={answered} />;
+    body = <WriteCardExercise key={cardKey} char={ch} onAnswer={onAnswer} answered={answered} />;
   } else {
     const word = content.words.get(current.itemId)!;
     const props = { word, onAnswer, answered };
     body =
       current.facet === 'meaning' ? (
-        <MeaningExercise key={current.id} {...props} />
+        <MeaningExercise key={cardKey} {...props} />
       ) : current.facet === 'tradReading' ? (
-        <MeaningExercise key={current.id} {...props} trad />
+        <MeaningExercise key={cardKey} {...props} trad />
       ) : current.facet === 'reading' ? (
-        <ReadingExercise key={current.id} {...props} />
+        <ReadingExercise key={cardKey} {...props} />
       ) : (
-        <ListenExercise key={current.id} {...props} known={known} />
+        <ListenExercise key={cardKey} {...props} known={known} />
       );
   }
 
