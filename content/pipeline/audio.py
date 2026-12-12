@@ -15,6 +15,7 @@ import re
 import shutil
 import subprocess
 import threading
+import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -59,7 +60,10 @@ def download(name: str, lock: dict) -> bytes | None:
                 urllib.request.Request(url, headers={"User-Agent": "hanzi-studio"}), timeout=60
             ) as r:
                 data = r.read()
-        except Exception:
+        except urllib.error.HTTPError as e:
+            # Only a clip that doesn't exist is "missing"; anything else stops the stage before it replaces the audio folder.
+            if e.code != 404:
+                raise
             return None
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_bytes(data)

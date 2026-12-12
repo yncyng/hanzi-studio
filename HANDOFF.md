@@ -17,7 +17,7 @@ main (M0) ← m1-design-system ← m2-content-pipeline ← m3-hsk1-curriculum �
 
 - CI (`.github/workflows/ci.yml`) runs only on `push` to `main` and on `pull_request`. **The branches have not run CI**: open a PR per branch, in order, to get CI runs. Merging `m13-taiwan-layer` alone brings in everything.
 - M0 is on `main`, and its CI run was green.
-- Everything CI runs was run locally and passes on the tip (`m13-taiwan-layer`, re-run after the must-fix review commit): typecheck, lint, 125 Vitest tests, build, 14 Playwright e2e tests, ruff, 29 pytest tests, and `pipeline all` reproducing the committed content byte for byte.
+- Everything CI runs was run locally and passes on the tip (`m13-taiwan-layer`, re-run after the second review-fix commit): typecheck, lint, 128 Vitest tests, build, 14 Playwright e2e tests, ruff, 31 pytest tests, and `pipeline all` reproducing the committed content byte for byte.
 
 ## 1. Completed work
 
@@ -107,7 +107,7 @@ main (M0) ← m1-design-system ← m2-content-pipeline ← m3-hsk1-curriculum �
 ## 2. Verification status
 
 **Working (automated):**
-- Unit tests (125): domain rules for §7.2, §7.3, §7.4, §8.3, §11.3, §13, §14, search, retention, IDs, and replay determinism.
+- Unit tests (128): domain rules for §7.2, §7.3, §7.4, §8.3, §11.3, §13, §14, search, retention, IDs, and replay determinism.
 - E2E (14, `app/e2e/`):
   - shell and routes; the styleguide
   - export → fresh profile → import
@@ -125,13 +125,24 @@ main (M0) ← m1-design-system ← m2-content-pipeline ← m3-hsk1-curriculum �
 **Not verified / rough edges:**
 - **Manual checks are still yours:** R5 (Edge remembers the backup folder after restarts), R6 (Intuos reports `pointerType: 'pen'`), and an Audio QA listening pass for Kokoro (R3). Kokoro is the voice for all sentences and every multi-reading word.
 - Synthetic e2e strokes use mouse events. A real pen was never tested.
-- Session pause/resume keeps the sibling-spacing history only until the tab closes (it is in memory).
+- Paused lessons and sessions keep their place only until the tab closes or reloads (in memory). A lesson paused during its sentence step restarts that step.
+- If a save fails, a red banner stays up until the app is reloaded. The lost answer has to be repeated.
 - The onboarding audio step is text only; packs are downloaded in Settings → Audio.
 - The font CSS path is pinned to `/content/v1/` in `index.html` (a `shortcut:` comment marks it); move it to the loader when the content version bumps.
 - Today's "Weak spots" and "Sentences" done-thresholds (10 and 8 attempts) are my choice; the spec gives none.
 - New card types (listening, writing) appear in the queue after due reviews, not by retrievability, because new cards have none.
 - `PracticeKind` gained `word-reading` and `word-listen` for weak-word drills. SPEC §6.3 does not list them yet: **update SPEC §6.3 in the M14 PR.**
 - Prettier is not run in CI (lint, typecheck, tests and build are).
+
+**Code review (2026-12-12):** findings 1–13 and 15 are fixed.
+- Fixed behaviour worth knowing:
+  - Saves run one at a time; failures show in a red banner above every screen.
+  - Backups also run at lesson or session end and when the study day changes.
+  - Esc in a lesson keeps the place.
+  - "I knew that" also undoes the weak-word mark.
+  - "New words per day" pauses new lessons on Today. Words marked as known don't count, and Path still lets the learner run ahead.
+  - The audio stage stops on any download error except 404, before it replaces the clips.
+- **Still open, for M16 (finding 14):** `EventStore` copies the whole state on every save (≈ 35 ms with 4,092 cards; the §19 budget is 50 ms per card change), and a rebuild of 100k events would take ≈ 18 s against a 5 s budget.
 
 ## 3. Architecture and state snapshot
 
@@ -146,9 +157,9 @@ main (M0) ← m1-design-system ← m2-content-pipeline ← m3-hsk1-curriculum �
 
 **Projections (rebuildable):**
 - `cards` (adds `lapseTimes?`)
-- `dailyStats` (adds `pendingDue`, `practice`, `lessonsCompleted`, `retention`)
+- `dailyStats` (adds `pendingDue`, `practice`, `lessonsCompleted`, `retention`, `newWords`)
 - `toneStats`, `weakItems` (adds `streak`, `lastTrigger`), `lessonProgress`, `settings`
-- `lastReviews` (for override; holds the pre-review state, day and retention flag)
+- `lastReviews` (for override; holds the pre-review card and weak state, day and retention flag)
 - Every event goes through `applyEvent` = `openDay` → handler (SRS handlers via ctx, or `applyBase`) → `closeEvent`.
 
 **Settings keys (`settings.change`):**

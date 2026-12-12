@@ -52,7 +52,8 @@ test('onboarding → lesson 1 → a review session (ROADMAP M7)', async ({ page 
     await expect(page.getByText(`Trace ${ch}`)).toBeVisible();
     await page.getByRole('button', { name: 'Trace it' }).click();
     await writeChar(page, ch);
-    await page.getByRole('button', { name: /^Next/ }).click();
+    await expect(page.getByRole('button', { name: /^Next/ })).toBeVisible();
+    await page.keyboard.press('Space');
   }
   if (lesson.grammarId) {
     await expect(page.getByText('Grammar', { exact: true })).toBeVisible();
@@ -67,6 +68,12 @@ test('onboarding → lesson 1 → a review session (ROADMAP M7)', async ({ page 
     await page.getByLabel('Pinyin with tone numbers').pressSequentially(w.pinyin.replace(/ /g, ''));
     await page.keyboard.press('Enter');
     await expect(page.getByRole('status').filter({ hasText: /Correct/ })).toBeVisible();
+    if (wid === lesson.wordIds[2]) {
+      // Pausing keeps the place: the next step, with the answers so far (checked by the review count below).
+      await page.keyboard.press('Escape');
+      await page.getByRole('button', { name: /Start: New lesson/ }).click();
+      continue;
+    }
     await page.keyboard.press('Space');
   }
   for (let k = 0; k < 4; k++) await answerSentence(page, hsk1.sentences);
@@ -77,6 +84,19 @@ test('onboarding → lesson 1 → a review session (ROADMAP M7)', async ({ page 
     .poll(async () => Object.values((await page.evaluate(readBackups)) as Backups)[0]?.['lesson.complete'])
     .toBe(1);
   await page.getByRole('button', { name: 'Back to Today' }).click();
+
+  // Nine words reach the default limit of 8 a day, so Today offers no second lesson.
+  await expect(page.getByRole('button', { name: /New lesson.*Done/ })).toBeDisabled();
+  const firstReviews = await page.evaluate("window.__hanzi.store.db.events.where('type').equals('review').count()");
+  expect(firstReviews).toBe(lesson.wordIds.length * 2);
+
+  // Writing cards play the recording, not the computer voice.
+  await page.goto('/session/writing');
+  await expect(page.getByText('Write the character')).toBeVisible();
+  const clip = page.waitForRequest(/\/audio\/cn\/w_\d+\.ogg$/);
+  await page.getByRole('button', { name: 'Play audio' }).click();
+  await clip;
+  await page.goto('/');
 
   // Learning steps (10 min) come due: run a review session.
   await page.clock.fastForward('11:00');

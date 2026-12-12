@@ -89,6 +89,7 @@ export function srsHandlers(content: Content, srs: Srs): NonNullable<ProjectCtx[
       overridden: false,
       day: eventDay(e),
       inRetention,
+      weakBefore: s.weakItems[card.itemId] && { ...s.weakItems[card.itemId]! },
     };
     t.add('lastReviews', card.id);
     const day = dailyStat(s, eventDay(e), t);
@@ -117,6 +118,11 @@ export function srsHandlers(content: Content, srs: Srs): NonNullable<ProjectCtx[
       card.fsrs = srs.review(card.id, lr.before, e.payload.newRating, lr.ts);
       lr.overridden = true;
       lr.rating = e.payload.newRating;
+      // The slip never happened: drop its lapse and put the weak state back.
+      card.lapseTimes = card.lapseTimes?.filter((ts) => ts !== lr.ts);
+      if (lr.weakBefore) s.weakItems[card.itemId] = { ...lr.weakBefore };
+      else delete s.weakItems[card.itemId];
+      t.add('weakItems', card.itemId);
       const d = lr.day ? s.dailyStats[lr.day] : undefined;
       const r = d?.retention?.[card.facet];
       if (lr.inRetention && d && r) {
@@ -137,8 +143,11 @@ export function srsHandlers(content: Content, srs: Srs): NonNullable<ProjectCtx[
     'lesson.complete': (s, e, t) => {
       if (e.type !== 'lesson.complete') return;
       applyBase(s, e, t);
-      for (const c of lessonCards(content, e.payload.lessonId, settingsOf(s)))
+      const day = dailyStat(s, eventDay(e), t);
+      for (const c of lessonCards(content, e.payload.lessonId, settingsOf(s))) {
+        if (c.facet === 'meaning' && !s.cards[cardId('meaning', c.itemId)]) day.newWords = (day.newWords ?? 0) + 1;
         ensureCard(s, srs, c.facet, c.itemId, e.ts, t);
+      }
     },
 
     'items.markKnown': (s, e, t) => {

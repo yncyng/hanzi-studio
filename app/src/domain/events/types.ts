@@ -109,6 +109,8 @@ export type DailyStat = {
   /** Practice attempts that day by kind (sentence-bank, tone-single, …). */
   practice?: Record<string, number>;
   lessonsCompleted?: number;
+  /** Words first taught by a lesson that day; words marked as known don't count (§8.1). */
+  newWords?: number;
   /** Per facet: [Good-or-better, total] over reviews of cards in the Review state (true retention, §14). */
   retention?: Partial<Record<Facet, [number, number]>>;
 };
@@ -125,6 +127,8 @@ export type LastReview = {
   /** Study day of the review and whether it counted toward retention (so an override can fix the count). */
   day?: string;
   inRetention?: boolean;
+  /** The item's weak state before the review (absent = not weak), restored by an override. */
+  weakBefore?: WeakItem;
   eventId: string;
   before: FsrsCardState;
   rating: Rating;

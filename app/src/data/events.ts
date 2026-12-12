@@ -18,6 +18,8 @@ type Listener = () => void;
 export class EventStore {
   state: ProjectionState = emptyState();
   version = 0; // bumps on every change, for React subscriptions
+  /** Why a save failed. Stays set: later saves may work, but that answer is gone until the learner redoes it. */
+  saveError: string | null = null;
   private lastTs = 0;
   private listeners = new Set<Listener>();
   private tail: Promise<unknown> = Promise.resolve();
@@ -68,7 +70,13 @@ export class EventStore {
   }
 
   append(...drafts: EventDraft[]): Promise<AppEvent[]> {
-    return this.enqueue(() => this.write(drafts));
+    return this.enqueue(() =>
+      this.write(drafts).catch((e: unknown) => {
+        this.saveError = e instanceof Error ? e.message : String(e);
+        this.emit();
+        throw e;
+      }),
+    );
   }
 
   private async write(drafts: EventDraft[]): Promise<AppEvent[]> {

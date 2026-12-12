@@ -8,7 +8,7 @@ export function isTyping(e: KeyboardEvent) {
 }
 
 /** Bind single keys (by `e.key`, case-insensitive) while mounted. Handlers read the latest closure. */
-export function useKeys(map: Record<string, (e: KeyboardEvent) => void>, opts: { allowInInputs?: string[] } = {}) {
+export function useKeys(map: Record<string, (e: KeyboardEvent) => void>) {
   const ref = useRef(map);
   useEffect(() => {
     ref.current = map;
@@ -17,7 +17,7 @@ export function useKeys(map: Record<string, (e: KeyboardEvent) => void>, opts: {
     const onKey = (e: KeyboardEvent) => {
       if (e.ctrlKey || e.metaKey || e.altKey) return;
       const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
-      if (isTyping(e) && !opts.allowInInputs?.includes(k)) return;
+      if (isTyping(e)) return;
       // A focused button already activates on Space/Enter; handling it here too would act twice.
       if ((k === ' ' || k === 'Enter') && (e.target as HTMLElement | null)?.tagName === 'BUTTON') return;
       const fn = ref.current[k];
@@ -28,6 +28,5 @@ export function useKeys(map: Record<string, (e: KeyboardEvent) => void>, opts: {
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 }

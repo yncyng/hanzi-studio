@@ -55,6 +55,20 @@ async function tables(store: EventStore) {
   return out;
 }
 
+test('a failed save is reported, changes nothing, and does not block later saves', async () => {
+  const store = await freshStore({ t: Date.parse('2026-03-01T06:00:00Z') });
+  const tick = { type: 'activity.tick', payload: { activeMs: 1000 } } as const;
+  const bulkAdd = store.db.events.bulkAdd;
+  store.db.events.bulkAdd = (() => Promise.reject(new Error('disk full'))) as never;
+  await expect(store.append(tick)).rejects.toThrow('disk full');
+  expect(store.saveError).toBe('disk full');
+  expect(store.state.dailyStats).toEqual({});
+  store.db.events.bulkAdd = bulkAdd;
+  await store.append(tick);
+  expect(Object.values(store.state.dailyStats)).toMatchObject([{ activeMs: 1000 }]);
+  expect(store.saveError).toBe('disk full'); // stays visible: the lost answer is still lost
+});
+
 describe('replay determinism (SPEC §6.3, §19)', () => {
   test('incremental projections equal a full rebuild', async () => {
     await fc.assert(

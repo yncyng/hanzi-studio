@@ -15,6 +15,7 @@ import { loadContent, CONTENT_VERSION } from '../data/content';
 import { HanziDb } from '../data/db';
 import { EventStore } from '../data/events';
 import { buildCtx } from '../data/ctx';
+import { Banner } from '../design/components/Banner';
 import { useActivityTracker } from './activity';
 
 export const APP_ORIGIN = 'http://localhost:5317';
@@ -94,7 +95,26 @@ export function AppDataProvider({ children }: { children: ReactNode }) {
       </div>
     );
   if (!data) return <div className="p-10 text-ink-700">Loading…</div>;
-  return <Ctx.Provider value={{ ...data, backup, persisted, backUp }}>{children}</Ctx.Provider>;
+  return (
+    <Ctx.Provider value={{ ...data, backup, persisted, backUp }}>
+      <SaveErrorBanner />
+      {children}
+    </Ctx.Provider>
+  );
+}
+
+/** Above every screen, because lessons and sessions are full-screen. */
+function SaveErrorBanner() {
+  const { store } = useApp();
+  useProjection();
+  if (!store.saveError) return null;
+  return (
+    <div className="fixed inset-x-0 top-0 z-50 p-4">
+      <Banner kind="error" title="Your last answer wasn’t saved">
+        Check that the disk has free space, then reload the app and repeat it. ({store.saveError})
+      </Banner>
+    </div>
+  );
 }
 
 export function useApp(): AppData {

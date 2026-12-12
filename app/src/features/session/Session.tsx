@@ -126,8 +126,14 @@ export function Session() {
       })
       .then(([e]) => e!.id);
     reviewEvent.current = pending;
-    await pending;
-    setDone((d) => d + 1);
+    // A failed save shows the red banner; the card is still due, so it comes back.
+    if (
+      await pending.then(
+        () => true,
+        () => false,
+      )
+    )
+      setDone((d) => d + 1);
     if (a.grader === 'self') {
       history.push(current.id);
       next();

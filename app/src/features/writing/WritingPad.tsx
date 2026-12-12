@@ -32,7 +32,6 @@ export function WritingPad({
   size = 640,
   leniency = 1,
   onComplete,
-  onStroke,
   ref,
 }: {
   char: string;
@@ -40,7 +39,6 @@ export function WritingPad({
   size?: number;
   leniency?: number;
   onComplete?: (r: WriteResult) => void;
-  onStroke?: (n: { strokeNum: number; mistakes: number }) => void;
   ref?: Ref<WritingPadHandle>;
 }) {
   const host = useRef<HTMLDivElement>(null);
@@ -48,9 +46,9 @@ export function WritingPad({
   const stroke = useRef(0);
   const mistakes = useRef(0);
   const hint = useRef(false);
-  const cb = useRef({ onComplete, onStroke });
+  const cb = useRef({ onComplete });
   useEffect(() => {
-    cb.current = { onComplete, onStroke };
+    cb.current = { onComplete };
   });
 
   const startQuiz = (from: number) => {
@@ -66,11 +64,9 @@ export function WritingPad({
         mistakes.current += 1;
         // The automatic hint after 3 misses counts as a hint (Again) in graded writing (§10).
         if (mode === 'write' && d.mistakesOnStroke >= 3) hint.current = true;
-        cb.current.onStroke?.({ strokeNum: d.strokeNum, mistakes: mistakes.current });
       },
       onCorrectStroke: (d) => {
         stroke.current = d.strokeNum + 1;
-        cb.current.onStroke?.({ strokeNum: d.strokeNum + 1, mistakes: mistakes.current });
       },
       onComplete: () => cb.current.onComplete?.({ mistakes: mistakes.current, hintUsed: hint.current }),
     });

@@ -18,6 +18,8 @@ export async function playClip(url: string): Promise<boolean> {
     await a.play();
     return true;
   } catch {
+    // Interrupted while loading (replaced or stopped), not broken: no TTS fallback.
+    if (current !== a) return true;
     return false;
   }
 }

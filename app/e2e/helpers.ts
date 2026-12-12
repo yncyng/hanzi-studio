@@ -86,7 +86,13 @@ export async function answerSentence(page: Page, sentences: Sent[], opts: { wron
     await page.getByRole('button', { name: /^Check/ }).click();
   } else {
     const shown = (await page.locator('[lang="zh-CN"].text-3xl').first().innerText()).trim();
-    const en = (await page.locator('div.text-ink-700').filter({ hasNotText: 'Fill' }).first().innerText()).trim();
+    const en = (
+      await page
+        .locator('div.text-ink-700')
+        .filter({ hasNotText: /Fill|Flag/ })
+        .first()
+        .innerText()
+    ).trim();
     const s =
       sentences.find((x) => x.en === en) ??
       sentences.find((x) =>

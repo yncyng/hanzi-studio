@@ -63,7 +63,7 @@ export function blockStates(
     lesson: st((d?.lessonsCompleted ?? 0) > 0, lessonStartedToday),
     writing: st(due.writing === 0 && ((d?.practice?.trace ?? 0) > 0 || reviewed), (d?.practice?.trace ?? 0) > 0),
     sentences: st(sum(d, 'sentence') >= SENTENCE_TARGET, sum(d, 'sentence') > 0),
-    weak: st(sum(d, 'tone') + (d?.practice?.weak ?? 0) >= WEAK_TARGET, sum(d, 'tone') > 0),
+    weak: st(sum(d, 'tone') >= WEAK_TARGET, sum(d, 'tone') > 0),
   };
 }
 
@@ -79,7 +79,7 @@ export function Today() {
   const nav = useNavigate();
   const s = useProjection();
   const { content } = useApp();
-  const { preset } = usePrefs();
+  const { preset, newPerDay } = usePrefs();
   const { now, today } = useToday();
   const due = useDueCounts(now);
   const next = useNextLesson();
@@ -89,7 +89,9 @@ export function Today() {
   const plan = PRESETS[preset];
   const lessonStartedToday = !!next && (s.lessonProgress[next.id]?.startedAt ?? 0) > now - 86_400_000;
   const states = blockStates(d, due, lessonStartedToday);
-  const nextBlock = BLOCKS.find((b) => states[b.id] !== 'done' && !(b.id === 'lesson' && (throttle.blocked || !next)));
+  const atLimit = (d?.newWords ?? 0) >= newPerDay; // §8.1; Path still lets the learner run ahead
+  const lessonPaused = !next || throttle.blocked || atLimit;
+  const nextBlock = BLOCKS.find((b) => states[b.id] !== 'done' && !(b.id === 'lesson' && lessonPaused));
   const start = () => nextBlock && nav(ROUTE[nextBlock.id](next?.id));
   useKeys({ Enter: start });
   if (s.settings.onboarded?.value !== true) return <Navigate to="/welcome" replace />;
@@ -151,7 +153,7 @@ export function Today() {
       <ol className="grid grid-cols-5 gap-4" aria-label="Today’s plan">
         {BLOCKS.map((b, i) => {
           const state = states[b.id];
-          const blocked = b.id === 'lesson' && (throttle.blocked || !next);
+          const blocked = b.id === 'lesson' && lessonPaused;
           return (
             <li key={b.id}>
               <button
@@ -169,7 +171,9 @@ export function Today() {
                     ? '✓ Done'
                     : blocked
                       ? next
-                        ? 'Paused (backlog)'
+                        ? throttle.blocked
+                          ? 'Paused (backlog)'
+                          : 'Paused (daily limit)'
                         : 'All lessons done'
                       : state === 'in progress'
                         ? 'In progress'

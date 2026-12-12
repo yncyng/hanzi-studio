@@ -39,6 +39,13 @@ test('weak-spots attempts are practice only: they never create review events (RO
   expect(after.practice).toBe(before.practice + 6);
   const tones = (await page.evaluate('Object.keys(window.__hanzi.store.state.toneStats)')) as string[];
   expect(tones.length).toBeGreaterThan(0);
+
+  // A save that fails must be visible, even on this full-screen page.
+  await expect(page.getByRole('alert')).toBeHidden();
+  await page.evaluate('window.__hanzi.store.db.close()');
+  await page.keyboard.press('1');
+  await page.keyboard.press('2');
+  await expect(page.getByRole('alert')).toContainText('wasn’t saved');
 });
 
 test('Practice screen lists tone drills, weak spots, sentences and free writing', async ({ page }) => {

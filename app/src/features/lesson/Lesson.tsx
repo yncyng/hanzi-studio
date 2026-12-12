@@ -180,6 +180,9 @@ function GrammarCard({ lesson, onNext }: { lesson: LessonT; onNext: () => void }
   );
 }
 
+/** Lessons paused mid-way: the step to resume at and the quick-check answers so far (until the tab closes). */
+const paused = new Map<string, { i: number; checks: { cardId: string; a: Answer }[] }>();
+
 export function Lesson() {
   const { id } = useParams();
   const nav = useNavigate();
@@ -201,10 +204,10 @@ export function Lesson() {
       { kind: 'done' as const },
     ];
   }, [lesson, content]);
-  const [i, setI] = useState(0);
+  const [i, setI] = useState(() => paused.get(id!)?.i ?? 0);
   const [answered, setAnswered] = useState<Answer | null>(null);
   const [traceDone, setTraceDone] = useState<string | null>(null);
-  const checks = useRef<{ cardId: string; a: Answer }[]>([]);
+  const checks = useRef(paused.get(id!)?.checks ?? []);
   const completed = useRef(false);
 
   useEffect(() => {
@@ -242,17 +245,33 @@ export function Lesson() {
             weightsHash: srs.weightsHash,
           },
         });
-    void store.append(...drafts).then(() => backUp(true));
-  }, [step, lesson, store, state.lessonProgress, backUp]);
+    // Kept until the save lands: if it fails (the red banner shows), reopening the lesson retries it.
+    paused.set(lesson.id, { i, checks: checks.current });
+    void store.append(...drafts).then(
+      () => {
+        paused.delete(lesson.id);
+        backUp(true);
+      },
+      () => {},
+    );
+  }, [step, i, lesson, store, state.lessonProgress, backUp]);
 
   const onQuick = (cardId: string, a: Answer) => {
     checks.current.push({ cardId, a });
     setAnswered(a);
     if (a.grader === 'self') next();
   };
-  useKeys({ ' ': () => answered && answered.grader === 'auto' && next(), Enter: () => answered && next() });
+  useKeys({
+    ' ': () => (traceDone || answered?.grader === 'auto') && next(),
+    Enter: () => answered && next(),
+  });
 
   if (!lesson) return <div className="p-10">Lesson not found.</div>;
+  const pause = () => {
+    // An answered check is already in `checks`, so resume on the step after it.
+    if (step?.kind !== 'done') paused.set(lesson.id, { i: answered ? i + 1 : i, checks: checks.current });
+    nav('/');
+  };
   const progress = i / Math.max(1, steps.length - 1);
 
   let body;
@@ -330,7 +349,7 @@ export function Lesson() {
   }
 
   return (
-    <SessionFrame title={`Lesson ${lesson.index} · ${lesson.title}`} progress={progress} onPause={() => nav('/')}>
+    <SessionFrame title={`Lesson ${lesson.index} · ${lesson.title}`} progress={progress} onPause={pause}>
       <div className="w-full max-w-[1100px]">{body}</div>
       {answered && answered.grader === 'auto' && (
         <FeedbackBar kind={answered.correct ? 'correct' : 'wrong'} title={answered.title}>

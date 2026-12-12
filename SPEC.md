@@ -135,12 +135,12 @@ HSK 3.0 publishes a separate handwriting character list, about 300 characters ac
 | UI | **React 19 + TypeScript (strict)** | |
 | Styling | **Tailwind CSS v4**, with design tokens as CSS variables | The tokens are defined in §17. |
 | Routing | **React Router** | |
-| State | React state plus a small store (Zustand) for session state | Persistent state lives in Dexie, not in a store. |
+| State | React state; session and lesson positions are kept in memory | Persistent state lives in Dexie, not in a store. |
 | Persistence | **Dexie 4** over IndexedDB | Its tables map one-to-one onto v2 Postgres tables. |
 | PWA | **vite-plugin-pwa** (Workbox) | Offline use, install, and caching the audio packs. |
 | SRS | **ts-fsrs** (MIT) | |
 | Writing | **hanzi-writer** (MIT) with **hanzi-writer-data** (Arphic PL) | |
-| Pinyin utilities | **pinyin-pro** (MIT) | Used for conversion and tone-mark rendering only. The content data is the source of truth for readings. |
+| Pinyin utilities | Own code in `domain/pinyin/` | Conversion and tone-mark rendering only. The content data is the source of truth for readings. |
 | Unit tests | **Vitest** | |
 | End-to-end tests | **Playwright** (Chromium) | |
 | Content pipeline | **Python 3.12 + uv**: jieba, OpenCC, fontTools (pyftsubset), Kokoro, ffmpeg | |
@@ -355,7 +355,7 @@ Expected v1 card count: about 1,265 × 3 word facets plus 297 writing cards, so 
 ## 8. Daily session planner
 
 ### 8.1 Pacing
-- **New words per day: 8** (setting range 0–20). At 1 lesson a day, HSK 1–2 takes ≈ 157 study days, leaving about 23 days of slack in the 6-month window.
+- **New words per day: 8** (setting range 0–20). Today stops offering lessons once the words taught that day reach this number; words marked as known don't count, and Path still lets you run ahead. At 1 lesson a day, HSK 1–2 takes ≈ 157 study days, leaving about 23 days of slack in the 6-month window.
 - New characters arrive with their lessons, roughly 4 a day. Writing cards arrive at roughly 1–2 a day, because only handwriting-list characters get them.
 
 ### 8.2 Default 90-minute plan
@@ -817,7 +817,7 @@ The layout is for desktop at 1280 px or wider. A left sidebar holds the navigati
 | Tatoeba sentences | CC BY 2.0 FR | Per-sentence attribution (author and ID) |
 | Kokoro (generated audio) | Apache-2.0 | Notice |
 | BreezyVoice (if adopted) | Apache-2.0 code; weights to verify | Per §12.3 |
-| OpenCC, jieba, ts-fsrs, pinyin-pro, Dexie | Apache-2.0 / MIT | Notices |
+| OpenCC, jieba, ts-fsrs, Dexie | Apache-2.0 / MIT | Notices |
 | Noto CJK fonts | SIL OFL 1.1 | Include the licence; subsetting is allowed |
 | Authored lessons and sentences | CC0 | — |
 | App code | Decided in M0 (MIT suggested) | — |

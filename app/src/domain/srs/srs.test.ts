@@ -179,6 +179,40 @@ describe('§7.3 rating maps', () => {
     expect(s.dailyStats['2026-03-01']!.reviews).toBe(1);
   });
 
+  test('override undoes the slip for weak items: its lapse goes, the earlier weak state comes back', () => {
+    const s = emptyState();
+    run(s, { type: 'items.markKnown', payload: { itemIds: ['w_1'] } }, T0);
+    const DAY = 86_400_000;
+    const slip = (ts: number) => {
+      const payload = {
+        cardId: 'reading:w_1',
+        rating: 1 as const,
+        grader: 'auto' as const,
+        responseMs: 1,
+        errorTags: [],
+      };
+      const e = run(s, { type: 'review', payload }, ts);
+      return () => run(s, { type: 'review.override', payload: { reviewEventId: e.id, newRating: 3 } }, ts + 1);
+    };
+    for (const day of [3, 6]) slip(T0 + day * DAY)();
+    expect(s.weakItems['w_1']).toBeUndefined();
+    expect(s.cards['reading:w_1']!.lapseTimes).toEqual([]);
+    expect(s.lastReviews['reading:w_1']!.overridden).toBe(true);
+
+    const earlier = { itemId: 'w_1', reasons: ['sentence' as const], since: T0, streak: 2, lastTrigger: T0 };
+    s.weakItems['w_1'] = { ...earlier };
+    slip(T0 + 9 * DAY)();
+    expect(s.weakItems['w_1']).toEqual(earlier);
+  });
+
+  test('a lesson counts its words toward the daily limit, except words marked as known', () => {
+    const s = emptyState();
+    run(s, { type: 'items.markKnown', payload: { itemIds: ['w_1'] } }, T0);
+    run(s, { type: 'lesson.complete', payload: { lessonId: 'l_1' } }, T0 + 1);
+    run(s, { type: 'lesson.complete', payload: { lessonId: 'l_1' } }, T0 + 2); // repeating adds nothing
+    expect(s.dailyStats['2026-03-01']!.newWords).toBe(1);
+  });
+
   test('learning steps are 1m (Again) and 10m (Good) on a new card', () => {
     const c = srs.newCard('x', T0);
     expect(srs.review('x', c, 1, T0).due - T0).toBe(60_000);
