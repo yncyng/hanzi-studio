@@ -1,30 +1,30 @@
-# Live testing: Hanzi Studio M1–M13
+# Live testing: Hanzi Studio v1 (M1–M16)
 
-A manual test pass as a real learner, before M14 starts. Allow about 60–75 minutes. Work from top to bottom: later steps use the lesson and cards you make in earlier ones.
+A manual test pass as a real learner. Allow about 90 minutes. Work from top to bottom: later steps use the lesson and cards you make in earlier ones.
+
+**Markers**, updated 2026-12-13:
+
+| Marker | Meaning |
+|---|---|
+| 🆕 | New or changed since your last pass. Test it even if you did this section before. |
+| ⏳ | You haven't reached it yet. |
+| no marker | You tested it (sections 1, A and B) and nothing has changed since. |
 
 Tick a box when the **Expected** result happens. If it doesn't, copy the template in [section 4](#4-bug-log).
 
 ## 1. Prerequisites and startup
 
-### 1.1 Use the right build
+### 1.1 Use the right build 🆕
 
-Branch `review-fixes-3` must be merged into `main` first. Without it, these checks fail for reasons that are already fixed: **B2** (held key), **B7** (repeated character), **C5** (pause while typing), **D3** (card comes back clean) and **D6** (backup on the short break).
-
-After merging:
+Everything up to M16 is on the branch `m16-hardening`. If you have already merged the three pull requests, use `main` instead.
 
 ```powershell
 cd "D:\Hanzi Studio\hanzi-studio"
 ```
 
 ```powershell
-git switch main
+git switch m16-hardening
 ```
-
-```powershell
-git pull
-```
-
-Not merged yet? Use `git switch review-fixes-3` instead of the last two commands.
 
 ### 1.2 Install and start
 
@@ -72,8 +72,8 @@ You may see a "Storage is not persistent" banner. That is normal in a new test p
 
 | # | What you will see | Why |
 |---|---|---|
-| K1 | In Taiwan mode, the tiles in "Build the sentence" and "Fill the blank" stay simplified. | Gap in the Taiwan layer. |
-| K2 | In Taiwan mode, 打车 shows 打車 large and 叫車 only as a note. `SPEC.md` §12.1 says the Taiwan word comes first. | Gap in the Taiwan layer. |
+| K1 | Fixed in M16: see G8. | |
+| K2 | Fixed in M16: see G9. A card's *question* still shows 打車, because its reading and recording belong to that word. | |
 | K3 | After a lesson, the "New lesson" card says "✓ Done" and can't be clicked. "Paused (daily limit)" shows only if no lesson was finished that day. | "Done" takes priority over "Paused". |
 | K4 | Below 1280 px wide, the page scrolls sideways. | Desktop layout, minimum 1280 px. |
 | K5 | A new word's sound may start twice. | Only in `npm run dev`. |
@@ -110,14 +110,15 @@ You check the study timer in **C1** and the real daily limit in **C9**.
   - **Expected:** 学生 is large again, on the same step.
 - [ ] **B7. Repeated character.** Go on to 谢谢.
   - **Expected:** one card for 谢, not two, although the word uses it twice.
-- [ ] **B8. Trace.** After the 9 words, 11 characters come up. On "Trace 你", watch the drawing, then click **Trace it** and draw each stroke.
+- [ ] 🆕 **B8. Trace.** After the 9 words, 11 characters come up. On "Trace 你", watch the drawing, then click **Trace it** and draw each stroke.
+  - **Expected:** a card beside the pad shows the pinyin, the meaning, the parts, and the word that teaches the character. The word is spoken when the character opens. Press `R` or click **Hear it again** while you are tracing: it plays again and your strokes stay.
   - **Expected:** your line follows the pointer without lag. A correct stroke snaps into place. After two misses on a stroke, the right one is shown.
 - [ ] **B9. Undo.** Draw a stroke, then press `U`.
   - **Expected:** the last stroke is taken back and you can redraw it.
 - [ ] **B10. Space after tracing.** Finish the character and press `Space` without clicking anything.
   - **Expected:** the next character opens. `Space` doesn't undo a stroke.
 
-### C. Pause, quick check and sentences
+### C. Pause, quick check and sentences ⏳
 
 - [ ] **C1. Timer.** Partway through the characters, press `Esc`.
   - **Expected:** Today shows "New lesson" as "In progress". The ring shows roughly your active minutes. It counts only while the window is in front and you used a key, the mouse or audio in the last 60 seconds, so it may be a little low.
@@ -131,7 +132,7 @@ You check the study timer in **C1** and the real daily limit in **C9**.
   - **Expected:** `Esc` pauses even from inside the box. 好 asks for its pinyin again, and the box is empty.
 - [ ] **C6. Taiwan reading.** Answer the rest correctly: `2` for meanings, and pinyin with tone numbers, such as `lao3shi1`. For 学生, type `xue2sheng1`.
   - **Expected:** tone numbers turn into tone marks as you type. 学生 counts as correct, with "Taiwan reading — mainland: xué sheng".
-- [ ] **C7. Sentences.** Do the four exercises: "Build the sentence" (number keys, then `Enter`), "Fill the blank" (`1`–`4`), "Translate into English" (type, `Enter`, then `1`–`3`), then one more build. Get the fill-in wrong on purpose.
+- [ ] **C7. Sentences.** Do the four exercises: "Build the sentence" (number keys, then `Enter`), "Fill the blank" (`1`–`4`), "Translate into English" (type, `Enter`, then `1`–`3`), then one more build. 🆕 In a build, place the tiles with the **mouse** and then press `Enter`: it must check your answer. Get the fill-in wrong on purpose.
   - **Expected:** the right option gets ✓, yours gets ✕, and the bar says "It was …". The blank is filled in, the sentence plays, and **the four options don't move or change**.
 - [ ] **C8. Finish.** Continue to the end.
   - **Expected:** a red seal and "Lesson 1 complete", "9 words are now in your reviews." The backup file's "Date modified" updates within a few seconds. **Write down the time:** most cards come due 10 minutes from now.
@@ -140,7 +141,7 @@ You check the study timer in **C1** and the real daily limit in **C9**.
 - [ ] **C10. Running ahead.** Open **Path**.
   - **Expected:** lesson 1 is "Completed" or "Has weak items", lesson 2 is "Available", and lesson 3 is "Locked". The daily limit doesn't block Path; that is intended. Don't start lesson 2.
 
-### D. Review session
+### D. Review session ⏳
 
 Start within a few minutes of finishing the lesson. Later, other cards come due and get in between.
 
@@ -161,7 +162,7 @@ Start within a few minutes of finishing the lesson. Later, other cards come due 
 - [ ] **D8. Writing.** Click the "Writing" card. Write one character cleanly, one with a wrong stroke, and one after pressing `H`.
   - **Expected:** "Perfect", then "1 stroke mistake", then "Hint used — counted as Again". `R` plays a recording, not the computer voice.
 
-### E. Practice
+### E. Practice ⏳
 
 - [ ] **E1. Single tones.** Open **Practice** → **Single tones**. Answer all 12 with `1`–`5`, with a few mistakes.
   - **Expected:** the syllable **doesn't change** when you answer. The tone mark appears, the right tone gets a green outline, and yours gets a brown one if it was wrong. After the last one you return to Practice.
@@ -174,7 +175,7 @@ Start within a few minutes of finishing the lesson. Later, other cards come due 
 - [ ] **E5. Practice leaves reviews alone.** Open **Library**, pick a word you practised, and look at "Cards" and "History" before and after another drill.
   - **Expected:** nothing changes there.
 
-### F. Data safety
+### F. Data safety ⏳
 
 - [ ] **F1. Reload.** Press `F5` on Today.
   - **Expected:** minutes, streak, due counts and the next lesson are the same (minutes may go up by one).
@@ -195,7 +196,49 @@ Start within a few minutes of finishing the lesson. Later, other cards come due 
 - [ ] **F6. Rebuild.** Back in the first profile, note the numbers on Today and Stats. Go to **Settings** → **Data** → **Rebuild**.
   - **Expected:** "Projections rebuilt." and all the numbers are the same.
 
-## 3. Checks only a person can do
+### G. New in M14–M16 🆕
+
+Use the test profile only: G1 marks all of HSK 1 as finished.
+
+- [ ] **G1. Skip to HSK 2.** Press `F12` → **Console**, paste this line, press `Enter`, and wait for the page to reload:
+
+  ```js
+  localStorage.setItem('hs.dev', '1'); location.reload();
+  ```
+
+  Then paste this one:
+
+  ```js
+  await __hanzi.store.append(...__hanzi.content.lessons.filter((l) => l.stage === 1).map((l) => ({ type: 'lesson.complete', payload: { lessonId: l.id } })));
+  ```
+
+  Close the F12 panel.
+- [ ] **G2. HSK 2 unlocks.** Open **Path** and scroll to HSK 2.
+  - **Expected:** "0 / 92 lessons". Lesson 64, "You can do it", is "Available", and the rest are "Locked".
+- [ ] **G3. An HSK 2 lesson.** Do lesson 64 from start to finish.
+  - **Expected:** it works like an HSK 1 lesson. Every word and sentence has a recording: no "TTS" label anywhere.
+- [ ] **G4. Plain meanings.** In **Library**, open 药, 当, 后 and 关.
+  - **Expected:** "medicine", "to be; to work as", "back; behind" and "to close; to shut" come first. They used to start with "leaf of the iris", "ding dong", "empress" and "mountain pass".
+- [ ] **G5. Twin words.** In **Library**, open 长 (zhǎng), click **Mark as known**, then look at its "Cards" list. In reviews, a card for 长, 得, 还 or 过 comes up sooner or later.
+  - **Expected:** when it asks for the pinyin it also shows the meaning. When it asks for the meaning it also shows the pinyin.
+- [ ] **G6. Zhuyin: hear and spell.** Open **Practice**. The "Zhuyin & 大千" card is unlocked. Do **Hear symbols**, then **Spell**.
+  - **Expected:** 12 questions each. Number keys pick an answer, `R` replays, and the boxes on the card turn gold only after 10 right answers in a row for a symbol.
+- [ ] **G7. Zhuyin: type.** Click **Type**. Type each word on your normal keyboard, using the map on screen. The space bar is the first tone. End with `Enter`.
+  - **Expected:** it works with the Windows keyboard set to English **and** with a Chinese input method switched on. The key you press lights up.
+- [ ] **G8. Taiwan tiles.** Set **Region** to "Taiwan" and open **Practice** → **Start sentences**.
+  - **Expected:** the tiles and the four options are traditional, and a right order still counts as correct.
+- [ ] **G9. Taiwan term first.** Still in Taiwan mode, open 打车 in **Library**.
+  - **Expected:** 叫車 jiào chē is the large one, with "Mainland term" 打車 below it. Set **Region** back to "Global".
+- [ ] **G10. Review log.** In **Settings** → **Data**, click **Export review log**.
+  - **Expected:** a `.csv` file with one line per review.
+- [ ] **G11. Licences.** Scroll to the bottom of **Settings** and open **Sources, licences and attributions**.
+  - **Expected:** a readable table, and the links open.
+- [ ] **G12. Offline app.** Stop `npm run dev`, then run `npm run build` and `npm run preview`. In the test profile, open `http://localhost:5317`, wait 10 seconds, press `Ctrl` + `C` in the PowerShell window, and reload the page.
+  - **Expected:** the app still opens, and lessons still work. Recordings need their pack from **Settings** → **Audio**.
+- [ ] **G13. Restore drill (needed for v1.0).** Do F5 again, but import yesterday's `hanzi-studio-YYYY-MM-DD.json.gz` from your **backup folder** instead of an export.
+  - **Expected:** Today, Path and Stats match what they were when that backup was written.
+
+## 3. Checks only a person can do ⏳
 
 The automated tests never hear audio, hold a pen or judge how text looks.
 
@@ -203,6 +246,7 @@ The automated tests never hear audio, hold a pen or judge how text looks.
 
 Open `http://localhost:5317/dev/audio`. It lists every clip, with a ▶ button, its source and a **flag** box. `audio-cmn` is a human recording; `kokoro` is a computer-made one and needs the closest listening.
 
+- [ ] 🆕 **HSK 2 sentences:** there are 1,508 new computer-made sentences that nobody has listened to. Spend 10 minutes on them, and flag anything odd.
 - [ ] **Clarity:** play about 30 words and 20 sentences. No clipped starts or ends, clicks or hiss.
 - [ ] **Tones:** the sound matches the pinyin on the row. Listen most carefully to:
   - similar sounds, such as 是 / 十 / 四
@@ -222,6 +266,7 @@ Use **Practice** → **Free writing**, with both **Trace** and **From memory**.
 - [ ] **Pen side effects:** no right-click menu, page scrolling or text selection while drawing.
 - [ ] **Fair marking:** normal handwriting passes, and a clearly wrong direction or shape fails. Try a simple character (人), a medium one (你) and a hard one (谢).
 - [ ] **Leniency:** try **Settings** → **Writing leniency** at 0.8 and 1.5. The difference should be noticeable. Note the value that suits you.
+- [ ] 🆕 **Pad position:** when you trace, the pad is now left of centre, to make room for the card. Check that this suits your tablet.
 - [ ] **Comfort:** after 10 characters, the size and position still feel fine with your tablet.
 
 ### 3.3 Text and colour
@@ -264,5 +309,5 @@ Copy this block for each problem and paste it below. Short notes are fine.
 ```
 
 ### Found while testing
-- In tracing, i found out how plain and non-engaging the tracing part is. I think I would like to add cards like meaning and all of that beside the characters, as well as a tts that triggers when i go to a specific character to trace, then an option to hear that tts again while i am in the process of tracing, you know just for retention and all.
-- i was only able to accomplish the testing to about part b, so add to this document whenever there are new implementations that are going to be tested again with markers as new, as well as tje ones i have not tested yet. 
+- **Done in M16, please test in B8:** In tracing, i found out how plain and non-engaging the tracing part is. I think I would like to add cards like meaning and all of that beside the characters, as well as a tts that triggers when i go to a specific character to trace, then an option to hear that tts again while i am in the process of tracing, you know just for retention and all.
+- **Done: see the markers at the top:** i was only able to accomplish the testing to about part b, so add to this document whenever there are new implementations that are going to be tested again with markers as new, as well as tje ones i have not tested yet. 
