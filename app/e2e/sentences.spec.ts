@@ -33,4 +33,10 @@ test('a wrong sentence answer marks its words weak and leaves FSRS cards unchang
   const weak = Object.values(state.weakItems).filter((w) => w.reasons.includes('sentence'));
   expect(weak.length).toBeGreaterThan(0);
   expect(state.cards).toEqual(cardsBefore);
+
+  // Esc leaves from inside the translation box too.
+  const box = page.getByLabel('Your translation');
+  for (let k = 0; k < 3 && !(await box.isVisible()); k++) await answerSentence(page, hsk1.sentences);
+  await box.press('Escape');
+  await expect(page.getByText('Reviews due')).toBeVisible();
 });

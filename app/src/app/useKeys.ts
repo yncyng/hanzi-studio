@@ -17,7 +17,8 @@ export function useKeys(map: Record<string, (e: KeyboardEvent) => void>) {
     const onKey = (e: KeyboardEvent) => {
       if (e.ctrlKey || e.metaKey || e.altKey) return;
       const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
-      if (isTyping(e)) return;
+      // Esc still pauses from a text field, unless it is cancelling a Chinese-keyboard (IME) entry.
+      if (isTyping(e) && (k !== 'Escape' || e.isComposing)) return;
       // A focused button already activates on Space/Enter; handling it here too would act twice.
       if ((k === ' ' || k === 'Enter') && (e.target as HTMLElement | null)?.tagName === 'BUTTON') return;
       const fn = ref.current[k];

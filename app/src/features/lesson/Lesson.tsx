@@ -78,7 +78,10 @@ function IntroCard({ word, lesson, onNext }: { word: Word; lesson: LessonT; onNe
   const { region, pron, toneColors } = usePrefs();
   useEffect(() => playWord(word, region), [word, region]);
   useKeys({ ' ': onNext, r: () => playWord(word, region) });
-  const newChars = word.charIds.filter((c) => lesson.newCharIds.includes(c)).map((c) => content.chars.get(c)!);
+  // A Set, because words like 谢谢 repeat a character.
+  const newChars = [...new Set(word.charIds)]
+    .filter((c) => lesson.newCharIds.includes(c))
+    .map((c) => content.chars.get(c)!);
   const ex =
     content.sentencesByWord.get(word.id)?.find((s) => s.lessonId === lesson.id) ??
     content.sentencesByWord.get(word.id)?.[0];

@@ -121,6 +121,8 @@ Written 2026-12-12 at the end of an overnight autonomous run. `SPEC.md` and `ROA
 - Synthetic e2e strokes use mouse events. A real pen was never tested.
 - Paused lessons and sessions keep their place only until the tab closes or reloads (in memory). A lesson paused during its sentence step restarts that step.
 - If a save fails, a red banner stays up until dismissed. Reopening the lesson or card repeats the lost answer; reloading instead loses a paused lesson's place.
+- The manual test pass is `LIVE_TESTING.md`; its bug log (section 4) should be read before M14 starts.
+- Taiwan mode gaps against SPEC §12.1: sentence tiles stay simplified, and a Taiwan term (打车 → 叫車) shows only as a note, not first.
 - The onboarding audio step is text only; packs are downloaded in Settings → Audio.
 - The font CSS path is pinned to `/content/v1/` in `index.html` (a `shortcut:` comment marks it); move it to the loader when the content version bumps.
 - Today's "Weak spots" and "Sentences" done-thresholds (10 and 8 attempts) are my choice; the spec gives none.
