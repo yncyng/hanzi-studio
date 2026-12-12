@@ -81,6 +81,7 @@ export class EventStore {
 
   private async write(drafts: EventDraft[]): Promise<AppEvent[]> {
     const events = drafts.map((d) => this.makeEvent(d));
+    // shortcut: copies the whole state on every save (≈35 ms at 4,092 cards, budget 50 ms), copy only touched rows in M16.
     const next = structuredClone(this.state);
     const touched = new Touched();
     for (const e of events) applyEvent(next, e, this.ctx, touched);

@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 import { answerSentence, enableDev, writeChar } from './helpers';
 
 const hsk1 = JSON.parse(readFileSync(new URL('../public/content/v1/hsk1.json', import.meta.url), 'utf8'));
-const words = new Map(hsk1.words.map((w: { id: string }) => [w.id, w]));
+const words = new Map<string, { simp: string; pinyin: string }>(hsk1.words.map((w: { id: string }) => [w.id, w]));
 const chars = new Map(hsk1.characters.map((c: { id: string }) => [c.id, c]));
 
 /** Backup files in the test folder: name → how many events of each type it holds. Empty if read mid-write: poll it. */
@@ -46,6 +46,8 @@ test('onboarding → lesson 1 → a review session (ROADMAP M7)', async ({ page 
       await page.waitForTimeout(1500);
       await page.screenshot({ path: 'screenshots/lesson-intro.png' });
     }
+    // 谢谢 repeats its character, which still gets one card.
+    if (words.get(lesson.wordIds[i])!.simp === '谢谢') await expect(page.getByText(/strokes · radical/)).toHaveCount(1);
     await page.keyboard.down('Space');
     for (let r = 0; r < 5; r++) await page.keyboard.down('Space'); // a held key moves on only once
     await page.keyboard.up('Space');
@@ -63,11 +65,18 @@ test('onboarding → lesson 1 → a review session (ROADMAP M7)', async ({ page 
     await page.keyboard.press('Space');
   }
   for (const wid of lesson.wordIds) {
-    const w = words.get(wid) as { pinyin: string };
+    const w = words.get(wid)!;
     await expect(page.getByText('What does it mean?')).toBeVisible();
     await page.getByRole('button', { name: /Show answer/ }).click();
     await page.getByRole('button', { name: /Got it/ }).click();
     await expect(page.getByText('Type the pinyin with tone numbers')).toBeVisible();
+    if (wid === lesson.wordIds[0]) {
+      // Esc pauses from inside the pinyin field too, and the same question comes back empty.
+      await page.getByLabel('Pinyin with tone numbers').pressSequentially('x');
+      await page.keyboard.press('Escape');
+      await page.getByRole('button', { name: /Start: New lesson/ }).click();
+      await expect(page.getByLabel('Pinyin with tone numbers')).toHaveValue('');
+    }
     await page.getByLabel('Pinyin with tone numbers').pressSequentially(w.pinyin.replace(/ /g, ''));
     await page.keyboard.press('Enter');
     await expect(page.getByRole('status').filter({ hasText: /Correct/ })).toBeVisible();

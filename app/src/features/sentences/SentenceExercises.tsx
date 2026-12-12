@@ -199,7 +199,7 @@ export function TransExercise({ s, onResult }: { s: Sentence; onResult: (r: Resu
         disabled={shown}
         onChange={(e) => setText(e.target.value)}
         onKeyDown={(e) => {
-          e.stopPropagation();
+          if (e.key !== 'Escape') e.stopPropagation();
           if (e.key === 'Enter' && !e.shiftKey) {
             e.preventDefault();
             setShown(true);

@@ -25,8 +25,8 @@ export function PinyinInput({
   }, [disabled]);
   const onKeyDown = (e: KeyboardEvent<HTMLInputElement>) => {
     if (e.ctrlKey || e.metaKey || e.altKey || disabled) return;
-    // Keys typed here belong to the field: keep them from reaching the screen-level shortcuts.
-    e.stopPropagation();
+    // Keys typed here belong to the field: keep them from reaching the screen-level shortcuts (except Esc, which pauses).
+    if (e.key !== 'Escape') e.stopPropagation();
     if (e.key === 'Enter') {
       e.preventDefault();
       onSubmit();

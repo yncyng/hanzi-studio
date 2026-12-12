@@ -275,7 +275,7 @@ export function LibraryDetail() {
           <div>
             <h2 className="label-caps mb-2">Characters</h2>
             <div className="flex flex-wrap gap-4">
-              {w.charIds.map((cid) => {
+              {[...new Set(w.charIds)].map((cid) => {
                 const ch = content.chars.get(cid)!;
                 return (
                   <div key={cid} className="flex items-start gap-3 rounded-md border border-gold-500 p-3">
