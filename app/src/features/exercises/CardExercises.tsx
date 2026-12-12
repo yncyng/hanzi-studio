@@ -203,7 +203,7 @@ export function ListenExercise({ word, onAnswer, answered, known }: ExerciseProp
       answer: options[i]!.simp,
       errorTags: correct ? [] : [`confused-with:${options[i]!.id}`],
       correct,
-      title: correct ? 'Correct' : `Not quite — it was ${word.simp}`,
+      title: correct ? 'Correct' : `Not quite — it was ${region === 'taiwan' ? word.trad : word.simp}`,
     });
   };
   useKeys(
