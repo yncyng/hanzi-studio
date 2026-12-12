@@ -1,0 +1,3 @@
+# Reviewed traditional forms (CC0): simplified sentence → traditional. Also marks a round-trip
+# difference as triaged when the OpenCC output was already right.
+这儿有很多工人。: 這兒有很多工人。  # tw2sp turns 工人 into 任务人 on the way back; s2twp output is correct

@@ -1,0 +1,123 @@
+{
+  "counts": {
+    "hsk1.characters": 300,
+    "hsk1.grammar": 36,
+    "hsk1.lessons": 63,
+    "hsk1.sentences": 911,
+    "hsk1.words": 511,
+    "hsk2.characters": 298,
+    "hsk2.grammar": 0,
+    "hsk2.lessons": 0,
+    "hsk2.sentences": 0,
+    "hsk2.words": 754
+  },
+  "generatedAt": "2026-12-12",
+  "packs": [
+    {
+      "bytes": 8092414,
+      "files": 1422,
+      "id": "hsk1-audio"
+    },
+    {
+      "bytes": 2872439,
+      "files": 754,
+      "id": "hsk2-audio"
+    },
+    {
+      "bytes": 5580493,
+      "files": 1679,
+      "id": "syllables"
+    }
+  ],
+  "sources": [
+    {
+      "license": "MIT",
+      "name": "hsk-vocab-new-1",
+      "sha256": "7ebcdbd2548ebdcf2413713d975ce095065f0f3447a5967e9caa4f4bf3d82c26",
+      "version": "7ac65bf1a6387d35f1ade478906172a19311c7f9"
+    },
+    {
+      "license": "MIT",
+      "name": "hsk-vocab-new-2",
+      "sha256": "77f325f8a664a6179e664a94e810c36c134963a8cc575cc2b6a8e3eed2342997",
+      "version": "7ac65bf1a6387d35f1ade478906172a19311c7f9"
+    },
+    {
+      "license": "MIT",
+      "name": "hsk-vocab-complete",
+      "sha256": "52d8e64ba65a6db4a38ea34302c6de5df53cdb5145254b25edcbf93b80676434",
+      "version": "7ac65bf1a6387d35f1ade478906172a19311c7f9"
+    },
+    {
+      "license": "MIT",
+      "name": "hsk30",
+      "sha256": "8c2b73f74776240bcf154624730fc6fb2c42c254d5c5d0f88943878b8e575b9b",
+      "version": "4ff9e3915ce87baaecd7ebe263085573a4ea3192"
+    },
+    {
+      "license": "MIT",
+      "name": "hsk30-chars",
+      "sha256": "8c5957108e6dafd120be10518a827a4d834ea3ce29acbfedeff1022cd7d05280",
+      "version": "4ff9e3915ce87baaecd7ebe263085573a4ea3192"
+    },
+    {
+      "license": "MIT",
+      "name": "hsk30-grammar",
+      "sha256": "9a546944af00976a3afb160fe70dd564a035d36eff82eb275b6aed7ed8a9ccf4",
+      "version": "4ff9e3915ce87baaecd7ebe263085573a4ea3192"
+    },
+    {
+      "license": "CC BY-SA 4.0",
+      "name": "cc-cedict",
+      "sha256": "9ae19d23c0e0012c3657218236d2cad0486a46f5a4b76b23934b0a8cf4402755",
+      "version": "2026-12-11T09:06:54Z"
+    },
+    {
+      "license": "Arphic Public License",
+      "name": "makemeahanzi-dictionary",
+      "sha256": "744bb05d5b0742e9ee35c37791f94d56a173349b3367569e7ca11e510364d203",
+      "version": "bddc96d41bef78427ed0e034e9f7e31d71fd1b92"
+    },
+    {
+      "license": "Arphic Public License",
+      "name": "hanzi-writer-data",
+      "sha256": "72baf3d82b114e60d6e40ea05f24d2262a05cd39d544e2f322ba2fceb7beff15",
+      "version": "2.0.1"
+    },
+    {
+      "license": "SIL OFL 1.1",
+      "name": "noto-serif-sc",
+      "sha256": "050080d9255a86808f2945bffac582b31ef32bc36411ce29563b4961670c66f9",
+      "version": "97b86ff6f36da243cc5de16185f9e82eebec2970"
+    },
+    {
+      "license": "SIL OFL 1.1",
+      "name": "noto-serif-tc",
+      "sha256": "0077e18f57c6908f4a000969880940bdb0dad057c0e8d98b49dc364c3d1b09c6",
+      "version": "97b86ff6f36da243cc5de16185f9e82eebec2970"
+    },
+    {
+      "license": "SIL OFL 1.1",
+      "name": "noto-sans-sc",
+      "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "version": "97b86ff6f36da243cc5de16185f9e82eebec2970"
+    },
+    {
+      "license": "SIL OFL 1.1",
+      "name": "noto-sans",
+      "sha256": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d",
+      "version": "97b86ff6f36da243cc5de16185f9e82eebec2970"
+    },
+    {
+      "license": "SIL OFL 1.1",
+      "name": "noto-ofl",
+      "sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+      "version": "97b86ff6f36da243cc5de16185f9e82eebec2970"
+    }
+  ],
+  "stages": [
+    1,
+    2
+  ],
+  "version": 1
+}

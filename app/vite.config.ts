@@ -26,13 +26,22 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,svg,woff2,json}'],
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
         navigateFallbackDenylist: [/^\/content\//],
+        // Audio is not precached: packs are downloaded on request into this cache (Settings → Audio).
+        globIgnores: ['**/content/*/audio/**'],
+        runtimeCaching: [
+          {
+            urlPattern: /\/content\/v\d+\/audio\//,
+            handler: 'CacheFirst',
+            options: { cacheName: 'hs-audio-v1', rangeRequests: true },
+          },
+        ],
       },
     }),
   ],
   server: { port: PORT, strictPort: true },
   preview: { port: PORT, strictPort: true },
   test: {
-    environment: 'jsdom',
+    environment: 'node',
     include: ['src/**/*.test.{ts,tsx}', 'tests/**/*.test.{ts,tsx}'],
   },
 });

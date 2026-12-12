@@ -1,0 +1,69 @@
+# HSK 1 lesson plan (CC0). Words are given as simp, or simp|pinyin for homographs.
+# Order rules (SPEC §4.2): components before compounds, frequent first by theme, ≤ 1 grammar point,
+# every word in exactly one lesson. `uv run pipeline plan` checks them.
+# Words taught early as character components, used in sentences later than the usual window.
+coverageExempt: [口, 中]
+lessons:
+  - { title: Hello, theme: greetings, grammar: shi-sentence, words: [你, 好, 我, 是, 不, 老师, 学生, 谢谢, 您] }
+  - { title: People, theme: people, grammar: personal-pronouns, words: [人, 他, 她, 也, 门, 们, 我们, 你们, 他们] }
+  - { title: This and that, theme: questions, grammar: ma-question, words: [这, 那, 的, 什么, 谁, 吗, 口, 马上] }
+  - { title: Names, theme: introductions, grammar: ne-question, words: [来, 去, 走, 她们, 中国, 朋友, 呢, 叫, 名字, 再见] }
+  - { title: One to six, theme: numbers, grammar: number-measure, words: [一, 二, 三, 四, 五, 六, 个, 几] }
+  - { title: Seven to ten, theme: dates, grammar: dates, words: [七, 八, 九, 十, 月, 日, 年, 号] }
+  - { title: My family, theme: family, grammar: you-sentence, words: [家, 有, 没有, 女, 爸爸, 妈妈, 哥哥, 姐姐] }
+  - { title: Brothers and sisters, theme: family, grammar: dou, words: [弟弟, 妹妹, 儿子, 女儿, 孩子, 两, 和, 都] }
+  - { title: Grandparents, theme: family, words: [爷爷, 奶奶, 家人, 老人, 妈, 爸, 哥, 姐] }
+  - { title: I want tea, theme: food, grammar: xiang-yao, words: [想, 要, 爱, 喜欢, 吃, 喝, 水, 茶] }
+  - { title: Breakfast table, theme: food, words: [饭, 米饭, 菜, 肉, 鸡蛋, 牛奶, 面包, 水果] }
+  - { title: Very big, theme: describing, grammar: degree-adverbs, words: [很, 太, 真, 最, 非常, 大, 小, 多, 了] }
+  - { title: Where is it, theme: places, grammar: zai-location, words: [在, 这儿, 那儿, 哪儿, 哪, 里, 家里, 学校, 地方] }
+  - { title: Here and there, theme: places, grammar: question-words, words: [这里, 那里, 哪里, 这边, 那边, 在家, 有的, 中] }
+  - { title: What time is it, theme: time, grammar: clock-time, words: [今天, 明天, 昨天, 现在, 点, 分, 半, 时候] }
+  - { title: Days of the week, theme: time, words: [星期, 星期天, 星期日, 上午, 下午, 中午, 晚上, 早上] }
+  - { title: My day, theme: routine, grammar: time-before-verb, words: [起床, 睡觉, 睡, 早, 晚, 上班, 下班, 工作] }
+  - { title: Not anymore, theme: change, grammar: le-change, words: [没, 少, 别, 吧, 对, 不对, 请] }
+  - { title: Excuse me, theme: polite, grammar: imperatives, words: [请问, 请进, 请坐, 坐, 对不起, 没关系, 不客气, 先生, 小姐] }
+  - { title: Men and women, theme: people, grammar: de-possessive, words: [男, 男人, 女人, 男生, 女生, 男朋友, 女朋友, 别人, 工人] }
+  - { title: Kids, theme: people, words: [小朋友, 小孩儿, 女孩儿, 男孩儿, 弟, 妹, 奶, 子] }
+  - { title: I can speak Chinese, theme: language, grammar: hui-neng, words: [会, 能, 说, 汉语, 中文, 字, 汉字, 写] }
+  - { title: Studying, theme: school, words: [学, 学习, 读, 书, 读书, 听, 问, 回答] }
+  - { title: In class, theme: school, grammar: verb-predicate, words: [上课, 下课, 课, 课本, 课文, 同学, 班, 教] }
+  - { title: Schools, theme: school, words: [大学, 大学生, 小学, 小学生, 中学, 中学生, 学院, 教学楼] }
+  - { title: Exams, theme: school, words: [上学, 放学, 考试, 考, 听写, 本子, 书包, 图书馆] }
+  - { title: I know, theme: thinking, grammar: adjective-predicate, words: [认识, 知道, 明白, 觉得, 记得, 认真, 知识, 外语] }
+  - { title: Up and down, theme: directions, grammar: locality-nouns, words: [上, 下, 前, 后, 左, 右, 中间, 旁边] }
+  - { title: Left side, theme: directions, words: [左边, 右边, 前边, 后边, 里边, 外边, 上边, 下边] }
+  - { title: North, theme: directions, words: [东, 南, 西, 北, 东边, 西边, 南边, 北边] }
+  - { title: Around town, theme: places, words: [商店, 商场, 书店, 饭店, 医院, 机场, 车站, 电影院] }
+  - { title: Getting around, theme: transport, words: [车, 汽车, 火车, 飞机, 飞, 开车, 打车, 走路] }
+  - { title: On the road, theme: transport, words: [路, 马路, 路口, 路上, 门口, 地图, 一半] }
+  - { title: Coming home, theme: movement, words: [回, 回来, 回去, 回家, 回到, 到, 来到] }
+  - { title: In and out, theme: movement, words: [出, 出来, 出去, 进, 进来, 进去, 外, 国外] }
+  - { title: Stand up, theme: movement, words: [起, 起来|qi3 lai5, 起来|qi5 lai5, 站, 跑, 动, 动作, 身上] }
+  - { title: Countries, theme: world, grammar: attributes, words: [国, 国家, 外国, 北京, 有名, 新, 老, 高] }
+  - { title: The weather, theme: weather, grammar: exclamations, words: [天气, 热, 冷, 风, 雨, 下雨, 天, 白天, 白] }
+  - { title: How much is it, theme: shopping, grammar: money, words: [钱, 块, 元, 毛, 百, 零, 贵, 钱包] }
+  - { title: Shopping, theme: shopping, grammar: demonstratives, words: [买, 东西, 多少, 一些, 这些, 那些, 哪些, 有些] }
+  - { title: How many, theme: measure, grammar: measure-words, words: [本, 页, 间, 第, 第二, 一点儿, 有一些, 不大] }
+  - { title: Tickets, theme: transport, words: [票, 车票, 机票, 门票, 上车, 下车, 车上, 坐下] }
+  - { title: Phones and computers, theme: technology, words: [电话, 打电话, 手机, 电脑, 电视, 电视机, 电, 网上, 网友] }
+  - { title: Having fun, theme: hobbies, words: [玩儿, 好玩儿, 唱, 唱歌, 歌, 球, 打球, 爱好] }
+  - { title: Watching and listening, theme: hobbies, grammar: affirmative-negative, words: [电影, 看, 看见, 看到, 听见, 听到, 好看, 好听] }
+  - { title: At the doctor, theme: health, words: [病, 生病, 看病, 病人, 医生, 身体, 累, 休息] }
+  - { title: At home, theme: home, words: [房子, 房间, 床, 桌子, 楼, 楼上, 楼下, 住, 远] }
+  - { title: Helping out, theme: actions, grammar: objects, words: [做, 给, 送, 帮, 帮忙, 找, 找到, 拿] }
+  - { title: Open and close, theme: actions, words: [用, 有用, 放, 等, 开, 打开, 关, 关上] }
+  - { title: Clean clothes, theme: home, words: [穿, 衣服, 洗, 洗手间, 干净, 手, 包, 干|gan1] }
+  - { title: Feelings, theme: feelings, grammar: side-by-side, words: [高兴, 生气, 笑, 开玩笑, 忙, 难, 快, 慢] }
+  - { title: Right and wrong, theme: judging, grammar: negation, words: [错, 差, 坏, 行, 真的, 最好, 重, 重要] }
+  - { title: Bigger than, theme: comparing, grammar: bi-comparison, words: [比, 跟, 从, 一起, 一块儿, 一边, 就, 还|hai2] }
+  - { title: This or that, theme: questions, grammar: haishi-question, words: [还是, 还有, 是不是, 干什么, 干|gan4, 打, 怎么, 没什么] }
+  - { title: Give it back, theme: actions, grammar: hai-ye, words: [还|huan2, 试, 不用, 一样, 话, 说话, 上网, 别的] }
+  - { title: Birthdays, theme: time, words: [岁, 生日, 今年, 去年, 明年, 新年, 前天, 后天] }
+  - { title: How long, theme: time, words: [小时, 半天, 半年, 一会儿, 时间, 次, 下次, 上次] }
+  - { title: Sometimes, theme: habits, grammar: frequency-adverbs, words: [常, 常常, 有时, 有时候, 再, 先, 最后] }
+  - { title: Right now, theme: actions, grammar: progressive, words: [正在, 正, 着, 记, 记住, 地|de5, 地|di4, 地上] }
+  - { title: Been there, theme: experience, grammar: le-completed, words: [过|guo4, 过|guo5, 忘, 忘记, 准备, 介绍, 告诉, 得到] }
+  - { title: Meeting up, theme: social, words: [见面, 见, 开会, 请假, 放假, 事, 没事儿, 一下儿] }
+  - { title: Mealtimes, theme: food, words: [早饭, 午饭, 晚饭, 吃饭, 好吃, 饿, 渴, 杯子, 杯] }
+  - { title: Out and about, theme: outdoors, words: [花, 树, 山, 地点, 日期, 包子, 面条儿] }

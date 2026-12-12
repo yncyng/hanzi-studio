@@ -40,4 +40,7 @@ jobs:
       - run: uv sync
       - run: uv run ruff check .
       - run: uv run ruff format --check .
+      - run: uv run pipeline all
       - run: uv run pytest -q
+      - name: Emitted content and reports are committed and deterministic
+        run: git diff --exit-code -- ../app/public/content reports registry

@@ -102,6 +102,8 @@ Aesthetic: a premium Chinese editorial look in deep lacquer red, rice-paper crea
 
 The official totals are 500, 772 and 973 words. The small differences come from deduplicating variant forms. The pipeline reports both counts.
 
+*Updated in M2:* nine source entries carry two official HSK 1–2 readings (homographs such as 得 dé / de, 地 de / dì, 还 hái / huán). Each reading becomes its own word, so v1 emits **1,265 words** (`content/reports/readings.md`).
+
 - **TOCFL** (Taiwan's test) is not used, because its word list is not openly licensed.
 
 ### 4.2 Structure
@@ -121,7 +123,7 @@ Stage (HSK 1, 2, 3) → Lesson (~8 words) → Items (words, characters, 1 gramma
 - The "mark these as known" bulk action marks a lesson's words, or a selection of them, as known. Their cards are created with an initial "Easy" review.
 
 ### 4.3 Handwriting subset
-HSK 3.0 publishes a separate handwriting character list, about 300 characters across levels 1–3. **Only characters on this list get a write-from-memory card.** Every other character gets stroke-order animation and guided tracing when it is introduced. A setting can turn on writing cards for all characters. The exact list is verified in ROADMAP M2.
+HSK 3.0 publishes a separate handwriting character list, about 300 characters across levels 1–3 (verified in M2: exactly 300, of which **297** are HSK 1–2 characters; source `ivankra/hsk30`, column `WritingLevel = 1`). **Only characters on this list get a write-from-memory card.** Every other character gets stroke-order animation and guided tracing when it is introduced. A setting can turn on writing cards for all characters. The exact list is verified in ROADMAP M2.
 
 ## 5. Architecture
 
@@ -133,12 +135,12 @@ HSK 3.0 publishes a separate handwriting character list, about 300 characters ac
 | UI | **React 19 + TypeScript (strict)** | |
 | Styling | **Tailwind CSS v4**, with design tokens as CSS variables | The tokens are defined in §17. |
 | Routing | **React Router** | |
-| State | React state plus a small store (Zustand) for session state | Persistent state lives in Dexie, not in a store. |
+| State | React state; session and lesson positions are kept in memory | Persistent state lives in Dexie, not in a store. |
 | Persistence | **Dexie 4** over IndexedDB | Its tables map one-to-one onto v2 Postgres tables. |
 | PWA | **vite-plugin-pwa** (Workbox) | Offline use, install, and caching the audio packs. |
 | SRS | **ts-fsrs** (MIT) | |
 | Writing | **hanzi-writer** (MIT) with **hanzi-writer-data** (Arphic PL) | |
-| Pinyin utilities | **pinyin-pro** (MIT) | Used for conversion and tone-mark rendering only. The content data is the source of truth for readings. |
+| Pinyin utilities | Own code in `domain/pinyin/` | Conversion and tone-mark rendering only. The content data is the source of truth for readings. |
 | Unit tests | **Vitest** | |
 | End-to-end tests | **Playwright** (Chromium) | |
 | Content pipeline | **Python 3.12 + uv**: jieba, OpenCC, fontTools (pyftsubset), Kokoro, ffmpeg | |
@@ -312,11 +314,11 @@ Dexie indexes:
 ## 7. SRS engine (FSRS)
 
 ### 7.1 Parameters
-- **ts-fsrs** with these settings:
-  - `request_retention = 0.90`
-  - `maximum_interval = 365` days
-  - `enable_fuzz = true`
-  - short-term (learning) steps on: learning steps `1m, 10m`; relearning step `10m`
+- **ts-fsrs** (v6, model **FSRS-7**, pinned in M5) with these settings (v6 option names in brackets):
+  - `request_retention = 0.90` (`desiredRetention`)
+  - `maximum_interval = 365` days (`maximumInterval`)
+  - `enable_fuzz = true` (`enableFuzz`; fuzz is seeded from the card state, so replay stays exact)
+  - short-term (learning) steps on: learning steps `1m, 10m`; relearning step `10m` (`allowModelOverride: false` keeps the steps)
 - Default weights at first. Personal weights are optimised once there are ≥ 1,000 reviews; the optimiser is run offline from an export (ROADMAP v2-M2). Weights are stored in `settings.fsrsWeights` with the date they were fitted.
 - The FSRS version and the weights in use are recorded with every review event, so replay is exact.
 
@@ -330,7 +332,7 @@ Dexie indexes:
 | `writing` | character on the handwriting list | English + pinyin + audio → write with no outline | Its lesson is completed and the intro trace is done | Auto (stroke mistakes) |
 | `tradReading` | word with `tradDiffers` | Traditional form → recall the meaning | Setting on **and** `meaning` stability ≥ 21 days | Self |
 
-Expected v1 card count: about 1,256 × 3 word facets plus about 200 writing cards, so **≈ 4,000 cards**. The optional traditional-reading card adds up to about 1,000 more.
+Expected v1 card count: about 1,265 × 3 word facets plus 297 writing cards, so **≈ 4,100 cards**. The optional traditional-reading card adds up to about 1,000 more.
 
 ### 7.3 Rating maps (auto graders)
 
@@ -353,7 +355,7 @@ Expected v1 card count: about 1,256 × 3 word facets plus about 200 writing card
 ## 8. Daily session planner
 
 ### 8.1 Pacing
-- **New words per day: 8** (setting range 0–20). At 1 lesson a day, HSK 1–2 takes ≈ 157 study days, leaving about 23 days of slack in the 6-month window.
+- **New words per day: 8** (setting range 0–20). Today stops offering lessons once the words taught that day reach this number; words marked as known don't count, and Path still lets you run ahead. At 1 lesson a day, HSK 1–2 takes ≈ 157 study days, leaving about 23 days of slack in the 6-month window.
 - New characters arrive with their lessons, roughly 4 a day. Writing cards arrive at roughly 1–2 a day, because only handwriting-list characters get them.
 
 ### 8.2 Default 90-minute plan
@@ -815,7 +817,7 @@ The layout is for desktop at 1280 px or wider. A left sidebar holds the navigati
 | Tatoeba sentences | CC BY 2.0 FR | Per-sentence attribution (author and ID) |
 | Kokoro (generated audio) | Apache-2.0 | Notice |
 | BreezyVoice (if adopted) | Apache-2.0 code; weights to verify | Per §12.3 |
-| OpenCC, jieba, ts-fsrs, pinyin-pro, Dexie | Apache-2.0 / MIT | Notices |
+| OpenCC, jieba, ts-fsrs, Dexie | Apache-2.0 / MIT | Notices |
 | Noto CJK fonts | SIL OFL 1.1 | Include the licence; subsetting is allowed |
 | Authored lessons and sentences | CC0 | — |
 | App code | Decided in M0 (MIT suggested) | — |

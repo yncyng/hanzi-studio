@@ -1,0 +1,58 @@
+# Taiwan layer data (SPEC §12.2), authored, CC0.
+#
+# readings: word simp → Taiwan reading (numbered pinyin), where Taiwan usage differs from the
+#   mainland citation reading. Overrides CC-CEDICT "Taiwan pr." notes. Grading accepts both readings.
+# trad:     "simp pinyin" → traditional form, where OpenCC s2tw picks the wrong character for this sense.
+# terms:    word simp → Taiwan term, shown first in Taiwan mode and as a "TW:" note in global mode.
+#           Each is cross-checked against OpenCC s2twp and CC-CEDICT (Tw) labels by the validator report.
+
+readings:
+  星期: xing1 qi2
+  星期天: xing1 qi2 tian1
+  星期日: xing1 qi2 ri4
+  头发: tou2 fa3
+  和: han4
+  # Taiwan speech usually keeps the full tone where mainland speech uses the neutral tone.
+  认识: ren4 shi4
+  朋友: peng2 you3
+  喜欢: xi3 huan1
+  知道: zhi1 dao4
+  时候: shi2 hou4
+  衣服: yi1 fu2
+  先生: xian1 sheng1
+  东西: dong1 xi1
+  意思: yi4 si1
+  学生: xue2 sheng1
+  告诉: gao4 su4
+  漂亮: piao4 liang4
+  明白: ming2 bai2
+
+trad:
+  干 gan1: 乾
+
+terms:
+  出租车: { simp: 计程车, trad: 計程車, pinyin: ji4 cheng2 che1 }
+  打车: { simp: 叫车, trad: 叫車, pinyin: jiao4 che1, note: "Also 搭計程車" }
+  地铁: { simp: 捷运, trad: 捷運, pinyin: jie2 yun4, note: "Taipei MRT" }
+  打印: { simp: 列印, trad: 列印, pinyin: lie4 yin4 }
+  自行车: { simp: 脚踏车, trad: 腳踏車, pinyin: jiao3 ta4 che1 }
+  公交车: { simp: 公车, trad: 公車, pinyin: gong1 che1 }
+  网上: { simp: 网路上, trad: 網路上, pinyin: wang3 lu4 shang4 }
+  信息: { simp: 资讯, trad: 資訊, pinyin: zi1 xun4, note: "信息 is also used for 'message'" }
+  短信: { simp: 简讯, trad: 簡訊, pinyin: jian3 xun4 }
+  饭馆: { simp: 餐厅, trad: 餐廳, pinyin: can1 ting1 }
+  酒店: { simp: 饭店, trad: 飯店, pinyin: fan4 dian4, note: "Hotel; 酒店 is also seen" }
+  早饭: { simp: 早餐, trad: 早餐, pinyin: zao3 can1 }
+  午饭: { simp: 午餐, trad: 午餐, pinyin: wu3 can1 }
+  晚饭: { simp: 晚餐, trad: 晚餐, pinyin: wan3 can1 }
+  # 儿化 words: Taiwan drops the -r (SPEC §12.2).
+  一点儿: { simp: 一点, trad: 一點, pinyin: yi1 dian3 }
+  哪儿: { simp: 哪里, trad: 哪裡, pinyin: na3 li3 }
+  这儿: { simp: 这里, trad: 這裡, pinyin: zhe4 li3 }
+  那儿: { simp: 那里, trad: 那裡, pinyin: na4 li3 }
+  有空儿: { simp: 有空, trad: 有空, pinyin: you3 kong4 }
+  一会儿: { simp: 一会, trad: 一會, pinyin: yi1 hui3, note: "Taiwan reads 會 here as huǐ" }
+  一块儿: { simp: 一起, trad: 一起, pinyin: yi1 qi3 }
+  好玩儿: { simp: 好玩, trad: 好玩, pinyin: hao3 wan2 }
+  玩儿: { simp: 玩, trad: 玩, pinyin: wan2 }
+  小孩儿: { simp: 小孩, trad: 小孩, pinyin: xiao3 hai2 }
