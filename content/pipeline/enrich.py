@@ -18,6 +18,7 @@ from . import jsonio, registry
 from .fetch import cache_path
 from .paths import AUTHORED, BUILD
 from .pinyin import loose_key, normalize_numbered, to_zhuyin
+from .plan import word_index
 
 HAN = re.compile(r"[㐀-鿿豈-﫿]")
 # Senses a learner card should not show (CC-CEDICT carries slang, vulgar and archaic senses).
@@ -87,8 +88,18 @@ def tw_authored() -> dict:
     }
 
 
+def authored_meanings(words: list[dict]) -> dict[str, list[str]]:
+    """Word id → learner glosses from meanings.yaml. An unknown or ambiguous key fails the build."""
+    data = yaml.safe_load((AUTHORED / "meanings.yaml").read_text(encoding="utf-8"))
+    idx = word_index(words)
+    if bad := [k for k in data if k not in idx]:
+        raise SystemExit(f"enrich: meanings.yaml has unknown or ambiguous words {bad} (use simp|pinyin)")
+    return {idx[k]["id"]: v for k, v in data.items()}
+
+
 def run() -> None:
     words = jsonio.load(BUILD / "words.normalized.json")
+    glosses = authored_meanings(words)
     s2tw = opencc.OpenCC("s2tw")
     tw_pr = cedict_taiwan()
     tw = tw_authored()
@@ -96,7 +107,7 @@ def run() -> None:
 
     trad_report = []
     for w in words:
-        w["meanings"] = clean_meanings(w["meanings"])
+        w["meanings"] = glosses.get(w["id"]) or clean_meanings(w["meanings"])
         w["trad"] = tw["trad"].get((w["simp"], w["pinyin"])) or s2tw.convert(w["simp"])
         if w["trad"] != w["sourceTrad"]:
             trad_report.append((w["simp"], w["trad"], w["sourceTrad"]))

@@ -26,9 +26,49 @@ readings:
   告诉: gao4 su4
   漂亮: piao4 liang4
   明白: ming2 bai2
+  休息: xiu1 xi2
+  知识: zhi1 shi4
+  日期: ri4 qi2
+  有时候: you3 shi2 hou4
+  男朋友: nan2 peng2 you3
+  女朋友: nü3 peng2 you3
+  # HSK 2
+  学期: xue2 qi2
+  假期: jia4 qi2
+  成绩: cheng2 ji1
+  便宜: pian2 yi2
+  清楚: qing1 chu3
+  故事: gu4 shi4
+  事情: shi4 qing2
+  舒服: shu1 fu2
+  太阳: tai4 yang2
+  态度: tai4 du4
+  味道: wei4 dao4
+  眼睛: yan3 jing1
+  月亮: yue4 liang4
+  星星: xing1 xing1
+  照顾: zhao4 gu4
+  答应: da1 ying4
+  商量: shang1 liang2
+  凉快: liang2 kuai4
+  道理: dao4 li3
+  好处: hao3 chu4
+  坏处: huai4 chu4
+  笑话: xiao4 hua4
+  有意思: you3 yi4 si1
+  不好意思: bu4 hao3 yi4 si1
+  交朋友: jiao1 peng2 you3
+  老朋友: lao3 peng2 you3
+  那时候: na4 shi2 hou4
+  这时候: zhe4 shi2 hou4
+  小时候: xiao3 shi2 hou4
+  一部分: yi1 bu4 fen4
 
 trad:
   干 gan1: 乾
+  面 mian4: 麵  # taught as "noodles"; 面 "face, side" keeps 面
+  周 zhou1: 週
+  表 biao3: 錶  # taught as "watch"
 
 terms:
   出租车: { simp: 计程车, trad: 計程車, pinyin: ji4 cheng2 che1 }
@@ -56,3 +96,29 @@ terms:
   好玩儿: { simp: 好玩, trad: 好玩, pinyin: hao3 wan2 }
   玩儿: { simp: 玩, trad: 玩, pinyin: wan2 }
   小孩儿: { simp: 小孩, trad: 小孩, pinyin: xiao3 hai2 }
+  女孩儿: { simp: 女孩, trad: 女孩, pinyin: nü3 hai2 }
+  男孩儿: { simp: 男孩, trad: 男孩, pinyin: nan2 hai2 }
+  面条儿: { simp: 面条, trad: 麵條, pinyin: mian4 tiao2 }
+  没事儿: { simp: 没事, trad: 沒事, pinyin: mei2 shi4 }
+  一下儿: { simp: 一下, trad: 一下, pinyin: yi1 xia4 }
+  有点儿: { simp: 有点, trad: 有點, pinyin: you3 dian3 }
+  有一点儿: { simp: 有一点, trad: 有一點, pinyin: you3 yi1 dian3 }
+  快点儿: { simp: 快点, trad: 快點, pinyin: kuai4 dian3 }
+  不一会儿: { simp: 不一会, trad: 不一會, pinyin: bu4 yi1 hui3 }
+  那会儿: { simp: 那时候, trad: 那時候, pinyin: na4 shi2 hou4 }
+  画儿: { simp: 画, trad: 畫, pinyin: hua4 }
+  笑话儿: { simp: 笑话, trad: 笑話, pinyin: xiao4 hua4 }
+  干活儿: { simp: 做事, trad: 做事, pinyin: zuo4 shi4 }
+  # HSK 2 words with a different everyday term in Taiwan.
+  公共汽车: { simp: 公车, trad: 公車, pinyin: gong1 che1 }
+  地铁站: { simp: 捷运站, trad: 捷運站, pinyin: jie2 yun4 zhan4 }
+  普通话: { simp: 国语, trad: 國語, pinyin: guo2 yu3 }
+  计算机: { simp: 电脑, trad: 電腦, pinyin: dian4 nao3 }
+  方便面: { simp: 泡面, trad: 泡麵, pinyin: pao4 mian4 }
+  快餐: { simp: 速食, trad: 速食, pinyin: su4 shi2 }
+  外卖: { simp: 外送, trad: 外送, pinyin: wai4 song4, note: "外帶 is takeout you collect yourself" }
+  做饭: { simp: 煮饭, trad: 煮飯, pinyin: zhu3 fan4 }
+  信号: { simp: 讯号, trad: 訊號, pinyin: xun4 hao4 }
+  水平: { simp: 水准, trad: 水準, pinyin: shui3 zhun3, note: "In Taiwan 水平 means 'horizontal'" }
+  照相: { simp: 拍照, trad: 拍照, pinyin: pai1 zhao4 }
+  千克: { simp: 公斤, trad: 公斤, pinyin: gong1 jin1 }

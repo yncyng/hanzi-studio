@@ -3,6 +3,7 @@
 import pytest
 
 from pipeline import jsonio
+from pipeline.enrich import authored_meanings
 from pipeline.normalize import load_overrides
 from pipeline.paths import BUILD
 from pipeline.pinyin import to_zhuyin
@@ -49,6 +50,12 @@ def test_known_readings(built):
         ("吧", "ba5"),
     ]:
         assert key in by
+
+
+def test_authored_glosses_replace_misleading_first_senses(built):
+    words, _, _ = built
+    assert authored_meanings(words)
+    assert next(w for w in words if w["simp"] == "药")["meanings"] == ["medicine"]
 
 
 def test_zhuyin_agrees_with_source_bopomofo():

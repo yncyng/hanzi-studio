@@ -112,7 +112,7 @@ The official totals are 500, 772 and 973 words. The small differences come from 
 Stage (HSK 1, 2, 3) → Lesson (~8 words) → Items (words, characters, 1 grammar point, sentences)
 ```
 
-- **About 8 words per lesson.** HSK 1 has about 63 lessons and HSK 2 about 94. HSK 3 will have about 120 (v2).
+- **About 8 words per lesson.** HSK 1 has 63 lessons and HSK 2 has 92. HSK 3 will have about 120 (v2).
 - The lessons are strictly sequential, but you can run ahead of the 1-lesson-a-day pace as long as the backlog rule (§8.3) allows.
 - **Ordering rules**, which the lesson validator checks:
   1. Components before compounds: a character's components are taught before the character, where they are themselves HSK characters (口 before 吃).
@@ -281,7 +281,7 @@ type EventType =
   | 'card.suspend' | 'card.unsuspend'
   | 'lesson.start' | 'lesson.complete'   // { lessonId }
   | 'items.markKnown'       // { itemIds[] }
-  | 'practice.attempt'      // { kind: 'sentence-bank' | 'sentence-fill' | 'sentence-trans' | 'tone-single' | 'tone-pair' | 'trace' | 'zhuyin-*', itemId, correct, errorTags[], responseMs }
+  | 'practice.attempt'      // { kind: 'sentence-bank' | 'sentence-fill' | 'sentence-trans' | 'tone-single' | 'tone-pair' | 'trace' | 'word-reading' | 'word-listen' | 'zhuyin-*', itemId, correct, errorTags[], responseMs }
   | 'activity.tick'         // { activeMs }  (batched every 15 s)
   | 'settings.change'       // { key, value }
   | 'content.migrate';      // { from, to, remap }
@@ -484,7 +484,7 @@ T1 vermilion, T2 ochre, T3 jade, T4 indigo, T5 (neutral) grey. The hex values ar
   3. `pinyinTW`, where one exists (§12).
   4. 儿化 (the "-r" ending): accepted as the data writes it.
 - **Feedback:** each syllable is compared separately, and a wrong syllable gets error tags (`initial`, `final` or `tone`) that feed remediation.
-- **Several readings:** a card always tests the reading of *that word*. Single characters with several readings are never tested on their own.
+- **Several readings:** a card always tests the reading of *that word*. Where two taught words share the same hanzi (长 cháng / zhǎng), the reading card also shows the meaning and the meaning card also shows the pinyin, so you know which one is asked. Single characters with several readings are never tested on their own.
 
 ## 12. Taiwan layer
 
@@ -589,12 +589,13 @@ No manual data entry. Everything is either fetched from a pinned source or autho
    - frequency ranks
    - OpenCC traditional forms (s2tw) and the `tradDiffers` flag
    - zhuyin
+   - learner glosses: `authored/meanings.yaml` replaces the CC-CEDICT meanings where their first sense is rare or misleading (药 "leaf of the iris")
 4. **plan:** read the authored `lessons/hsk{N}.yaml` (word IDs per lesson, theme, grammar) and check the ordering rules (§4.2).
 5. **sentences:**
    - Read the authored `sentences/hsk{N}/*.yaml`.
    - Add Tatoeba candidates that pass the vocabulary check.
    - Segment with jieba using a custom dictionary of all HSK words, then apply any curated `tokens` overrides.
-6. **convert:** generate the traditional sentences with OpenCC `s2twp`, then run a `t2s` round-trip check; mismatches go to a review report.
+6. **convert:** generate the traditional sentences with OpenCC `s2twp`, then run a `t2s` round-trip check and a check that each word's own traditional form is in the sentence; mismatches go to a review report.
 7. **validate** (fails the build):
    - every HSK word is in exactly one lesson
    - every sentence word is known by `minLessonIndex`

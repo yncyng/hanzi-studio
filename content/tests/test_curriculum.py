@@ -16,12 +16,13 @@ def test_parse_line_handles_homograph_tokens_and_alternatives():
     assert alts == [["他", "在", "家", "还"]]
 
 
-def test_every_hsk1_word_in_exactly_one_lesson():
-    words = [w for w in jsonio.load(BUILD / "words.planned.json") if w["hsk3"] == 1]
-    lessons = [x for x in jsonio.load(BUILD / "lessons.json") if x["stage"] == 1]
+@pytest.mark.parametrize(("stage", "n_words", "n_lessons"), [(1, 511, 63), (2, 754, 92)])
+def test_every_word_in_exactly_one_lesson(stage, n_words, n_lessons):
+    words = [w for w in jsonio.load(BUILD / "words.planned.json") if w["hsk3"] == stage]
+    lessons = [x for x in jsonio.load(BUILD / "lessons.json") if x["stage"] == stage]
     placed = [wid for x in lessons for wid in x["wordIds"]]
-    assert len(placed) == len(set(placed)) == len(words) == 511
-    assert len(lessons) == 63
+    assert len(placed) == len(set(placed)) == len(words) == n_words
+    assert len(lessons) == n_lessons
 
 
 def test_no_sentence_uses_a_word_before_its_lesson():
@@ -32,6 +33,5 @@ def test_no_sentence_uses_a_word_before_its_lesson():
 
 def test_at_most_one_grammar_point_per_lesson_and_five_sentences():
     for x in jsonio.load(BUILD / "lessons.json"):
-        if x["stage"] == 1:
-            assert len(x["sentenceIds"]) >= 5
-            assert isinstance(x.get("grammarId"), (str, type(None)))
+        assert len(x["sentenceIds"]) >= 5
+        assert isinstance(x.get("grammarId"), (str, type(None)))

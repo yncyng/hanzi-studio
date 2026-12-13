@@ -38,9 +38,7 @@ export function Path() {
             </div>
             <hr className="rule-gold mb-2 mt-3" />
             {lessons.length === 0 ? (
-              <p className="py-4 text-ink-700">
-                {ch.stage === 2 ? 'Unlocks when HSK 1 is complete (content arrives with M14).' : 'Not part of v1.'}
-              </p>
+              <p className="py-4 text-ink-700">Not part of v1.</p>
             ) : (
               <div className="grid grid-cols-2 gap-x-10">
                 {lessons.map((l) => {
