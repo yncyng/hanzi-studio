@@ -33,32 +33,28 @@ export function Path() {
                 {ch.title} <span className="text-base text-ink-700">· {ch.sub}</span>
               </h2>
               <span className="text-sm text-ink-700 tabular-nums">
-                {lessons.length ? `${done} / ${lessons.length} lessons` : 'Locked'}
+                {done} / {lessons.length} lessons
               </span>
             </div>
             <hr className="rule-gold mb-2 mt-3" />
-            {lessons.length === 0 ? (
-              <p className="py-4 text-ink-700">The words are in the Library already. Lessons are being written.</p>
-            ) : (
-              <div className="grid grid-cols-2 gap-x-10">
-                {lessons.map((l) => {
-                  const state = stateOf(l.id, l.wordIds);
-                  return (
-                    <LessonNode
-                      key={l.id}
-                      index={l.index}
-                      title={l.title}
-                      state={state}
-                      preview={l.wordIds
-                        .slice(0, 6)
-                        .map((w) => content.words.get(w)!.simp)
-                        .join(' ')}
-                      onOpen={() => nav(state === 'available' ? `/lesson/${l.id}` : `/library?lesson=${l.id}`)}
-                    />
-                  );
-                })}
-              </div>
-            )}
+            <div className="grid grid-cols-2 gap-x-10">
+              {lessons.map((l) => {
+                const state = stateOf(l.id, l.wordIds);
+                return (
+                  <LessonNode
+                    key={l.id}
+                    index={l.index}
+                    title={l.title}
+                    state={state}
+                    preview={l.wordIds
+                      .slice(0, 6)
+                      .map((w) => content.words.get(w)!.simp)
+                      .join(' ')}
+                    onOpen={() => nav(state === 'available' ? `/lesson/${l.id}` : `/library?lesson=${l.id}`)}
+                  />
+                );
+              })}
+            </div>
           </section>
         );
       })}
