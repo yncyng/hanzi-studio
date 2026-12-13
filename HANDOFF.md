@@ -1,8 +1,8 @@
 # Hanzi Studio — Session handoff
 
-Written 2026-12-13 at the end of the overnight run that finished v1. `SPEC.md` and `ROADMAP.md` remain the source of truth; `RESEARCH.md` records the implementation choices, and `OVERNIGHT_REPORT.md` lists everything this run did.
+Written 2026-12-13, updated the same day after v2-M1 part 2 (HSK 3 lessons). `SPEC.md` and `ROADMAP.md` remain the source of truth; `RESEARCH.md` records the implementation choices, and `OVERNIGHT_REPORT.md` lists everything this run did.
 
-**Where things stand:** v1 is built: **M0–M16 are complete in code and pass every automated check.** HSK 1 and 2 can be studied end to end. `v1.0.0` is **not tagged**: ROADMAP M16 wants your restore drill first (`LIVE_TESTING.md` G13).
+**Where things stand:** v1 is built and merged (PRs #4–#7). **v2-M1 is complete in code on `v2-m1-hsk3-lessons`:** HSK 1, 2 and 3 can be studied end to end. `v1.0.0` is **not tagged**: the v2 word list was merged before the tag, so tag the commit before PR #7 (`b7a4193`) if you still want a v1 tag, after your restore drill (`LIVE_TESTING.md` G13).
 
 ---
 
@@ -10,14 +10,13 @@ Written 2026-12-13 at the end of the overnight run that finished v1. `SPEC.md` a
 
 | Branch | Base | Contents | PR |
 |---|---|---|---|
-| `m14-hsk2-content` | `main` | HSK 2 content and audio | pushed, **PR not opened** |
-| `m15-zhuyin` | `m14-hsk2-content` | Zhuyin & 大千 module | pushed, **PR not opened** |
-| `m16-hardening` | `m15-zhuyin` | Hardening, release checks, the v1 docs | pushed, **PR not opened** |
-| `v2-m1-hsk3-words` | `m16-hardening` | v2-M1 part 1: HSK 3 words; the latest docs | pushed, **PR not opened** |
+| `m14-hsk2-content` | `main` | HSK 2 content and audio | merged ([#4](https://github.com/yncyng/hanzi-studio/pull/4)) |
+| `m15-zhuyin` | `main` | Zhuyin & 大千 module | merged ([#5](https://github.com/yncyng/hanzi-studio/pull/5)) |
+| `m16-hardening` | `main` | Hardening, release checks, the v1 docs | merged ([#6](https://github.com/yncyng/hanzi-studio/pull/6)) |
+| `v2-m1-hsk3-words` | `main` | v2-M1 part 1: HSK 3 words | merged ([#7](https://github.com/yncyng/hanzi-studio/pull/7)) |
+| `v2-m1-hsk3-lessons` | `main` | v2-M1 part 2: HSK 3 lessons, grammar, sentences, audio | PR: see `OVERNIGHT_REPORT.md` §2 |
 
-- **Why no PRs:** `gh` isn't installed on this PC and GitHub isn't signed in in the app's browser. `OVERNIGHT_REPORT.md` §2 has one link per PR that opens GitHub's form already filled in.
-- **CI hasn't run on these branches yet**: it runs on pull requests and on `main`. Everything CI runs passed locally.
-- **Merge in order**: M14, M15, M16, then the v2 branch. After merging one, change the next PR's base to `main`.
+- **CI** retries a failed e2e test once (`playwright.config.ts`); a retried pass shows as "flaky" in the log.
 - Earlier work (M0–M13 and the review fixes) is on `main` through PRs [1](https://github.com/yncyng/hanzi-studio/pull/1), [2](https://github.com/yncyng/hanzi-studio/pull/2) and [3](https://github.com/yncyng/hanzi-studio/pull/3).
 
 ## 1. Completed work
@@ -128,9 +127,18 @@ Written 2026-12-13 at the end of the overnight run that finished v1. `SPEC.md` a
 - `STAGES = (1, 2, 3)` in `pipeline/paths.py` (was `STAGES_IN_V1`). 961 words, 899 characters in total, 300 handwriting characters. HSK 1–2 output is unchanged.
 - Words without a lesson have no `lessonId`. `content.taughtWords` counts only taught words, for "words learned" totals.
 
+### v2-M1 part 2 — HSK 3 lessons (branch `v2-m1-hsk3-lessons`)
+- `content/authored/lessons/hsk3.yaml`: **118 lessons** (global 156–273) with all 961 words. The component rule pulled 木头, 土, 石头, 皮, 台, 母亲, 羊, 足够 and 曾经 early (标, 城, 破, 被, 始, 每, 群, 跳 and 增 need them).
+- `grammar/hsk3.yaml`: **53 points** covering every level 3 row of the outline (131–211).
+- `sentences/hsk3/l001-024 … l097-118.yaml`: **1,991 sentences** with the grammar examples, 15–18 per lesson. Every rule passes.
+- `tw_variants.yaml`: 23 Taiwan readings (關係 guānxì, 消息 xiāoxí …), 12 Taiwan terms (冷氣, 網際網路, 身分證 …) and the traditional forms 隻, 鐘, 揹.
+- `trad_overrides.yaml`: 47 HSK 3 sentences where s2twp swapped in a Taiwan IT term (裝置, 儲存, 檔案) or the wrong sense (物件, 支援, 髮). The review report is empty.
+- App: the HSK 3 chapter text on Path, the audio pack name, an e2e for HSK 3 unlocking after HSK 2, and HSK 3 in `test_curriculum.py`. SPEC §4 has the lesson count.
+
 ## 2. Verification status
 
 **Working (automated):**
+- Checks on `v2-m1-hsk3-lessons` (2026-12-13): ruff, format, 35 pytest, `pipeline all` reproduces the committed files, typecheck, lint, 137 unit tests, 25 e2e. First load 0.87 s (budget 2 s; HSK 3 adds 1.4 MB of JSON), card change 16 ms (budget 50 ms).
 - Unit tests (137): domain rules for §7.2, §7.3, §7.4, §8.3, §11.3, §13, §14, search, retention, IDs, and replay determinism.
 - E2E (24, `app/e2e/`):
   - shell and routes; the styleguide
@@ -145,7 +153,7 @@ Written 2026-12-13 at the end of the overnight run that finished v1. `SPEC.md` a
   - a seeded 30-day history in Stats
   - an audio pack works offline
   - the Taiwan toggle, traditional tiles and the Taiwan term
-  - HSK 2 unlocking after HSK 1, and the homograph cue
+  - HSK 2 unlocking after HSK 1, HSK 3 unlocking after HSK 2, and the homograph cue
   - the zhuyin module: all three drills, completion, no review events
   - tracing audio, the review-log export, the Licences page
   - axe on 20 routes, offline use, the restore drill, the load and card-transition budgets
@@ -156,8 +164,9 @@ Written 2026-12-13 at the end of the overnight run that finished v1. `SPEC.md` a
 - Paused lessons and sessions keep their place only until the tab closes or reloads (in memory). A lesson paused during its sentence step restarts that step.
 - If a save fails, a red banner stays up until dismissed. Reopening the lesson or card repeats the lost answer; reloading instead loses a paused lesson's place.
 - The manual test pass is `LIVE_TESTING.md`; new steps are marked 🆕.
-- Nobody has listened to the 1,508 HSK 2 clips. Their lengths look normal, which is all a machine check can say.
-- The HSK 2 sentences, grammar notes and glosses were written and checked by Claude only. ROADMAP M14 asks you to skim the lesson plan and sample 30 sentences.
+- Nobody has listened to the 1,508 HSK 2 clips or the 1,991 HSK 3 clips. Their lengths look normal, which is all a machine check can say.
+- The HSK 2 and HSK 3 sentences, grammar notes and glosses were written and checked by Claude only. Skim the lesson plans and sample 30 sentences of each (`LIVE_TESTING.md` H7).
+- The shell or Path e2e can time out once on a cold start while the preview server builds (seen once on CI and once locally; never on a rerun). CI retries once.
 - The TW voice is still undecided (`content/reports/breezyvoice.md`), so Taiwan mode uses the CN voice.
 - The onboarding audio step is text only; packs are downloaded in Settings → Audio.
 - The font CSS path is pinned to `/content/v1/` in `index.html` (a `shortcut:` comment marks it); move it to the loader when the content version bumps.
@@ -227,39 +236,35 @@ Written 2026-12-13 at the end of the overnight run that finished v1. `SPEC.md` a
 
 ## 4. Exact pickup point
 
-**Yours, before tagging v1.0.0:**
-1. Open and merge the M14–M16 PRs in order (§0). Tag v1.0.0 **before** merging the v2 branch.
-2. Do the restore drill (`LIVE_TESTING.md` G13) and the checks only a person can do (section 3).
-3. Confirm the app code licence (MIT).
-4. Then: `git tag v1.0.0` and `git push origin v1.0.0`.
+**v2-M1 is done in code.** Branch `v2-m1-hsk3-lessons` is pushed; its PR is not open yet (link in `OVERNIGHT_REPORT.md` §2).
 
-**Next build work: finish ROADMAP v2-M1, HSK 3 content.** Part 1 (words, characters, glosses, word audio) is done on `v2-m1-hsk3-words`. Still to write, on a branch from it:
-- `lessons/hsk3.yaml`: about 120 lessons with all **961** words. Lesson numbers restart at 1 in the file; the global index continues from 155.
-- `grammar/hsk3.yaml`: from the level 3 rows of `hsk30-grammar.csv` (row 131 onwards).
-- `sentences/hsk3/*.yaml`: at least 5 per lesson, every new word in at least 2 sentences within 4 lessons, known words only.
-- HSK 3 entries in `tw_variants.yaml`, then audio (`tts` → `audio` → `emit`).
-- Update the HSK 3 chapter text in `Path.tsx` and the pack name in `AudioSettings.tsx`, and add HSK 3 to `e2e/path.spec.ts` and `test_curriculum.py`.
+**Yours:**
+1. Open and merge the `v2-m1-hsk3-lessons` PR once CI is green.
+2. If you want a v1 tag: `git tag v1.0.0 b7a4193` (main after M16, before the HSK 3 words), then `git push origin v1.0.0`. Do the restore drill (`LIVE_TESTING.md` G13) first.
+3. `LIVE_TESTING.md` section H, especially H7 (read 30 HSK 3 sentences) and a listen to some HSK 3 clips.
+4. Confirm the app code licence (MIT).
 
-**What worked for HSK 2:**
+**What's next needs you first.** No v2 milestone after M1 can start on Claude's own:
+- **v2-M2 (personal FSRS weights)** needs about 1,000 real reviews in your log.
+- **v2-M3 (dark theme)** needs the colour values: the spec names the look but not the values.
+- **v2-M4 onwards** needs a Supabase project, which only you can approve.
+
+**What worked for HSK 2 and 3 content:**
 - Write the whole lesson plan first. The plan stage fails while any word is unplaced, so list the leftovers with a short script and place them before writing sentences.
-- Watch the component rule: 近 needs 斤, 够 and 狗 need 句, 油 needs 由. One character can force a whole word into an early lesson.
-- Write sentences in batches of about 24 lessons, 10–16 each, and run `plan` then `sentences` after each batch. Filter the errors to the lessons written so far.
-- Homographs in sentences need `simp|pinyin`, except that a bare word now means its lowest-level reading: 了 is le, so write `了|liao3` for the other one.
-- Trial runs add sentence IDs to `registry/ids.json`. Before committing, restore that file from git and run `pipeline all` once, so it holds only final sentences.
-- Read `reports/convert-review.md`, and fix real errors in `trad_overrides.yaml`.
+- Watch the component rule (近 needs 斤; in HSK 3, 被 and 破 need 皮, 开始 needs 台, 每 needs 母亲).
+- Write sentences in batches of about 24 lessons and validate after each. Homographs need `simp|pinyin` with the pinyin written without spaces (`起来|qi5lai5`, `精神|jing1shen2`); a bare word means its lowest-level reading. `一下` is written `一下儿`.
+- Never put ": " in an English gloss: YAML reads the line as a mapping.
+- Trial runs add sentence IDs to `registry/ids.json`. Before committing, restore that file from git and run `pipeline all` once.
+- Read `reports/convert-review.md` and fix real errors in `trad_overrides.yaml`. For HSK 3 most were s2twp swapping in Taiwan IT terms.
 
 ### Ready-to-paste prompt for the next session
 ```
 Read HANDOFF.md, SPEC.md, ROADMAP.md and LIVE_TESTING.md in D:\Hanzi Studio\hanzi-studio. Keep
-Ponytail full active. Finish ROADMAP v2-M1 on a new branch v2-m1-hsk3-lessons, created from
-v2-m1-hsk3-words (or from main if it is merged). Follow HANDOFF §4: author lessons/hsk3.yaml
-(~120 lessons, all 961 words, component-first rule), grammar/hsk3.yaml (official level 3 rows),
-sentences/hsk3/*.yaml (>= 5 per lesson, every new word in >= 2 sentences within 4 lessons, only
-known words) and HSK 3 tw_variants, in batches with the validator after each. Make
-`uv run pipeline all` pass, generate audio (tts -> audio -> emit), check Path unlocks HSK 3 after
-HSK 2 and extend the e2e. Run all checks (typecheck, lint, vitest, playwright, ruff, pytest,
-pipeline determinism), do a Ponytail review of the diff, fix what it finds, commit, push and open
-a PR. Keep HANDOFF.md, LIVE_TESTING.md and OVERNIGHT_REPORT.md current.
+Ponytail full active. Start ROADMAP v2-M3 (dark "lacquer" theme) on a new branch from main, using
+these colour values: <paste the values you chose>. Add dark tokens to app/src/design/tokens.css,
+a theme setting, and extend tests/contrast.test.ts to both themes. Run all checks, do a Ponytail
+review, commit, push and prepare the PR. Keep HANDOFF.md, LIVE_TESTING.md and OVERNIGHT_REPORT.md
+current.
 ```
 
 ### v2 notes for later milestones

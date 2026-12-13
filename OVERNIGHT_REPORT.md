@@ -1,5 +1,18 @@
 # Overnight report — 2026-12-13
 
+## Update: v2-M1 finished (same day, later session)
+
+**v2-M1 is done in code** on branch `v2-m1-hsk3-lessons`, pushed. HSK 3 now has 118 lessons, 53 grammar points and 1,991 sentences with audio, and unlocks on Path after HSK 2. Every check passes locally. **The PR is not open yet:** `gh` still isn't installed. This link opens GitHub's form already filled in:
+
+**[Open the v2-M1 part 2 PR](https://github.com/yncyng/hanzi-studio/compare/main...v2-m1-hsk3-lessons?quick_pull=1&title=v2-M1%20(part%202)%3A%20HSK%203%20lessons%2C%20grammar%2C%20sentences%20and%20audio&body=Finishes%20ROADMAP%20v2-M1%3A%20HSK%203%20can%20be%20studied%20end%20to%20end.%20Path%20unlocks%20it%20after%20HSK%202.%0A%0A**Base%3A**%20%60main%60.%0A%0A%23%23%20Changes%0A-%20118%20HSK%203%20lessons%20(156%E2%80%93273)%20with%20all%20961%20words.%20The%20component%20rule%20passes.%0A-%2053%20grammar%20points%20covering%20every%20level%203%20row%20of%20the%20HSK%203.0%20outline%20(131%E2%80%93211).%0A-%201%2C991%20sentences%20with%20audio%20(0%20clips%20missing).%20Every%20word%20is%20in%20at%20least%202%20sentences%20within%204%20lessons%2C%20and%20only%20taught%20words%20are%20used.%0A-%20Taiwan%3A%2023%20readings%20(%E9%97%9C%E4%BF%82%20gu%C4%81nx%C3%AC%2C%20%E6%B6%88%E6%81%AF%20xi%C4%81ox%C3%AD)%2C%2012%20terms%20(%E5%86%B7%E6%B0%A3%2C%20%E7%B6%B2%E9%9A%9B%E7%B6%B2%E8%B7%AF%2C%20%E8%BA%AB%E5%88%86%E8%AD%89)%2C%20traditional%20%E9%9A%BB%2C%20%E9%90%98%2C%20%E6%8F%B9.%2047%20sentence%20overrides%20where%20OpenCC%20swapped%20in%20IT%20terms%20(%E8%A3%9D%E7%BD%AE%2C%20%E5%84%B2%E5%AD%98)%20or%20the%20wrong%20sense%20(%E7%89%A9%E4%BB%B6%2C%20%E6%94%AF%E6%8F%B4).%0A-%20Path%20shows%20the%20HSK%203%20chapter%2C%20with%20a%20new%20e2e%20for%20unlocking.%20The%20audio%20pack%20is%20now%20%22HSK%203%20words%20and%20sentences%22.%0A-%20%60hsk1.json%60%20and%20%60hsk2.json%60%20are%20unchanged.%0A%0A%23%23%20SPEC%20changes%0A%C2%A74.2%20lesson%20count%20(HSK%203%20has%20118).%0A%0A%23%23%20Screenshot%0A%60app%2Fscreenshots%2Fpath-hsk3.png%60%0A%0A%23%23%20Verified%20locally%0Aruff%2C%2035%20pytest%2C%20%60pipeline%20all%60%20reproduces%20the%20committed%20files%2C%20typecheck%2C%20lint%2C%20137%20unit%20tests%2C%2025%20e2e.%20First%20load%200.87%20s%20(budget%202%20s).%0A%0A%23%23%20Not%20verified%0ANobody%20has%20listened%20to%20the%20new%20clips%2C%20and%20only%20Claude%20has%20read%20the%20sentences.%20LIVE_TESTING.md%20section%20H.%0A%0A%F0%9F%A4%96%20Generated%20with%20%5BClaude%20Code%5D(https%3A%2F%2Fclaude.com%2Fclaude-code))**
+
+- The four earlier PRs are merged (#4–#7). The v2 word list went in before a `v1.0.0` tag; to tag v1 anyway, use `b7a4193` (HANDOFF §4).
+- CI now retries a failed e2e test once. The shell-test timeout you saw on M14 never reproduced locally in 45 runs; it looks like a slow cold start.
+- **To check by hand:** `LIVE_TESTING.md` section H, especially reading 30 HSK 3 sentences (H7) and listening to some clips. Only Claude has read them.
+- **Next milestones need you first:** v2-M2 needs about 1,000 real reviews, v2-M3 needs the dark-theme colours, v2-M4 needs a Supabase project.
+
+---
+
 v1 is finished in code: M14, M15 and M16 are built, reviewed, tested and pushed. The first slice of v2 is too: the HSK 3 word list. **The pull requests are not open yet**, and **v1.0.0 is not tagged**. Both need you (§2 and §6).
 
 ## 1. What was built
@@ -13,7 +26,7 @@ v1 is finished in code: M14, M15 and M16 are built, reviewed, tested and pushed.
 
 Two things you wrote in `LIVE_TESTING.md` are done: the **tracing card with audio**, and the 🆕 / ⏳ **markers** for what to test next.
 
-## 2. Open the pull requests
+## 2. Open the pull requests (done: merged as #4–#7)
 
 `gh` isn't installed on this PC, and GitHub isn't signed in in the app's browser. I didn't take your saved git login to work around that. Each link opens GitHub's form with the title and description filled in. Open them in order, and merge in order.
 
