@@ -2,9 +2,9 @@
 
 ## Update 2: v2-M3 dark theme, and the pre-M4 test plan
 
-- **v2-M3 is done** on `v2-m3-dark-theme`, PR #9, stacked on #8. A "lacquer" dark theme: warm lacquer black, rice-paper cream text, cinnabar buttons with dark text, gilt hairlines. Choose it in **Settings** → **Study** → **Theme** (Light is the default; "Match the system" follows Windows).
+- **v2-M3 is done** on `v2-m3-dark-theme`. PR #9 merged into the HSK 3 branch 16 s after #8 had taken that branch into `main`, so **[PR #35](https://github.com/yncyng/hanzi-studio/pull/35) lands it on `main`**. A "lacquer" dark theme: warm lacquer black, rice-paper cream text, cinnabar buttons with dark text, gilt hairlines. Choose it in **Settings** → **Study** → **Theme** (Light is the default; "Match the system" follows Windows).
 - Every colour pair passes WCAG AA in both themes (unit test), and axe finds nothing on all 20 routes in either theme. Screenshots: `app/screenshots/dark-*.png`.
-- **PR #8 (HSK 3)** was already open; its CI is green. Merge #8, then #9.
+- **GitHub is organised by version:** milestones "Version 1" and "Version 2", labels `v1`/`v2`, one issue per ROADMAP milestone (#10–#34), every PR filed under its version. Open issues: #26 (v1 tag and restore drill), #28–#34 (rest of v2).
 - **`LIVE_TESTING.md` is now a full pass** for before M4: new sections on the dark theme, Library, shortcuts, Stats, every setting, onboarding variants, installing, keyboard-only use, several days of use, and a sign-off.
 - **Before M4** you need a Supabase account and project, Docker Desktop, and a few decisions. The list is in `HANDOFF.md` §4, "Before v2-M4".
 - **One finding:** the light theme's gold border on inputs is 2.7:1, under the 3:1 WCAG asks for control borders. It is the locked v1 colour, so I left it; say if you want it darker.

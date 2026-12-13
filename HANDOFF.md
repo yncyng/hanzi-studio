@@ -2,7 +2,7 @@
 
 Written 2026-12-13, last updated the same day after v2-M3 (dark theme). `SPEC.md` and `ROADMAP.md` remain the source of truth; `RESEARCH.md` records the implementation choices, and `OVERNIGHT_REPORT.md` lists everything this run did.
 
-**Where things stand:** v1 is built and merged (PRs #4–#7). **v2-M1 (HSK 3) is in PR #8, CI green. v2-M3 (dark theme) is on `v2-m3-dark-theme`, stacked on it.** HSK 1, 2 and 3 can be studied end to end, in a light or dark theme. v2-M2 waits for ~1,000 real reviews; v2-M4 waits for your Supabase setup (§4). `v1.0.0` is **not tagged**: the v2 word list was merged before the tag, so tag the commit before PR #7 (`b7a4193`) if you still want a v1 tag, after your restore drill (`LIVE_TESTING.md` G13).
+**Where things stand:** v1 is built and merged (PRs #4–#7). **v2-M1 (HSK 3) is merged (PR #8). v2-M3 (dark theme) lands on `main` with PR #35** (PR #9 merged into the HSK 3 branch after that branch had already gone into `main`). HSK 1, 2 and 3 can be studied end to end, in a light or dark theme. v2-M2 waits for ~1,000 real reviews; v2-M4 waits for your Supabase setup (§4). `v1.0.0` is **not tagged**: the v2 word list was merged before the tag, so tag the commit before PR #7 (`b7a4193`) if you still want a v1 tag, after your restore drill (`LIVE_TESTING.md` G13).
 
 ---
 
@@ -14,11 +14,13 @@ Written 2026-12-13, last updated the same day after v2-M3 (dark theme). `SPEC.md
 | `m15-zhuyin` | `main` | Zhuyin & 大千 module | merged ([#5](https://github.com/yncyng/hanzi-studio/pull/5)) |
 | `m16-hardening` | `main` | Hardening, release checks, the v1 docs | merged ([#6](https://github.com/yncyng/hanzi-studio/pull/6)) |
 | `v2-m1-hsk3-words` | `main` | v2-M1 part 1: HSK 3 words | merged ([#7](https://github.com/yncyng/hanzi-studio/pull/7)) |
-| `v2-m1-hsk3-lessons` | `main` | v2-M1 part 2: HSK 3 lessons, grammar, sentences, audio | [#8](https://github.com/yncyng/hanzi-studio/pull/8), CI green, **merge first** |
-| `v2-m3-dark-theme` | `v2-m1-hsk3-lessons` | v2-M3: dark "lacquer" theme, the full LIVE_TESTING pass, the M4 setup list | PR #9 (see `OVERNIGHT_REPORT.md`) |
+| `v2-m1-hsk3-lessons` | `main` | v2-M1 part 2: HSK 3 lessons, grammar, sentences, audio | merged ([#8](https://github.com/yncyng/hanzi-studio/pull/8)) |
+| `v2-m3-dark-theme` | `main` | v2-M3: dark "lacquer" theme, the full LIVE_TESTING pass, the M4 setup list | [#35](https://github.com/yncyng/hanzi-studio/pull/35), **merge this**; #9 merged into the wrong branch |
+
+**GitHub organisation:** milestones "Version 1" and "Version 2", labels `v1` and `v2`, and one issue per ROADMAP milestone (#10–#34). Every PR is under its version. Open: #26 (M16: restore drill and the `v1.0.0` tag), #28 (v2-M2), #29 (v2-M3, closes with #35), #30–#34 (v2-M4 to M8). When you start a milestone, its issue is the place for notes; PRs should say "Closes #N".
 
 - `gh` is installed now (`C:\Program Files\GitHub CLI\gh.exe`) and signed in.
-- After #8 merges, change #9's base to `main` (GitHub does it by itself if the merge deletes the branch).
+- **Stacked PRs:** merge the lower one, then check the upper one's base says `main` before merging it.
 
 - **CI** retries a failed e2e test once (`playwright.config.ts`); a retried pass shows as "flaky" in the log.
 - Earlier work (M0–M13 and the review fixes) is on `main` through PRs [1](https://github.com/yncyng/hanzi-studio/pull/1), [2](https://github.com/yncyng/hanzi-studio/pull/2) and [3](https://github.com/yncyng/hanzi-studio/pull/3).
@@ -255,7 +257,7 @@ Written 2026-12-13, last updated the same day after v2-M3 (dark theme). `SPEC.md
 **v2-M1 and v2-M3 are done in code.** PR #8 (HSK 3) is green; PR #9 (dark theme) is stacked on it.
 
 **Yours, in this order:**
-1. Merge PR #8, then PR #9 (after its CI is green).
+1. Merge PR #35 (after its CI is green). It lands the dark theme on `main`.
 2. Do the full live-testing pass in `LIVE_TESTING.md`, including the sign-off. Write notes in its section 4, then ask Claude to fix them **before** M4.
 3. Optional: `git tag v1.0.0 b7a4193` and `git push origin v1.0.0` for a v1 tag (main after M16). Do the restore drill (G13) first.
 4. Confirm the app code licence (MIT).
