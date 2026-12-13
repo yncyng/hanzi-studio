@@ -36,6 +36,7 @@ const draft: fc.Arbitrary<EventDraft> = fc.oneof(
       errorTags: fc.constant<string[]>([]),
       responseMs: fc.nat(9000),
       toneKey: fc.constantFrom('T1>T1', 'T3>T2', 'P3-3'),
+      symbols: fc.array(fc.tuple(fc.constantFrom('ㄅ', 'ˇ'), fc.boolean()), { maxLength: 3 }),
     }),
   }),
 );

@@ -281,7 +281,7 @@ type EventType =
   | 'card.suspend' | 'card.unsuspend'
   | 'lesson.start' | 'lesson.complete'   // { lessonId }
   | 'items.markKnown'       // { itemIds[] }
-  | 'practice.attempt'      // { kind: 'sentence-bank' | 'sentence-fill' | 'sentence-trans' | 'tone-single' | 'tone-pair' | 'trace' | 'word-reading' | 'word-listen' | 'zhuyin-*', itemId, correct, errorTags[], responseMs }
+  | 'practice.attempt'      // { kind: 'sentence-bank' | 'sentence-fill' | 'sentence-trans' | 'tone-single' | 'tone-pair' | 'trace' | 'word-reading' | 'word-listen' | 'zhuyin-symbol' | 'zhuyin-spell' | 'zhuyin-type', itemId, correct, errorTags[], responseMs, toneKey?, wordIds?, symbols? }
   | 'activity.tick'         // { activeMs }  (batched every 15 s)
   | 'settings.change'       // { key, value }
   | 'content.migrate';      // { from, to, remap }
@@ -297,7 +297,7 @@ type Facet = 'meaning' | 'reading' | 'listening' | 'writing' | 'tradReading';
 
 type DailyStat = { studyDay: string /* YYYY-MM-DD */; activeMs: number; reviews: number; newCards: number;
                    dueAtStart: number; dueCleared: boolean; streakCredit: boolean };
-type ToneStat  = { key: string /* "T3>T2" for single syllables, "P3-3" for pairs */; recent: boolean[] /* last 40 attempts */ };
+type ToneStat  = { key: string /* "T3>T2" for single syllables, "P3-3" for pairs, "Zㄅ" for a zhuyin symbol (last 10) */; recent: boolean[] /* last 40 attempts */ };
 type WeakItem  = { itemId: string; reasons: ('difficulty' | 'lapses' | 'sentence')[]; since: number };
 type LessonProgress = { lessonId: string; startedAt?: number; completedAt?: number };
 type Settings  = { key: string; value: unknown };
@@ -525,7 +525,7 @@ If it fails, Taiwan mode keeps the CN voice and shows Taiwan readings as text no
   - **EX-ZY-SYMBOL:** hear a sound and pick its symbol. This covers all 37 symbols plus the tone marks ˊ ˇ ˋ ˙.
   - **EX-ZY-SPELL:** given the pinyin, build the zhuyin spelling from symbol tiles.
   - **EX-ZY-TYPE:** type known words on an on-screen 大千 (standard) keyboard map that mirrors your physical keys. The app reads key codes, so it needs no operating-system input method.
-- Progress is tracked as practice attempts. Each of the 37 symbols gets a mastery score, and the module is done when every symbol is above 90% over its last 10 attempts.
+- Progress is tracked as practice attempts, which list each symbol asked for and whether it was right (`symbols`). Each of the 37 symbols gets a mastery score, and the module is done when every symbol is above 90% over its last 10 attempts. The tone marks are drilled and scored too, but don't count towards completion.
 
 ## 13. Remediation
 

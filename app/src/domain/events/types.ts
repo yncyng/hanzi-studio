@@ -48,6 +48,8 @@ export type PayloadByType = {
     responseMs: number;
     /** For tone drills: "T3>T2" (heard>answered) or "P3-3". */
     toneKey?: string;
+    /** For zhuyin drills: each symbol or tone mark asked for, and whether it was right (§12.4). */
+    symbols?: [string, boolean][];
     wordIds?: string[];
   };
   'activity.tick': { activeMs: number };

@@ -11,7 +11,13 @@ import { SentencePractice } from '../features/practice/SentencePractice';
 import { Path } from '../features/path/Path';
 import { Library, LibraryDetail } from '../features/library/Library';
 import { Stats } from '../features/stats/Stats';
-import { FreeWritingPage, Practice, ToneDrillPage, WeakSpotsPage } from '../features/practice/Practice';
+import {
+  FreeWritingPage,
+  Practice,
+  ToneDrillPage,
+  WeakSpotsPage,
+  ZhuyinDrillPage,
+} from '../features/practice/Practice';
 
 /** Dev-only pages: on in `npm run dev`, or in a built app after localStorage['hs.dev'] = '1'. */
 export const isDev = () => import.meta.env.DEV || localStorage.getItem('hs.dev') === '1';
@@ -25,6 +31,7 @@ const routes = [
   { path: '/practice/sentences', element: <SentencePractice /> },
   { path: '/practice/weak', element: <WeakSpotsPage /> },
   { path: '/practice/tones/:mode', element: <ToneDrillPage /> },
+  { path: '/practice/zhuyin/:mode', element: <ZhuyinDrillPage /> },
   { path: '/practice/write/:charId', element: <FreeWritingPage /> },
   { path: '/lesson/:id', element: <Lesson /> },
   {
