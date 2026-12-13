@@ -20,6 +20,9 @@ function logPointer(e: PointerEvent) {
   console.info(`[writing] pointerType: ${e.pointerType}`);
 }
 
+/** hanzi-writer takes literal colours, so read the current theme's token when the pad mounts. */
+const token = (name: string) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+
 const loader = (char: string, onLoad: (d: unknown) => void, onError: (e?: unknown) => void) => {
   fetch(strokeUrl(char))
     .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`no stroke data for ${char}`))))
@@ -83,10 +86,10 @@ export function WritingPad({
       padding: Math.round(size * 0.06),
       showOutline: mode !== 'write',
       showCharacter: mode === 'animate',
-      strokeColor: '#1F1A17',
-      outlineColor: '#E9DDC3',
-      highlightColor: '#B08D4C',
-      drawingColor: '#1F1A17',
+      strokeColor: token('--ink-900'),
+      outlineColor: token('--paper-200'),
+      highlightColor: token('--gold-500'),
+      drawingColor: token('--ink-900'),
       drawingWidth: Math.max(4, Math.round(size / 40)),
       strokeAnimationSpeed: 1,
       delayBetweenStrokes: 250,

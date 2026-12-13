@@ -3,7 +3,7 @@ import type { ReactNode } from 'react';
 const kinds = {
   info: 'border-gold-500 bg-paper-100 text-ink-900',
   warning: 'border-gold-500 bg-gold-300/40 text-ink-900',
-  error: 'border-lacquer-800 bg-lacquer-700 text-paper-50',
+  error: 'border-lacquer-800 bg-lacquer-700 text-on-accent',
 };
 
 export function Banner({

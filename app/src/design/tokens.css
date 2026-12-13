@@ -20,6 +20,7 @@
   --tone-3: #2f6b4f;
   --tone-4: #2e4a7d;
   --tone-5: #6b6057;
+  --on-accent: #fbf7ee; /* text and marks on lacquer, jade and umber fills */
 
   /* §17.3 shape and motion */
   --radius-control: 4px;
@@ -30,6 +31,33 @@
   --dur-base: 250ms;
 
   color-scheme: light;
+}
+
+/* v2-M3 dark "lacquer" theme: warm lacquer black, rice-paper cream text, cinnabar accents, gilt hairlines.
+   Accents are lighter here, so text on them (--on-accent) turns dark. Set by data-theme on <html>. */
+:root[data-theme='dark'] {
+  --lacquer-700: #d9654f;
+  --lacquer-800: #e77d66;
+  --lacquer-50: #2e1714;
+  --paper-50: #17110e;
+  --paper-100: #211915;
+  --paper-200: #352a22;
+  --gold-500: #86693b; /* lines and borders only, never text */
+  --gold-300: #5b4a2e;
+  --ink-900: #f1e6d0;
+  --ink-700: #d2c3a8;
+  --ink-500: #aa9a80;
+  --jade-600: #78bb95;
+  --umber-600: #cda58c;
+  --tone-1: #f08a68;
+  --tone-2: #d9ae5a;
+  --tone-3: #78bb95;
+  --tone-4: #93abe0;
+  --tone-5: #aa9a80;
+  --on-accent: #17110e;
+  --elevation-1: 0 1px 2px rgb(0 0 0 / 0.4);
+
+  color-scheme: dark;
 }
 
 @theme inline {
@@ -51,6 +79,7 @@
   --color-tone-3: var(--tone-3);
   --color-tone-4: var(--tone-4);
   --color-tone-5: var(--tone-5);
+  --color-on-accent: var(--on-accent);
 
   /* §17.2 type scale: 12 / 14 / 16 / 20 / 24 / 32 / 48 / 96 / 160 */
   --text-xs: 12px;
@@ -75,6 +104,7 @@ html,
 body {
   background: var(--paper-50);
   color: var(--ink-900);
+  accent-color: var(--lacquer-700); /* native checkboxes and sliders */
   font-family: var(--font-sans);
   font-size: 16px;
 }

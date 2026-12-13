@@ -90,7 +90,7 @@ export function AppDataProvider({ children }: { children: ReactNode }) {
 
   if (error)
     return (
-      <div role="alert" className="m-10 rounded-md border border-lacquer-800 bg-lacquer-700 p-6 text-paper-50">
+      <div role="alert" className="m-10 rounded-md border border-lacquer-800 bg-lacquer-700 p-6 text-on-accent">
         <div className="text-lg font-semibold">Hanzi Studio couldn’t start</div>
         <div className="mt-1">{error}</div>
       </div>
@@ -99,9 +99,29 @@ export function AppDataProvider({ children }: { children: ReactNode }) {
   return (
     <Ctx.Provider value={{ ...data, backup, persisted, backUp }}>
       <SaveErrorBanner />
+      <ThemeSync />
       {children}
     </Ctx.Provider>
   );
+}
+
+export type Theme = 'light' | 'dark' | 'system';
+
+/** v2-M3: puts the theme on <html>. The localStorage copy lets index.html apply it before the data loads. */
+function ThemeSync() {
+  const theme = useSetting<Theme>('theme', 'light');
+  useEffect(() => {
+    const mq = matchMedia('(prefers-color-scheme: dark)');
+    const apply = () => {
+      const t = theme === 'system' ? (mq.matches ? 'dark' : 'light') : theme;
+      document.documentElement.dataset.theme = t;
+      localStorage.setItem('hs.theme', t);
+    };
+    apply();
+    mq.addEventListener('change', apply);
+    return () => mq.removeEventListener('change', apply);
+  }, [theme]);
+  return null;
 }
 
 /** Above every screen, because lessons and sessions are full-screen. */

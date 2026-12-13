@@ -1,8 +1,8 @@
 # Hanzi Studio — Session handoff
 
-Written 2026-12-13, updated the same day after v2-M1 part 2 (HSK 3 lessons). `SPEC.md` and `ROADMAP.md` remain the source of truth; `RESEARCH.md` records the implementation choices, and `OVERNIGHT_REPORT.md` lists everything this run did.
+Written 2026-12-13, last updated the same day after v2-M3 (dark theme). `SPEC.md` and `ROADMAP.md` remain the source of truth; `RESEARCH.md` records the implementation choices, and `OVERNIGHT_REPORT.md` lists everything this run did.
 
-**Where things stand:** v1 is built and merged (PRs #4–#7). **v2-M1 is complete in code on `v2-m1-hsk3-lessons`:** HSK 1, 2 and 3 can be studied end to end. `v1.0.0` is **not tagged**: the v2 word list was merged before the tag, so tag the commit before PR #7 (`b7a4193`) if you still want a v1 tag, after your restore drill (`LIVE_TESTING.md` G13).
+**Where things stand:** v1 is built and merged (PRs #4–#7). **v2-M1 (HSK 3) is in PR #8, CI green. v2-M3 (dark theme) is on `v2-m3-dark-theme`, stacked on it.** HSK 1, 2 and 3 can be studied end to end, in a light or dark theme. v2-M2 waits for ~1,000 real reviews; v2-M4 waits for your Supabase setup (§4). `v1.0.0` is **not tagged**: the v2 word list was merged before the tag, so tag the commit before PR #7 (`b7a4193`) if you still want a v1 tag, after your restore drill (`LIVE_TESTING.md` G13).
 
 ---
 
@@ -14,7 +14,11 @@ Written 2026-12-13, updated the same day after v2-M1 part 2 (HSK 3 lessons). `SP
 | `m15-zhuyin` | `main` | Zhuyin & 大千 module | merged ([#5](https://github.com/yncyng/hanzi-studio/pull/5)) |
 | `m16-hardening` | `main` | Hardening, release checks, the v1 docs | merged ([#6](https://github.com/yncyng/hanzi-studio/pull/6)) |
 | `v2-m1-hsk3-words` | `main` | v2-M1 part 1: HSK 3 words | merged ([#7](https://github.com/yncyng/hanzi-studio/pull/7)) |
-| `v2-m1-hsk3-lessons` | `main` | v2-M1 part 2: HSK 3 lessons, grammar, sentences, audio | PR: see `OVERNIGHT_REPORT.md` §2 |
+| `v2-m1-hsk3-lessons` | `main` | v2-M1 part 2: HSK 3 lessons, grammar, sentences, audio | [#8](https://github.com/yncyng/hanzi-studio/pull/8), CI green, **merge first** |
+| `v2-m3-dark-theme` | `v2-m1-hsk3-lessons` | v2-M3: dark "lacquer" theme, the full LIVE_TESTING pass, the M4 setup list | PR #9 (see `OVERNIGHT_REPORT.md`) |
+
+- `gh` is installed now (`C:\Program Files\GitHub CLI\gh.exe`) and signed in.
+- After #8 merges, change #9's base to `main` (GitHub does it by itself if the merge deletes the branch).
 
 - **CI** retries a failed e2e test once (`playwright.config.ts`); a retried pass shows as "flaky" in the log.
 - Earlier work (M0–M13 and the review fixes) is on `main` through PRs [1](https://github.com/yncyng/hanzi-studio/pull/1), [2](https://github.com/yncyng/hanzi-studio/pull/2) and [3](https://github.com/yncyng/hanzi-studio/pull/3).
@@ -127,6 +131,14 @@ Written 2026-12-13, updated the same day after v2-M1 part 2 (HSK 3 lessons). `SP
 - `STAGES = (1, 2, 3)` in `pipeline/paths.py` (was `STAGES_IN_V1`). 961 words, 899 characters in total, 300 handwriting characters. HSK 1–2 output is unchanged.
 - Words without a lesson have no `lessonId`. `content.taughtWords` counts only taught words, for "words learned" totals.
 
+### v2-M3 — dark "lacquer" theme (branch `v2-m3-dark-theme`)
+- `tokens.css` redefines every §17.1 colour under `:root[data-theme='dark']`: warm lacquer black (#17110E, not pure black), rice-paper cream text (#F1E6D0), cinnabar accents (#D9654F), gilt hairlines (#86693B). Values and reasoning are in SPEC §17.1. They follow Chinese lacquerware (cinnabar on black, gold ornament) and common dark-UI practice (no pure black, lighter surfaces for elevation, softened accents).
+- New token `--on-accent` for text on lacquer, jade and umber fills (cream in light, lacquer black in dark: dark accents are light, so text on them turns dark). It replaces the 7 uses of `text-paper-50`.
+- **Settings → Study → Theme**: Light (default), Dark, Match the system. A `settings.change` event, so it will sync in v2-M5. `ThemeSync` in `AppData.tsx` sets `data-theme` on `<html>` and copies it to `localStorage['hs.theme']`, which an inline script in `index.html` applies before the data loads.
+- `WritingPad` reads its colours from the tokens. Native checkboxes and sliders use `accent-color: var(--lacquer-700)` in both themes.
+- `tests/contrast.test.ts`: every pair in both themes, gold fails AA as text in both, and the dark theme overrides every colour token. The axe sweep in `e2e/release.spec.ts` runs all 20 routes in both themes. Screenshots: `app/screenshots/dark-*.png`.
+- `LIVE_TESTING.md` is now a full pre-M4 pass (sections A–P, sign-off).
+
 ### v2-M1 part 2 — HSK 3 lessons (branch `v2-m1-hsk3-lessons`)
 - `content/authored/lessons/hsk3.yaml`: **118 lessons** (global 156–273) with all 961 words. The component rule pulled 木头, 土, 石头, 皮, 台, 母亲, 羊, 足够 and 曾经 early (标, 城, 破, 被, 始, 每, 群, 跳 and 增 need them).
 - `grammar/hsk3.yaml`: **53 points** covering every level 3 row of the outline (131–211).
@@ -138,6 +150,9 @@ Written 2026-12-13, updated the same day after v2-M1 part 2 (HSK 3 lessons). `SP
 ## 2. Verification status
 
 **Working (automated):**
+- Checks on `v2-m3-dark-theme` (2026-12-13): ruff, format, 35 pytest, `pipeline all` reproduces the committed files, typecheck, lint, **176 unit tests** (137 + 39 dark contrast pairs), **26 e2e** (the axe sweep runs in both themes). First load 0.87 s, card change 22 ms.
+- Found while checking: the light theme's gold hairline is 2.7:1 on cards, under the 3:1 WCAG asks for control borders (selects and inputs use it). It is the locked v1 value, so it is unchanged; the dark one is 3.4:1.
+- The production build now takes about 80 s (copying 8,300 audio clips), so the e2e web server can be slow to start; CI allows 180 s.
 - Checks on `v2-m1-hsk3-lessons` (2026-12-13): ruff, format, 35 pytest, `pipeline all` reproduces the committed files, typecheck, lint, 137 unit tests, 25 e2e. First load 0.87 s (budget 2 s; HSK 3 adds 1.4 MB of JSON), card change 16 ms (budget 50 ms).
 - Unit tests (137): domain rules for §7.2, §7.3, §7.4, §8.3, §11.3, §13, §14, search, retention, IDs, and replay determinism.
 - E2E (24, `app/e2e/`):
@@ -154,6 +169,7 @@ Written 2026-12-13, updated the same day after v2-M1 part 2 (HSK 3 lessons). `SP
   - an audio pack works offline
   - the Taiwan toggle, traditional tiles and the Taiwan term
   - HSK 2 unlocking after HSK 1, HSK 3 unlocking after HSK 2, and the homograph cue
+  - the dark theme: axe on every route, and `data-theme` set from the setting
   - the zhuyin module: all three drills, completion, no review events
   - tracing audio, the review-log export, the Licences page
   - axe on 20 routes, offline use, the restore drill, the load and card-transition budgets
@@ -236,18 +252,40 @@ Written 2026-12-13, updated the same day after v2-M1 part 2 (HSK 3 lessons). `SP
 
 ## 4. Exact pickup point
 
-**v2-M1 is done in code.** Branch `v2-m1-hsk3-lessons` is pushed; its PR is not open yet (link in `OVERNIGHT_REPORT.md` §2).
+**v2-M1 and v2-M3 are done in code.** PR #8 (HSK 3) is green; PR #9 (dark theme) is stacked on it.
 
-**Yours:**
-1. Open and merge the `v2-m1-hsk3-lessons` PR once CI is green.
-2. If you want a v1 tag: `git tag v1.0.0 b7a4193` (main after M16, before the HSK 3 words), then `git push origin v1.0.0`. Do the restore drill (`LIVE_TESTING.md` G13) first.
-3. `LIVE_TESTING.md` section H, especially H7 (read 30 HSK 3 sentences) and a listen to some HSK 3 clips.
+**Yours, in this order:**
+1. Merge PR #8, then PR #9 (after its CI is green).
+2. Do the full live-testing pass in `LIVE_TESTING.md`, including the sign-off. Write notes in its section 4, then ask Claude to fix them **before** M4.
+3. Optional: `git tag v1.0.0 b7a4193` and `git push origin v1.0.0` for a v1 tag (main after M16). Do the restore drill (G13) first.
 4. Confirm the app code licence (MIT).
+5. Set up what v2-M4 needs (below).
 
-**What's next needs you first.** No v2 milestone after M1 can start on Claude's own:
-- **v2-M2 (personal FSRS weights)** needs about 1,000 real reviews in your log.
-- **v2-M3 (dark theme)** needs the colour values: the spec names the look but not the values.
-- **v2-M4 onwards** needs a Supabase project, which only you can approve.
+**What is waiting on what:**
+- **v2-M2 (personal FSRS weights)** needs about 1,000 real reviews in your log. The CSV export is ready.
+- **v2-M4 (backend schema)** needs the setup below.
+
+### Before v2-M4: what you need to set up
+Nothing here needs code. Claude never needs your passwords: keep them in a password manager.
+
+**Accounts and projects**
+1. **Supabase account** at supabase.com (sign in with GitHub is fine). The free plan is enough for one user. Note that free projects **pause after about a week without use**; one click in the dashboard wakes them.
+2. **One Supabase project**, for example `hanzi-studio`. Pick the region closest to you. Save the database password in your password manager. Two ways:
+   - you create it in the dashboard and give Claude the **project URL** and **publishable (anon) key**; or
+   - you tell Claude to create it through the Supabase connector already in this app. It asks you to confirm the cost first.
+3. **Never share the `service_role` key or the database password** in chat or commit them. The app only ever uses the publishable key; row-level security is what keeps data private.
+
+**Tools on this PC**
+4. **Docker Desktop** (`winget install Docker.DockerDesktop`, uses WSL 2): runs a local Supabase so the row-level-security test (user A can't read user B's events) runs offline and in CI without touching your real project.
+5. **Supabase CLI**: `npx supabase` works without installing; or `scoop install supabase`. Claude will use it for migrations.
+
+**Decisions for M4 and M5**
+6. **Which email** you'll sign in with (magic link, M5).
+7. **Auth URL settings** (M5): in the dashboard, **Authentication → URL Configuration**, set the Site URL to `http://localhost:5317` and add it to the redirect URLs. Supabase's built-in email sends only a few sign-in emails per hour, which is fine for one person; a custom SMTP sender is an M8 question.
+8. **Which browser profile is the real one.** The first sign-in uploads that profile's whole history (M5). Never sign in from the QA profiles (`hanzi-qa-edge*`). Export a backup of the real profile right before the first sign-in.
+9. **Public or private hosting** is decided at M8, not now.
+
+**Done already:** `gh` is installed and signed in, so Claude can open PRs and read CI.
 
 **What worked for HSK 2 and 3 content:**
 - Write the whole lesson plan first. The plan stage fails while any word is unplaced, so list the leftovers with a short script and place them before writing sentences.
@@ -258,16 +296,18 @@ Written 2026-12-13, updated the same day after v2-M1 part 2 (HSK 3 lessons). `SP
 - Read `reports/convert-review.md` and fix real errors in `trad_overrides.yaml`. For HSK 3 most were s2twp swapping in Taiwan IT terms.
 
 ### Ready-to-paste prompt for the next session
+Fixes from your live test come first. Then, with the setup above done:
 ```
 Read HANDOFF.md, SPEC.md, ROADMAP.md and LIVE_TESTING.md in D:\Hanzi Studio\hanzi-studio. Keep
-Ponytail full active. Start ROADMAP v2-M3 (dark "lacquer" theme) on a new branch from main, using
-these colour values: <paste the values you chose>. Add dark tokens to app/src/design/tokens.css,
-a theme setting, and extend tests/contrast.test.ts to both themes. Run all checks, do a Ponytail
-review, commit, push and prepare the PR. Keep HANDOFF.md, LIVE_TESTING.md and OVERNIGHT_REPORT.md
-current.
+Ponytail full active. First fix every open item in LIVE_TESTING.md section 4 on its own branch
+and PR. Then start ROADMAP v2-M4 (backend schema) on a new branch from main: Supabase project
+<URL>, publishable key in app/.env.local (never committed). Add migrations for events, settings
+and profiles with row-level security by user_id, and a test proving user A cannot read user B's
+events, run against a local Supabase in Docker and in CI. Run all checks, do a Ponytail review,
+commit, push and open the PR. Keep HANDOFF.md, LIVE_TESTING.md and OVERNIGHT_REPORT.md current.
 ```
 
 ### v2 notes for later milestones
 - **v2-M2 (personal weights)** needs about 1,000 real reviews. The CSV export is ready.
-- **v2-M3 (dark theme):** the spec names the look but not the colour values. Agree on them first.
+- **v2-M3 (dark theme):** done; colours chosen by Claude (SPEC §17.1). Change them freely after live testing (I8).
 - **v2-M4 onwards** needs a Supabase project, which only you can approve creating.
