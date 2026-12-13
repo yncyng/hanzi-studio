@@ -7,7 +7,7 @@ import { LessonNode, type LessonState } from '../../design/components/LessonNode
 const CHAPTERS = [
   { stage: 1, title: 'HSK 1', sub: '≈ 500 words · the foundations' },
   { stage: 2, title: 'HSK 2', sub: '≈ 750 words · everyday life' },
-  { stage: 3, title: 'HSK 3', sub: '≈ 950 words · arrives in v2' },
+  { stage: 3, title: 'HSK 3', sub: '≈ 960 words · the wider world' },
 ];
 
 export function Path() {

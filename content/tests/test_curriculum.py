@@ -17,7 +17,7 @@ def test_parse_line_handles_homograph_tokens_and_alternatives():
     assert alts == [["他", "在", "家", "还"]]
 
 
-@pytest.mark.parametrize(("stage", "n_words", "n_lessons"), [(1, 511, 63), (2, 754, 92)])
+@pytest.mark.parametrize(("stage", "n_words", "n_lessons"), [(1, 511, 63), (2, 754, 92), (3, 961, 118)])
 def test_every_word_in_exactly_one_lesson(stage, n_words, n_lessons):
     words = [w for w in jsonio.load(BUILD / "words.planned.json") if w["hsk3"] == stage]
     lessons = [x for x in jsonio.load(BUILD / "lessons.json") if x["stage"] == stage]

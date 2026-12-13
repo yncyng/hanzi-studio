@@ -63,12 +63,39 @@ readings:
   这时候: zhe4 shi2 hou4
   小时候: xiao3 shi2 hou4
   一部分: yi1 bu4 fen4
+  # HSK 3
+  本事: ben3 shi4
+  打听: da3 ting1
+  大夫: dai4 fu1
+  底下: di3 xia4
+  工夫: gong1 fu1
+  功夫: gong1 fu1
+  姑娘: gu1 niang2
+  关系: guan1 xi4
+  后面: hou4 mian4
+  基本上: ji1 ben3 shang4
+  价钱: jia4 qian2
+  结实: jie2 shi2
+  困难: kun4 nan2
+  老太太: lao3 tai4 tai4
+  力量: li4 liang4
+  麻烦: ma2 fan2
+  任务: ren4 wu4
+  生意: sheng1 yi4
+  消息: xiao1 xi2
+  行李: xing2 li3
+  要是: yao4 shi4
+  值得: zhi2 de2
+  主意: zhu3 yi4
 
 trad:
   干 gan1: 乾
   面 mian4: 麵  # taught as "noodles"; 面 "face, side" keeps 面
   周 zhou1: 週
   表 biao3: 錶  # taught as "watch"
+  只 zhi1: 隻  # measure word for animals
+  钟 zhong1: 鐘  # clock, bell (鍾 is the surname)
+  背 bei1: 揹  # carry on the back
 
 terms:
   出租车: { simp: 计程车, trad: 計程車, pinyin: ji4 cheng2 che1 }
@@ -122,3 +149,16 @@ terms:
   水平: { simp: 水准, trad: 水準, pinyin: shui3 zhun3, note: "In Taiwan 水平 means 'horizontal'" }
   照相: { simp: 拍照, trad: 拍照, pinyin: pai1 zhao4 }
   千克: { simp: 公斤, trad: 公斤, pinyin: gong1 jin1 }
+  # HSK 3 words with a different everyday term in Taiwan.
+  互联网: { simp: 网际网路, trad: 網際網路, pinyin: wang3 ji4 wang3 lu4, note: "Usually just 網路" }
+  邮箱: { simp: 信箱, trad: 信箱, pinyin: xin4 xiang1, note: "電子信箱 for email" }
+  空调: { simp: 冷气, trad: 冷氣, pinyin: leng3 qi4 }
+  服务员: { simp: 服务生, trad: 服務生, pinyin: fu2 wu4 sheng1 }
+  身份证: { simp: 身分证, trad: 身分證, pinyin: shen1 fen4 zheng4 }
+  复印: { simp: 影印, trad: 影印, pinyin: ying3 yin4 }
+  志愿者: { simp: 志工, trad: 志工, pinyin: zhi4 gong1 }
+  初中: { simp: 国中, trad: 國中, pinyin: guo2 zhong1 }
+  卫生间: { simp: 洗手间, trad: 洗手間, pinyin: xi3 shou3 jian1 }
+  理发: { simp: 剪头发, trad: 剪頭髮, pinyin: jian3 tou2 fa3 }
+  空儿: { simp: 空, trad: 空, pinyin: kong4 }
+  老头儿: { simp: 老头, trad: 老頭, pinyin: lao3 tou2 }

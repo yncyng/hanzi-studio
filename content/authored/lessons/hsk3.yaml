@@ -1,0 +1,121 @@
+# HSK 3 lesson plan (CC0). Same format and rules as hsk1.yaml. Lesson numbers restart at 1 here; the
+# global index continues after HSK 2. `uv run pipeline plan` checks the ordering rules.
+lessons:
+  - { title: Let's start, theme: time, grammar: duration, words: [台, 开始, 继续, 结束, 时, 已, 终于, 停止] }
+  - { title: I hope so, theme: wishes, grammar: gan-xuyao, words: [希望, 需要, 敢, 决定, 同意, 害怕, 当然, 必要, 能不能] }
+  - { title: Mum and Dad, theme: family, grammar: separable-verbs, words: [父亲, 母亲, 父母, 每, 亲, 亲人, 子女, 结婚, 离婚] }
+  - { title: Put it there, theme: actions, grammar: ba-disposal, words: [把, 放到, 抓, 抓住, 挂, 搬, 拍, 推开] }
+  - { title: Broken, theme: accidents, grammar: bei-passive, words: [皮, 皮包, 被, 破, 石头, 打破, 刀, 伤] }
+  - { title: For a reason, theme: purpose, grammar: weile, words: [为了, 为|wei2, 由, 使, 任务, 成功, 失去, 完美] }
+  - { title: Everything, theme: quantity, grammar: chule, words: [除了, 一切, 任何, 整个, 至少, 里面, 外面, 内] }
+  - { title: A pair of shoes, theme: measure words, grammar: measure-words-3, words: [张, 双, 只|zhi1, 支, 种, 束, 羊, 群] }
+  - { title: What happened, theme: news, grammar: emphasis-shi, words: [情况, 发生, 消息, 世界, 突然, 事件, 事故, 现场] }
+  - { title: Because of this, theme: reasons, grammar: youyu-yinci, words: [由于, 因此, 造成, 后果, 理由, 解决, 处理, 办理] }
+  - { title: Still going, theme: continuing, words: [连, 连续, 持续, 存在, 仍, 仍然, 不断, 反复] }
+  - { title: Actually, theme: truth, grammar: qishi-queshi, words: [其实, 确实, 绝对, 并, 真实, 事实, 事实上, 实际上] }
+  - { title: Wood and stone, theme: materials, grammar: prefixes-suffixes, words: [木头, 土, 铁, 金, 银, 石油, 火, 光] }
+  - { title: The basics, theme: difficulty, grammar: topic-comment, words: [根本, 基本, 基本上, 基础, 本来, 简单, 复杂, 容易] }
+  - { title: Have you ever, theme: experience, grammar: cengjing-conglai, words: [曾经, 从来, 早已, 以来, 至今, 直到, 当初, 从前] }
+  - { title: Since then, theme: time, grammar: zicong, words: [自从, 久, 旧, 目前, 将来, 时刻, 期, 长期, 短期] }
+  - { title: Going up, theme: change, grammar: comparison-4, words: [增加, 增长, 上升, 升, 数量, 比例, 速度, 快速] }
+  - { title: The boss, theme: work, grammar: pivot-2, words: [负责, 安排, 管, 管理, 部门, 老板, 员工, 派, 工资] }
+  - { title: A meeting, theme: work, grammar: shouxian-ranhou, words: [意义, 会议, 建议, 代表, 报告, 发言, 主持, 谈, 首先, 其次] }
+  - { title: Only if, theme: conditions, grammar: zhiyou-cai, words: [只有, 只是, 只好, 就是, 不得不, 必然, 千万, 所, 不必] }
+  - { title: What if, theme: conditions, grammar: yaoshi-jiu, words: [要是, 不论, 如何, 难道, 到底, 恐怕, 反正, 大概] }
+  - { title: Not only, theme: adding, grammar: bujin-erqie, words: [不仅, 仅, 仅仅, 不光, 并且, 另外, 另一方面, 一方面] }
+  - { title: Up and down, theme: directions, grammar: compound-directional, words: [上来, 上去, 下来, 下去, 上面, 下面, 前面, 后面, 底下] }
+  - { title: About ten, theme: numbers, grammar: approx-numbers, words: [大约, 左右, 前后, 将近, 整整, 较, 比较, 相当] }
+  - { title: Even better, theme: degree, grammar: degree-adverbs-3, words: [更加, 极了, 及时, 简直, 果然, 总, 总是, 慢慢] }
+  - { title: Right away, theme: hurry, grammar: ganjin-like, words: [立刻, 赶紧, 赶快, 连忙, 赶, 赶到, 追, 退] }
+  - { title: Usually, theme: habits, grammar: tongchang-wangwang, words: [通常, 往往, 始终, 随, 好好, 互相, 相互, 尽量] }
+  - { title: Each of you, theme: groups, grammar: ge-mei-renhe, words: [各, 各位, 各种, 各自, 各地, 某, 个人, 者] }
+  - { title: Teamwork, theme: cooperation, grammar: huxiang-jinliang, words: [合作, 配合, 联系, 联合, 团结, 团, 团体, 集体, 亲自] }
+  - { title: Personality, theme: character, grammar: you-you, words: [性格, 个性, 性, 性别, 坚强, 好奇, 乐观, 可靠] }
+  - { title: So nervous, theme: feelings, grammar: degree-complements, words: [幸福, 幸运, 紧张, 感情, 感受, 伤心, 死, 痛] }
+  - { title: It seems, theme: appearance, grammar: kanqilai, words: [看起来, 看上去, 显得, 奇怪, 美, 美丽, 美好, 胖] }
+  - { title: Old times, theme: history, words: [古, 古代, 现代, 时代, 年代, 世纪, 文化, 化] }
+  - { title: It hurts, theme: health, grammar: potential-complements, words: [痛苦, 受伤, 血, 心, 感冒, 毛病, 大夫, 救, 了|liao3] }
+  - { title: Life, theme: life, grammar: verb-phrases-as-nouns, words: [生命, 生存, 活, 人生, 命运, 去世, 人类, 人员] }
+  - { title: Relationships, theme: relationships, words: [关系, 对方, 双方, 交往, 交流, 对待, 面对, 理解] }
+  - { title: Kung fu, theme: skills, grammar: verb-copying, words: [功夫, 工夫, 武术, 本领, 本事, 能力, 实力, 力] }
+  - { title: The rules, theme: rules, grammar: yifangmian, words: [规定, 规范, 标准, 目标, 制度, 合法, 批准, 正式] }
+  - { title: In the news, theme: media, words: [媒体, 记者, 报道, 报, 杂志, 发表, 宣布, 公布] }
+  - { title: On the radio, theme: media, words: [电视台, 电台, 广播, 播放, 播出, 直播, 观众, 听众] }
+  - { title: Watching TV, theme: media, words: [收看, 收听, 观看, 收音机, 电视剧, 连续剧, 话题, 影视] }
+  - { title: The match, theme: sport, grammar: yue-yue, words: [比赛, 选手, 赢, 输, 对手, 决赛, 胜利, 胜] }
+  - { title: The team, theme: sport, grammar: verb-measures, words: [队员, 教练, 训练, 得分, 纪录, 记录, 领先, 全场] }
+  - { title: Football, theme: sport, grammar: result-complements-2, words: [足球, 足够, 满足, 跳, 跳高, 跳远, 球迷, 世界杯] }
+  - { title: Gold medal, theme: sport, grammar: yihuir-yihuir, words: [金牌, 银牌, 游泳, 游, 跑步, 跳舞, 散步, 压力] }
+  - { title: On stage, theme: performance, words: [表演, 演出, 演, 演员, 导演, 舞台, 话剧, 京剧] }
+  - { title: The concert, theme: music, words: [演唱, 演唱会, 歌手, 歌声, 歌迷, 乐队, 乐, 剧场] }
+  - { title: Art, theme: art, words: [艺术, 美术, 作品, 创作, 采用, 采取, 精彩, 彩色] }
+  - { title: Experts, theme: professions, words: [专家, 专业, 专门, 专题, 职业, 事业, 人才, 才能] }
+  - { title: Pass it on, theme: spreading, words: [传, 传说, 传来, 传播, 宣传, 转, 转变, 据说] }
+  - { title: The economy, theme: economy, grammar: x-shi-x, words: [齐, 整齐, 经济, 市场, 价格, 价值, 价钱, 交易] }
+  - { title: Doing business, theme: business, words: [生意, 商业, 商品, 经营, 开业, 创业, 优势, 资金] }
+  - { title: Cash, theme: money, grammar: bushi-jiushi, words: [现金, 美元, 人民币, 费, 费用, 收费, 支付, 付] }
+  - { title: Fees, theme: money, grammar: dou-le, words: [交费, 学费, 房租, 票价, 消费, 浪费, 节约, 富] }
+  - { title: Technology, theme: technology, words: [技术, 科技, 设计, 设备, 机器, 功能, 工具, 发明, 应用] }
+  - { title: In the lab, theme: science, words: [实验, 实验室, 试验, 理论, 概念, 创造, 创新, 发展] }
+  - { title: Email, theme: internet, words: [互联网, 电子邮件, 邮件, 邮箱, 发送, 输入, 通信, 自动] }
+  - { title: The people, theme: society, words: [社会, 人民, 公民, 老百姓, 民族, 中华民族, 华人, 民间] }
+  - { title: Leaders, theme: government, words: [领导, 部长, 主任, 公务员, 领, 带领, 带动, 代表团] }
+  - { title: Peace, theme: world, words: [和平, 联合国, 外交, 大使馆, 全球, 国内, 国庆, 武器] }
+  - { title: Stay safe, theme: safety, grammar: yi-ye-bu, words: [警察, 交警, 保安, 危险, 防, 防止, 预防, 保护] }
+  - { title: I promise, theme: keeping, words: [保证, 确保, 保, 保险, 保留, 保存, 保持, 存] }
+  - { title: The factory, theme: industry, words: [厂, 工厂, 产生, 生产, 工业, 制造, 制作, 加工] }
+  - { title: The countryside, theme: countryside, words: [农村, 村, 农民, 农业, 家乡, 故乡, 种子, 生长] }
+  - { title: The city, theme: city, words: [城, 城市, 长城, 首都, 地区, 区, 当地, 周围] }
+  - { title: Environment, theme: nature, words: [环境, 环保, 环, 范围, 面积, 天空, 阳光, 气候] }
+  - { title: East and west, theme: geography, grammar: chao-xiang, words: [东部, 西部, 南部, 北部, 中部, 景色, 桥, 铁路, 朝] }
+  - { title: On the road, theme: travel, grammar: serial-verbs-2, words: [行李, 旅馆, 旅行社, 海关, 高速, 高速公路, 路线, 飞行] }
+  - { title: Arriving, theme: travel, words: [到达, 达到, 前往, 前进, 访问, 接待, 迎接, 接近] }
+  - { title: At home, theme: home, grammar: bu-a-bu-b, words: [屋子, 房屋, 房东, 单元, 家具, 沙发, 空调, 被子] }
+  - { title: Tidying up, theme: home, words: [架, 书架, 衣架, 卫生, 卫生间, 整理, 搬家, 做客] }
+  - { title: Shirts and skirts, theme: clothes, words: [服装, 衬衫, 衬衣, 裤子, 短裤, 裙子, 上衣, 牌子] }
+  - { title: Good food, theme: food, grammar: le-jiu, words: [美食, 食品, 营养, 汤, 糖, 甜, 香, 白菜, 顿] }
+  - { title: Drinks, theme: food, words: [咖啡, 啤酒, 红酒, 可乐, 绿茶, 红茶, 奶茶, 果汁] }
+  - { title: On the farm, theme: animals, words: [苹果, 香蕉, 猪, 牛, 马, 龙, 烟, 凉水] }
+  - { title: Courses, theme: school, grammar: zai-again-2, words: [课程, 功课, 教材, 初中, 初级, 班级, 预习, 听力] }
+  - { title: The exam, theme: school, words: [题目, 试题, 标题, 考验, 合格, 资格, 表格, 分组] }
+  - { title: Writing, theme: study, grammar: dui-laishuo, words: [留学, 请教, 指导, 文学, 写作, 文字, 外文, 文章] }
+  - { title: Growing up, theme: progress, words: [经验, 经历, 成长, 成熟, 进步, 进一步, 进展, 落后] }
+  - { title: Careers, theme: work, words: [就业, 退休, 职工, 工程师, 志愿者, 志愿, 成员, 会员] }
+  - { title: Shaking hands, theme: meeting people, words: [握手, 把握, 告别, 认出, 认得, 认可, 打听, 熟人] }
+  - { title: Arguing, theme: conflict, words: [吵, 吵架, 争, 争取, 谈判, 判断, 否认, 否定] }
+  - { title: Opinions, theme: thinking, words: [批评, 评价, 观念, 观察, 主张, 主意, 思想, 头脑] }
+  - { title: Showing it, theme: evidence, words: [表达, 表明, 表现, 显示, 显然, 明显, 证明, 证据] }
+  - { title: Improving, theme: change, words: [变化, 变为, 改造, 改进, 完善, 完整, 整, 调整] }
+  - { title: Investigation, theme: research, words: [调|diao4, 调查, 调|tiao2, 强调, 强, 强大, 强烈, 加强] }
+  - { title: Fixing things, theme: repairs, words: [修, 修改, 补, 补充, 配, 合, 结合, 组合] }
+  - { title: Warm feelings, theme: feelings, words: [情感, 印象, 愿望, 热爱, 爱心, 温暖, 亲切, 迷] }
+  - { title: Attitude, theme: attitude, words: [积极, 积极性, 主动, 自觉, 自主, 决心, 坚持, 坚决] }
+  - { title: Trust, theme: relationships, words: [信任, 支持, 关注, 注意, 相关, 属于, 属, 对象] }
+  - { title: Young and old, theme: people, words: [姑娘, 老太太, 老头儿, 女子, 男子, 年纪, 人群, 家属] }
+  - { title: Pictures, theme: images, words: [图, 图画, 照, 复印, 理发, 形状, 形象, 形式] }
+  - { title: Similar, theme: comparing, words: [形成, 现象, 类, 类似, 相似, 相比, 区别, 分别] }
+  - { title: Trouble, theme: problems, grammar: daodi-nandao, words: [困难, 困, 麻烦, 乱, 错误, 缺, 缺少, 缺点] }
+  - { title: Strengths, theme: qualities, words: [优点, 长处, 短处, 有利, 有效, 效果, 突出, 特色] }
+  - { title: Plenty of it, theme: quantity, grammar: youdeshi, words: [有的是, 丰富, 充满, 广大, 普遍, 普及, 公共, 共同] }
+  - { title: Haha, theme: fun, grammar: colloquial-3, words: [哈哈, 干吗, 没用, 巧, 玩具, 游戏, 欢乐, 空儿] }
+  - { title: Responsibility, theme: duty, words: [责任, 受, 任, 员, 系, 室, 所长, 值] }
+  - { title: Building, theme: building, words: [建, 建成, 建立, 建设, 设立, 成立, 造, 安装] }
+  - { title: Opening up, theme: development, words: [开发, 开放, 开展, 展开, 公开, 发达, 先进, 文明, 现代化] }
+  - { title: Pushing forward, theme: development, words: [推动, 推广, 推进, 发动, 动力, 加快, 运输, 线] }
+  - { title: Results, theme: results, words: [成果, 成就, 程度, 难度, 过程, 方式, 具体, 具有] }
+  - { title: The contents, theme: documents, words: [内容, 内心, 文件, 作者, 读者, 信封, 邮票, 录] }
+  - { title: Recording, theme: speaking, words: [录音, 声明, 谈话, 提问, 念, 指, 指出, 手指] }
+  - { title: Making plans, theme: plans, words: [计算, 制定, 订, 提前, 取消, 确定, 明确, 预计, 约] }
+  - { title: Against, theme: risk, words: [反对, 反应, 意外, 危害, 风险, 紧急, 紧, 不安] }
+  - { title: In depth, theme: analysis, words: [深, 深刻, 深入, 全面, 整体, 客观, 现实, 状况, 状态] }
+  - { title: Celebrating, theme: celebrations, words: [庆祝, 纪念, 举办, 热烈, 祝, 福, 动人, 生动] }
+  - { title: Weather forecast, theme: weather, words: [预报, 暖和, 静, 空, 结实, 沙子, 划船, 钟] }
+  - { title: Paperwork, theme: documents, words: [身份证, 证, 证件, 手续, 报到, 服务员, 排名, 部] }
+  - { title: First steps, theme: time, words: [步, 初步, 初, 初一, 年初, 年底, 后年, 近期, 定期] }
+  - { title: A good fit, theme: suitability, words: [适合, 适应, 适用, 合理, 应当, 值得, 准, 直] }
+  - { title: Experiencing it, theme: experience, words: [体会, 体现, 体验, 日常, 整天, 眼前, 自身, 自然] }
+  - { title: Focus, theme: thinking, words: [精神|jing1 shen2, 精神|jing1 shen5, 集中, 利用, 克服, 总结, 力量, 需求] }
+  - { title: Behind you, theme: position, words: [行|hang2, 重|chong2, 背|bei1, 背后, 表面, 布, 板, 围] }
+  - { title: Gone, theme: endings, words: [消失, 破坏, 断, 压, 解开, 退出, 等待, 分配] }
+  - { title: Great things, theme: achievement, words: [伟大, 光明, 超级, 重大, 人工, 实行, 从事, 当中] }
+  - { title: According to, theme: rules, grammar: anzhao, words: [按, 按照, 称为, 代, 发出, 共有, 场合, 场所] }
