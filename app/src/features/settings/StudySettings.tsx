@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { useApp } from '../../app/AppData';
 import { usePrefs } from '../../app/prefs';
-import { useSetting } from '../../app/AppData';
+import { useSetting, type Theme } from '../../app/AppData';
 import { Section } from './Settings';
 
 function Row({ label, hint, children }: { label: string; hint?: string; children: ReactNode }) {
@@ -24,9 +24,17 @@ export function StudySettings() {
   const p = usePrefs();
   const tradReading = useSetting<boolean>('tradReading', false);
   const writingAll = useSetting<boolean>('writingAllChars', false);
+  const theme = useSetting<Theme>('theme', 'light');
   const set = (key: string, value: unknown) => void store.append({ type: 'settings.change', payload: { key, value } });
   return (
     <Section title="Study">
+      <Row label="Theme" hint="Dark is lacquer black with cream text and cinnabar accents.">
+        <select className={select} value={theme} onChange={(e) => set('theme', e.target.value)}>
+          <option value="light">Light (rice paper)</option>
+          <option value="dark">Dark (lacquer)</option>
+          <option value="system">Match the system</option>
+        </select>
+      </Row>
       <Row label="New words per day" hint="8 is the default pace (≈ one lesson a day).">
         <input
           type="number"

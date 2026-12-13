@@ -21,7 +21,7 @@ export function FeedbackBar({
       <div className="mx-auto flex max-w-[1200px] items-center gap-6">
         <span
           aria-hidden
-          className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-xl text-paper-50 ${ok ? 'bg-jade-600' : 'bg-umber-600'}`}
+          className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-xl text-on-accent ${ok ? 'bg-jade-600' : 'bg-umber-600'}`}
         >
           {ok ? '✓' : '✕'}
         </span>

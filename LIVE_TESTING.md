@@ -1,6 +1,8 @@
-# Live testing: Hanzi Studio v1 (M1–M16) and v2-M1
+# Live testing: Hanzi Studio (v1, v2-M1 HSK 3, v2-M3 dark theme)
 
-A manual test pass as a real learner. Allow about 90 minutes. Work from top to bottom: later steps use the lesson and cards you make in earlier ones.
+A full manual test pass as a real learner, meant to be done **before v2-M4** (accounts and sync), so that anything wrong is found while all data still lives on one PC. Allow about **3–4 hours over two or three sittings**, plus a few minutes a day for section P. Work from top to bottom: later steps use the lessons and cards you make in earlier ones.
+
+Write your notes straight into [section 4](#4-bug-log). Short notes are fine.
 
 **Markers**, updated 2026-12-13:
 
@@ -10,20 +12,46 @@ A manual test pass as a real learner. Allow about 90 minutes. Work from top to b
 | ⏳ | You haven't reached it yet. |
 | no marker | You tested it (sections 1, A and B) and nothing has changed since. |
 
+**Map of the pass**
+
+| Section | What | Time |
+|---|---|---|
+| 1 | Start the right build in a test profile | 10 min |
+| A–F | First day: setup, lesson 1, reviews, practice, data safety | 60 min |
+| G | HSK 2, zhuyin, Taiwan tiles, review log, offline, restore drill | 30 min |
+| H | HSK 3 lessons | 20 min |
+| I | Dark theme 🆕 | 15 min |
+| J | Library in depth 🆕 | 15 min |
+| L | Today, Path and shortcuts 🆕 | 10 min |
+| M | Stats 🆕 | 10 min |
+| N | Every setting 🆕 | 15 min |
+| O | Onboarding variants, installing, keyboard only 🆕 | 20 min |
+| P | Several days of real use 🆕 | 5 min a day, 3+ days |
+| 3 | Checks only a person can do: audio, pen, text and colour | 40 min |
+| Sign-off | Before v2-M4 🆕 | 5 min |
+
 Tick a box when the **Expected** result happens. If it doesn't, copy the template in [section 4](#4-bug-log).
 
 ## 1. Prerequisites and startup
 
 ### 1.1 Use the right build 🆕
 
-Everything up to M16 is on the branch `m16-hardening`. If you have already merged the three pull requests, use `main` instead.
+The newest work is on the branch `v2-m3-dark-theme`. It contains the HSK 3 lessons (PR #8) underneath. Once both pull requests are merged, use `main` instead.
 
 ```powershell
 cd "D:\Hanzi Studio\hanzi-studio"
 ```
 
 ```powershell
-git switch m16-hardening
+git fetch
+```
+
+```powershell
+git switch v2-m3-dark-theme
+```
+
+```powershell
+git pull
 ```
 
 ### 1.2 Install and start
@@ -78,6 +106,9 @@ You may see a "Storage is not persistent" banner. That is normal in a new test p
 | K4 | Below 1280 px wide, the page scrolls sideways. | Desktop layout, minimum 1280 px. |
 | K5 | A new word's sound may start twice. | Only in `npm run dev`. |
 | K6 | Reloading the page loses your place in a paused lesson. | Your place is kept in memory only. |
+| K7 | Switching the theme while a writing pad is open leaves that pad in the old colours until the next character. | The pad takes its colours when it opens. |
+| K8 | Installed as an app, the window title bar stays dark red in the dark theme. | The bar colour is fixed in the app manifest. |
+| K9 | Some tests in sections J–P use the **Console** snippets; they need `hs.dev` on (G1). | They speed up setting up a state. |
 
 ## 2. Walkthrough
 
@@ -260,7 +291,112 @@ Branch `v2-m1-hsk3-lessons` (or `main` once its PR is merged). Use the test prof
 - [ ] **H6. HSK 3 audio pack.** In **Settings** → **Audio**, the pack is called "HSK 3 words and sentences". Download it.
   - **Expected:** it finishes, and HSK 3 sentences play with no network.
 - [ ] **H7. Read 30 sentences.** In **Library**, open any 30 HSK 3 words and read their example sentences.
-  - **Expected:** the Chinese sounds natural and the English matches it. Note anything odd in section 4 with the lesson number.
+  - **Expected:** the Chinese sounds natural and the English matches it. For anything odd, click **Flag for review** on the word (or **Flag sentence** during sentence practice) and add a line in section 4 with the lesson number. Do the same for 15 HSK 2 sentences if you haven't yet.
+
+### I. Dark theme 🆕
+
+- [ ] **I1. Switch.** **Settings** → **Study** → **Theme** → "Dark (lacquer)".
+  - **Expected:** the whole app turns warm black at once, with cream text, gold hairlines and cinnabar (orange-red) buttons with **dark** text. Nothing stays white.
+- [ ] **I2. Every screen.** Visit Today, Path, Practice, Library (and one word's page), Stats, Settings, a lesson, a review session and **Practice** → **Free writing**.
+  - **Expected:** everything is readable, with no white boxes or flashes. Hanzi are cream. The five tone colours are easy to tell apart. Green ✓ and brown ✕ are easy to tell apart.
+- [ ] **I3. Writing in the dark.** In **Free writing**, trace a character and write one from memory.
+  - **Expected:** your strokes are cream, the outline is faint but visible, and the hint highlight is gold.
+- [ ] **I4. No flash on reload.** Press `F5` on Today.
+  - **Expected:** the "Loading…" screen is already dark. No white flash.
+- [ ] **I5. Match the system.** Set **Theme** to "Match the system". Then in Windows: **Settings** → **Personalisation** → **Colours** → **Choose your mode**, switch Light ↔ Dark.
+  - **Expected:** the app follows within a second, without a reload.
+- [ ] **I6. Seal and banners.** In dark mode, finish a lesson (or open `http://localhost:5317/dev/styleguide`).
+  - **Expected:** the seal is a cinnabar square with a dark 学. Banners are readable.
+- [ ] **I7. Light is unchanged.** Set **Theme** back to "Light (rice paper)".
+  - **Expected:** the app looks as before. The one deliberate change: checkboxes and the leniency slider are now dark red instead of browser blue.
+- [ ] **I8. Taste check.** Spend five minutes studying in dark mode.
+  - **Expected:** it feels calm and premium, not muddy. Note any colour you'd change in section 4; the values are in `SPEC.md` §17.1.
+
+### J. Library in depth 🆕
+
+- [ ] **J1. Search.** Search 妈, then `ma1`, `ma`, `mother` and `ㄇㄚ`.
+  - **Expected:** 妈 is in every result list.
+- [ ] **J2. Filters.** Try each stage, a lesson, then each state: "Learned", "Not yet learned", "Weak", "Has suspended cards".
+  - **Expected:** HSK 1 has 511 words, HSK 2 754, HSK 3 961. "Learned" matches "Words learned" on Stats. "Weak" lists the words marked weak in E3.
+- [ ] **J3. A word's page.** Open 学生.
+  - **Expected:** meanings, pinyin (and the Taiwan reading in Taiwan mode), each character with its parts and stroke drawing, up to 6 sentences with sound, a **Cards** table with state and due date, and a **History** list.
+- [ ] **J4. Suspend.** On a learned word, click **Suspend** on one card. Start reviews later.
+  - **Expected:** that card never comes up. **Unsuspend** brings it back. "Has suspended cards" lists the word meanwhile.
+- [ ] **J5. Mark as known.** Open a word you haven't learned and click **Mark as known**.
+  - **Expected:** its cards appear with due dates in the future, and it counts as learned. Path doesn't change.
+- [ ] **J6. Flag.** Click **Flag for review** on a word, then **Settings** → **Data** → **Export flags**.
+  - **Expected:** "Exported N flags." and a `content-flags.json` download listing the flagged word and sentence IDs. Move it to `content/reports/` for the next authoring pass.
+
+### L. Today, Path and shortcuts 🆕
+
+- [ ] **L1. Go keys.** Press `G` then `T`, `P`, `L` or `S`.
+  - **Expected:** Today, Path, Library or Stats opens. In the Library search box, typing `g` and `p` just types.
+- [ ] **L2. Daily plan.** **Settings** → **Daily plan** → 60, then 120.
+  - **Expected:** Today's ring says "of 60 min" / "of 120 min" and the five blocks' minutes change.
+- [ ] **L3. Enter.** On Today, press `Enter`.
+  - **Expected:** the first block that isn't done opens.
+- [ ] **L4. Path states.** On **Path**, click a completed lesson and a locked one.
+  - **Expected:** both open the Library filtered to that lesson; only the "Available" lesson opens a lesson. Each chapter shows "n / total lessons".
+
+### M. Stats 🆕
+
+Do this after sections B–E, so there is something to show.
+
+- [ ] **M1. Numbers add up.** Open **Stats**.
+  - **Expected:** "Words learned" matches the Library's "Learned" filter; "Streak" matches Today; "Overrides" equals the number of times you pressed `O` ("I knew that").
+- [ ] **M2. Charts.** Look at the streak calendar, active minutes per day, the 30-day review forecast, tone mistakes (single-tone confusions and tone-pair error rates), top weak items and true retention by card type.
+  - **Expected:** each shows your data or a clear "nothing yet" state. Today's square on the calendar is shaded. Nothing overlaps.
+
+### N. Every setting 🆕
+
+- [ ] **N1. Pronunciation display.** Set it to "Pinyin + Zhuyin", open a lesson and a review; then "Zhuyin".
+  - **Expected:** zhuyin appears beside or instead of the pinyin, correctly. Set it back to "Pinyin".
+- [ ] **N2. Tone colours off.** Untick **Tone colours** and open a lesson.
+  - **Expected:** pinyin is plain ink colour; tone marks are still there.
+- [ ] **N3. Traditional reading card** and **Writing cards for every character.** Tick both, then do a lesson.
+  - **Expected:** the setting stays ticked after a reload. After the lesson, characters not on the handwriting list also get writing cards (Writing due goes up). Untick them afterwards.
+- [ ] **N4. Settings survive.** Change three settings, reload, then do F3–F5 (export → import into an empty profile).
+  - **Expected:** all three settings and the theme come across.
+- [ ] **N5. Audio packs.** **Settings** → **Audio**: download each pack (HSK 1, HSK 2, HSK 3, Syllables).
+  - **Expected:** each shows its size, finishes, and says it is offline.
+
+### O. Onboarding variants, installing, keyboard only 🆕
+
+- [ ] **O1. Start with lessons known.** Open a third empty profile:
+
+  ```powershell
+  Start-Process msedge -ArgumentList "--user-data-dir=$env:USERPROFILE\hanzi-qa-edge-3","--no-first-run","http://localhost:5317"
+  ```
+
+  On the Welcome page, tick the first three lessons as known, then **Start studying**.
+  - **Expected:** Path shows lessons 1–3 "Completed" and lesson 4 "Available". Their words count as learned and don't come up as new.
+- [ ] **O2. Install.** In that profile (with `npm run preview`, see G12), use Edge → **Apps** → **Install Hanzi Studio**.
+  - **Expected:** it opens in its own window. **Settings** → **Data** → "Persistent storage" says On.
+- [ ] **O3. Keyboard only.** Do one lesson and one review session without touching the mouse (`Tab`, `Enter`, `Space`, number keys, `R`, `Esc`).
+  - **Expected:** everything can be done; you always see where the focus is (a red outline, cinnabar in dark mode).
+
+### P. Several days of real use 🆕
+
+Keep using the test profile (or your real one, once you trust it) for at least three days.
+
+- [ ] **P1. Day change.** Open Today just before and just after 04:00.
+  - **Expected:** the study day changes at 04:00, not at midnight.
+- [ ] **P2. Streak.** Study on two days in a row.
+  - **Expected:** the streak goes up by one each day, and the calendar rings each day.
+- [ ] **P3. One backup a day.** Look in the backup folder each day.
+  - **Expected:** one `hanzi-studio-YYYY-MM-DD.json.gz` per study day.
+- [ ] **P4. Due counts.** Each morning, note "Reviews due".
+  - **Expected:** it grows gently with each lesson, not by hundreds. If it gets large, Today says "New lessons are paused" until you clear some.
+- [ ] **P5. Nothing drifts.** On day 3, do **Settings** → **Data** → **Rebuild**.
+  - **Expected:** "Projections rebuilt." and every number on Today and Stats is unchanged.
+
+### Sign-off before v2-M4 🆕
+
+- [ ] Every box above is ticked, or the problem is in section 4.
+- [ ] The restore drill (G13) worked with a real backup file.
+- [ ] Audio flags are exported (3.1) and content flags are exported (J6).
+- [ ] You're happy with the dark theme colours (I8), or you've noted changes.
+- [ ] You've told Claude to go through section 4. Bugs are fixed before M4 starts, because sync makes every later fix touch two devices.
 
 ## 3. Checks only a person can do ⏳
 
@@ -270,7 +406,7 @@ The automated tests never hear audio, hold a pen or judge how text looks.
 
 Open `http://localhost:5317/dev/audio`. It lists every clip, with a ▶ button, its source and a **flag** box. `audio-cmn` is a human recording; `kokoro` is a computer-made one and needs the closest listening.
 
-- [ ] 🆕 **HSK 2 sentences:** there are 1,508 new computer-made sentences that nobody has listened to. Spend 10 minutes on them, and flag anything odd.
+- [ ] 🆕 **HSK 2 and HSK 3 sentences:** 1,508 HSK 2 and 1,991 HSK 3 computer-made sentences that nobody has listened to. Spend 10 minutes on each set, and flag anything odd.
 - [ ] **Clarity:** play about 30 words and 20 sentences. No clipped starts or ends, clicks or hiss.
 - [ ] **Tones:** the sound matches the pinyin on the row. Listen most carefully to:
   - similar sounds, such as 是 / 十 / 四
@@ -301,6 +437,7 @@ Use **Practice** → **Free writing**, with both **Trace** and **From memory**.
 - [ ] **Contrast:** small grey text (key hints, card notes) is easy to read. Gold is used only for lines and shapes, never for text.
 - [ ] **Tone colours:** you can tell the five apart, and the tone marks work without the colours (**Settings** → **Tone colours** off).
 - [ ] **Right and wrong:** green ✓ and brown ✕ are easy to tell apart, and red never means "wrong".
+- [ ] 🆕 **Both themes:** repeat the contrast and tone-colour checks above in the dark theme.
 
 `http://localhost:5317/dev/styleguide` shows the colours and components on one page.
 
@@ -309,7 +446,7 @@ Use **Practice** → **Free writing**, with both **Trace** and **From memory**.
 Export your audio flags first. Then close both test windows, press `Ctrl+C` in the `npm run dev` window, and delete the test profiles. This permanently removes their test progress:
 
 ```powershell
-Remove-Item -Recurse -Force "$env:USERPROFILE\hanzi-qa-edge","$env:USERPROFILE\hanzi-qa-edge-2"
+Remove-Item -Recurse -Force "$env:USERPROFILE\hanzi-qa-edge","$env:USERPROFILE\hanzi-qa-edge-2","$env:USERPROFILE\hanzi-qa-edge-3"
 ```
 
 Your normal Edge profile isn't touched.

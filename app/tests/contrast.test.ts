@@ -1,11 +1,14 @@
 import { readFileSync } from 'node:fs';
 import { expect, test } from 'vitest';
 
-// SPEC §17.1: every allowed text/background pair reaches WCAG AA (4.5:1). Gold is never text.
+// SPEC §17.1: every allowed text/background pair reaches WCAG AA (4.5:1) in both themes (v2-M3). Gold is never text.
 const css = readFileSync(new URL('../src/design/tokens.css', import.meta.url), 'utf8');
-const tok = (name: string) => {
-  const m = new RegExp(`--${name}:\\s*(#[0-9a-fA-F]{6})`).exec(css);
-  if (!m) throw new Error(`token --${name} missing`);
+const [light, dark] = css.split(":root[data-theme='dark']");
+const THEMES = { light: light!, dark: dark!.slice(0, dark!.indexOf('}')) };
+type ThemeName = keyof typeof THEMES;
+const tok = (theme: ThemeName, name: string) => {
+  const m = new RegExp(`--${name}:\\s*(#[0-9a-fA-F]{6})`).exec(THEMES[theme]);
+  if (!m) throw new Error(`${theme} token --${name} missing`);
   return m[1]!;
 };
 
@@ -37,16 +40,22 @@ const TEXT = [
 const SURFACES = ['paper-50', 'paper-100', 'lacquer-50'];
 const pairs: [string, string][] = [
   ...TEXT.flatMap((t) => SURFACES.map((s) => [t, s] as [string, string])),
-  ['paper-50', 'lacquer-700'], // primary button and seal
-  ['paper-50', 'lacquer-800'], // primary button hover
-  ['paper-50', 'jade-600'], // feedback icon
-  ['paper-50', 'umber-600'],
+  ['on-accent', 'lacquer-700'], // primary button and seal
+  ['on-accent', 'lacquer-800'], // primary button hover
+  ['on-accent', 'jade-600'], // feedback icon
+  ['on-accent', 'umber-600'],
 ];
+const cases = (['light', 'dark'] as const).flatMap((th) => pairs.map(([fg, bg]) => [th, fg, bg] as const));
 
-test.each(pairs)('%s on %s meets AA', (fg, bg) => {
-  expect(ratio(tok(fg), tok(bg))).toBeGreaterThanOrEqual(4.5);
+test.each(cases)('%s: %s on %s meets AA', (th, fg, bg) => {
+  expect(ratio(tok(th, fg), tok(th, bg))).toBeGreaterThanOrEqual(4.5);
 });
 
-test('gold fails AA as text, so it stays a line colour', () => {
-  expect(ratio(tok('gold-500'), tok('paper-50'))).toBeLessThan(4.5);
+test.each(['light', 'dark'] as const)('%s: gold fails AA as text, so it stays a line colour', (th) => {
+  expect(ratio(tok(th, 'gold-500'), tok(th, 'paper-50'))).toBeLessThan(4.5);
+});
+
+test('the dark theme overrides every colour token', () => {
+  const names = [...THEMES.light.matchAll(/--([a-z0-9-]+):\s*#/g)].map((m) => m[1]!);
+  for (const n of names) expect(tok('dark', n)).not.toBe(tok('light', n));
 });
