@@ -676,11 +676,28 @@ The app is therefore always served at `http://localhost:5317`:
 | `--tone-3` | `#2F6B4F` | Jade |
 | `--tone-4` | `#2E4A7D` | Indigo |
 | `--tone-5` | `#6B6057` | Grey |
+| `--on-accent` | `#FBF7EE` | Text and marks on lacquer, jade and umber fills (added in v2-M3) |
 
 Colour rules:
 - **Red is never used for "wrong".** In Chinese design red reads as good and lucky, and here it is the brand colour.
 - All text pairs must reach WCAG AA (4.5:1) on `--paper-50` and `--paper-100`. A token contrast test in CI enforces this.
 - Gold fails AA as text, which is why it is restricted to lines and borders.
+
+**Dark "lacquer" theme (v2-M3).** The same tokens are redefined under `:root[data-theme='dark']`; Settings → Study → Theme chooses Light (default), Dark or Match the system. The look follows Chinese lacquerware: warm lacquer black instead of pure black, rice-paper cream text, cinnabar (朱) accents and gilt hairlines. Accents are lighter than in the light theme so they read as text on black, which is why text on them (`--on-accent`) turns dark.
+
+| Token | Dark hex | Token | Dark hex |
+|---|---|---|---|
+| `--paper-50` | `#17110E` | `--ink-900` | `#F1E6D0` |
+| `--paper-100` | `#211915` | `--ink-700` | `#D2C3A8` |
+| `--paper-200` | `#352A22` | `--ink-500`, `--tone-5` | `#AA9A80` |
+| `--lacquer-50` | `#2E1714` | `--jade-600`, `--tone-3` | `#78BB95` |
+| `--lacquer-700` | `#D9654F` | `--umber-600` | `#CDA58C` |
+| `--lacquer-800` | `#E77D66` | `--tone-1` | `#F08A68` |
+| `--gold-500` | `#86693B` | `--tone-2` | `#D9AE5A` |
+| `--gold-300` | `#5B4A2E` | `--tone-4` | `#93ABE0` |
+| `--on-accent` | `#17110E` | | |
+
+The contrast test checks every pair above in both themes, and the axe sweep runs every route in both.
 
 ### 17.2 Typography
 - **Hanzi display:** Noto Serif SC, or TC when Taiwan mode shows traditional.

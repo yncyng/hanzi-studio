@@ -39,7 +39,7 @@ function useGoKeys() {
 export function BrandMark() {
   return (
     <div className="flex items-center gap-3">
-      <span className="flex h-10 w-10 items-center justify-center rounded-[3px] bg-lacquer-700 font-hanzi text-2xl text-paper-50">
+      <span className="flex h-10 w-10 items-center justify-center rounded-[3px] bg-lacquer-700 font-hanzi text-2xl text-on-accent">
         学
       </span>
       <span className="leading-tight">

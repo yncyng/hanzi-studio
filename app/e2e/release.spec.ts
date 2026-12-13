@@ -20,53 +20,64 @@ const seed = `(async () => {
   );
 })()`;
 
-test('no accessibility violations on any route', async ({ page }) => {
-  test.setTimeout(240_000);
-  await dev(page);
-  await page.goto('/welcome');
-  await ready(page);
-  const found: string[] = [];
-  const check = async (name: string) => {
-    const { violations } = await new AxeBuilder({ page }).analyze();
-    found.push(...violations.map((v) => `${name}: ${v.id} (${v.nodes.length}) ${v.nodes[0]!.html.slice(0, 160)}`));
-  };
-  await expect(page.getByRole('heading', { name: 'Welcome to Hanzi Studio' })).toBeVisible();
-  await check('/welcome');
-  await onboard(page);
-  await ready(page);
-  await page.evaluate(seed);
-  const [lesson, word, char] = (await page.evaluate(`(() => {
+for (const theme of ['light', 'dark'] as const)
+  test(`no accessibility violations on any route (${theme} theme)`, async ({ page }) => {
+    test.setTimeout(240_000);
+    await dev(page);
+    await page.goto('/welcome');
+    await ready(page);
+    if (theme === 'dark') {
+      await page.evaluate(
+        `window.__hanzi.store.append({ type: 'settings.change', payload: { key: 'theme', value: 'dark' } })`,
+      );
+      await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+    }
+    const found: string[] = [];
+    const check = async (name: string) => {
+      const { violations } = await new AxeBuilder({ page }).analyze();
+      found.push(...violations.map((v) => `${name}: ${v.id} (${v.nodes.length}) ${v.nodes[0]!.html.slice(0, 160)}`));
+    };
+    await expect(page.getByRole('heading', { name: 'Welcome to Hanzi Studio' })).toBeVisible();
+    await check('/welcome');
+    await onboard(page);
+    await ready(page);
+    await page.evaluate(seed);
+    const [lesson, word, char] = (await page.evaluate(`(() => {
     const { content } = window.__hanzi;
     return [content.lessons[13].id, content.lessons[0].wordIds[0], content.lessons[0].newCharIds[0]];
   })()`)) as string[];
-  for (const path of [
-    '/',
-    '/path',
-    '/practice',
-    '/library',
-    `/library/${word}`,
-    '/stats',
-    '/settings',
-    '/licences',
-    `/lesson/${lesson}`,
-    '/session/reviews',
-    '/session/writing',
-    '/practice/sentences',
-    '/practice/weak',
-    '/practice/tones/single',
-    '/practice/tones/pair',
-    '/practice/zhuyin/symbol',
-    '/practice/zhuyin/spell',
-    '/practice/zhuyin/type',
-    `/practice/write/${char}`,
-  ]) {
-    await page.goto(path);
-    await ready(page);
-    await page.waitForTimeout(500); // entry transitions
-    await check(path);
-  }
-  expect(found).toEqual([]);
-});
+    for (const path of [
+      '/',
+      '/path',
+      '/practice',
+      '/library',
+      `/library/${word}`,
+      '/stats',
+      '/settings',
+      '/licences',
+      `/lesson/${lesson}`,
+      '/session/reviews',
+      '/session/writing',
+      '/practice/sentences',
+      '/practice/weak',
+      '/practice/tones/single',
+      '/practice/tones/pair',
+      '/practice/zhuyin/symbol',
+      '/practice/zhuyin/spell',
+      '/practice/zhuyin/type',
+      `/practice/write/${char}`,
+    ]) {
+      await page.goto(path);
+      await ready(page);
+      await page.waitForTimeout(500); // entry transitions
+      await check(path);
+      if (theme === 'dark' && ['/', `/lesson/${lesson}`, '/settings', '/practice/sentences'].includes(path))
+        await page.screenshot({
+          path: `screenshots/dark${path.split('/')[1] ? '-' + path.split('/')[1] : '-today'}.png`,
+        });
+    }
+    expect(found).toEqual([]);
+  });
 
 test('once installed, the app works with the server and the network gone', async ({ page, context }) => {
   await dev(page);
