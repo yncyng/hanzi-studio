@@ -69,6 +69,7 @@ export function Library() {
           <option value="">All stages</option>
           <option value="1">HSK 1</option>
           <option value="2">HSK 2</option>
+          <option value="3">HSK 3</option>
         </select>
         <select aria-label="Lesson" className={select} value={lesson} onChange={(e) => set('lesson', e.target.value)}>
           <option value="">All lessons</option>

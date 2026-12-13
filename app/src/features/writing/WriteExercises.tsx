@@ -24,7 +24,7 @@ export function useCharPrompt(char: Character) {
   const words = [...content.words.values()]
     .filter((w) => w.charIds.includes(char.id))
     .sort((a, b) => lessonOf(a) - lessonOf(b) || 0);
-  const single = words.find((w) => w.simp === char.char);
+  const single = words.find((w) => w.simp === char.char && w.lessonId);
   const word = single ?? words[0];
   const idx = word ? [...word.simp].indexOf(char.char) : -1;
   return {

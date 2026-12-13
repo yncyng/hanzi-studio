@@ -104,6 +104,8 @@ The official totals are 500, 772 and 973 words. The small differences come from 
 
 *Updated in M2:* nine source entries carry two official HSK 1–2 readings (homographs such as 得 dé / de, 地 de / dì, 还 hái / huán). Each reading becomes its own word, so v1 emits **1,265 words** (`content/reports/readings.md`).
 
+*Updated in v2-M1:* HSK 3 has 961 words after splitting: 953 from the source, plus 8 readings that are official at level 3 (行 háng, 重 chóng). In authored files, a bare word means the reading at its lowest level. The words are in the app before their lessons; totals such as "words learned" count only words that a lesson teaches.
+
 - **TOCFL** (Taiwan's test) is not used, because its word list is not openly licensed.
 
 ### 4.2 Structure

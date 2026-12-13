@@ -8,21 +8,23 @@ the same or an earlier stage. Purely graphic pieces (一 in 上) are not teachin
 import yaml
 
 from . import jsonio, registry
-from .paths import AUTHORED, BUILD, STAGES_IN_V1
+from .paths import AUTHORED, BUILD, STAGES
 
 
 def word_index(words: list[dict]) -> dict[str, dict]:
-    """Lookup by 'simp' (when unique) and by 'simp|pinyin'."""
+    """Lookup by 'simp|pinyin', and by 'simp' when only one reading belongs to its lowest level (了 is le5, not liao3)."""
     idx: dict[str, dict] = {}
-    count: dict[str, int] = {}
+    lowest: dict[str, list[dict]] = {}
     for w in words:
-        count[w["simp"]] = count.get(w["simp"], 0) + 1
+        same = lowest.setdefault(w["simp"], [])
+        if same and w["hsk3"] < same[0]["hsk3"]:
+            same.clear()
+        if not same or w["hsk3"] == same[0]["hsk3"]:
+            same.append(w)
     for w in words:
         idx[f"{w['simp']}|{w['pinyin']}"] = w
         idx[f"{w['simp']}|{w['pinyin'].replace(' ', '')}"] = w  # sentence tokens can't contain spaces
-        if count[w["simp"]] == 1:
-            idx[w["simp"]] = w
-    return idx
+    return idx | {simp: same[0] for simp, same in lowest.items() if len(same) == 1}
 
 
 def load_lessons(stage: int) -> list[dict]:
@@ -50,7 +52,7 @@ def build(words: list[dict], chars: list[dict]) -> tuple[list[dict], list[str], 
     lessons: list[dict] = []
     seen: dict[str, str] = {}
     gindex = 0
-    for stage in STAGES_IN_V1:
+    for stage in STAGES:
         grammar = load_grammar(stage)
         for n, spec in enumerate(load_lessons(stage), start=1):
             gindex += 1
@@ -97,7 +99,7 @@ def build(words: list[dict], chars: list[dict]) -> tuple[list[dict], list[str], 
                 }
             )
     # Rule 4: every word of a planned stage is in exactly one lesson.
-    planned = {s for s in STAGES_IN_V1 if load_lessons(s)}
+    planned = {s for s in STAGES if load_lessons(s)}
     for w in words:
         if w["hsk3"] in planned and w["id"] not in seen:
             errs.append(f"{w['simp']}|{w['pinyin']} (HSK {w['hsk3']}) is in no lesson")

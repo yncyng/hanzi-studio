@@ -137,7 +137,7 @@ export function Today() {
           <StatCard
             label="Next lesson"
             value={next ? `${next.index}. ${next.title}` : 'All done'}
-            sub={`${words} of ${content.words.size} words learned`}
+            sub={`${words} of ${content.taughtWords} words learned`}
           />
           {STREAK_MILESTONES.includes(streak) ? (
             <div className="flex items-center justify-center">

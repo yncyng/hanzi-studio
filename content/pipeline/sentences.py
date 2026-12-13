@@ -14,7 +14,7 @@ from `grammar/hsk{N}.yaml` are added to the lesson that teaches the point.
 import yaml
 
 from . import jsonio, registry
-from .paths import AUTHORED, BUILD, STAGES_IN_V1
+from .paths import AUTHORED, BUILD, STAGES
 from .plan import load_exempt, load_grammar, word_index
 
 PUNCT = set("，。？！、：；“”…—《》")
@@ -49,7 +49,7 @@ def build(words: list[dict], lessons: list[dict]) -> tuple[list[dict], list[str]
     errs: list[str] = []
     sentences: list[dict] = []
     seen_text: set[str] = set()
-    for stage in STAGES_IN_V1:
+    for stage in STAGES:
         stage_lessons = [lesson for lesson in lessons if lesson["stage"] == stage]
         if not stage_lessons:
             continue

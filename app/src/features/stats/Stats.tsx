@@ -281,7 +281,7 @@ export function Stats() {
     meanings.forEach((t, i) => out.push({ day: Math.floor((t - start) / 86_400_000), v: i + 1 }));
     return out;
   }, [s.cards]);
-  const totalWords = content.words.size;
+  const totalWords = content.taughtWords;
   const rate = (k: string) => toneErrorRate(s.toneStats[k]);
   const confusion = [1, 2, 3, 4, 5].map((h) => {
     const counts = [1, 2, 3, 4, 5].map((a) => s.toneStats[`T${h}>T${a}`]?.recent.length ?? 0);

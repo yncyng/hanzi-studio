@@ -4,6 +4,7 @@ import pytest
 
 from pipeline import jsonio
 from pipeline.paths import BUILD
+from pipeline.plan import word_index
 from pipeline.sentences import parse_line
 
 pytestmark = pytest.mark.skipif(not (BUILD / "sentences.json").exists(), reason="run the pipeline first")
@@ -23,6 +24,16 @@ def test_every_word_in_exactly_one_lesson(stage, n_words, n_lessons):
     placed = [wid for x in lessons for wid in x["wordIds"]]
     assert len(placed) == len(set(placed)) == len(words) == n_words
     assert len(lessons) == n_lessons
+
+
+def test_a_bare_word_means_its_lowest_level_reading():
+    def word(simp, pinyin, level):
+        return {"simp": simp, "pinyin": pinyin, "hsk3": level}
+
+    le, liao, guo4, guo5 = word("了", "le5", 1), word("了", "liao3", 3), word("过", "guo4", 1), word("过", "guo5", 1)
+    idx = word_index([liao, le, guo4, guo5])
+    assert idx["了"] is le and idx["了|liao3"] is liao
+    assert "过" not in idx  # two readings at one level stay ambiguous
 
 
 def test_no_sentence_uses_a_word_before_its_lesson():

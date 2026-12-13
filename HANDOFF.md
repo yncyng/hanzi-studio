@@ -12,11 +12,12 @@ Written 2026-12-13 at the end of the overnight run that finished v1. `SPEC.md` a
 |---|---|---|---|
 | `m14-hsk2-content` | `main` | HSK 2 content and audio | pushed, **PR not opened** |
 | `m15-zhuyin` | `m14-hsk2-content` | Zhuyin & 大千 module | pushed, **PR not opened** |
-| `m16-hardening` | `m15-zhuyin` | Hardening, release checks, these docs | pushed, **PR not opened** |
+| `m16-hardening` | `m15-zhuyin` | Hardening, release checks, the v1 docs | pushed, **PR not opened** |
+| `v2-m1-hsk3-words` | `m16-hardening` | v2-M1 part 1: HSK 3 words; the latest docs | pushed, **PR not opened** |
 
 - **Why no PRs:** `gh` isn't installed on this PC and GitHub isn't signed in in the app's browser. `OVERNIGHT_REPORT.md` §2 has one link per PR that opens GitHub's form already filled in.
 - **CI hasn't run on these branches yet**: it runs on pull requests and on `main`. Everything CI runs passed locally.
-- **Merge in order**: M14, then M15, then M16. After merging one, change the next PR's base to `main`.
+- **Merge in order**: M14, M15, M16, then the v2 branch. After merging one, change the next PR's base to `main`.
 - Earlier work (M0–M13 and the review fixes) is on `main` through PRs [1](https://github.com/yncyng/hanzi-studio/pull/1), [2](https://github.com/yncyng/hanzi-studio/pull/2) and [3](https://github.com/yncyng/hanzi-studio/pull/3).
 
 ## 1. Completed work
@@ -123,6 +124,10 @@ Written 2026-12-13 at the end of the overnight run that finished v1. `SPEC.md` a
 - Tracing has a character card and audio. Taiwan mode has traditional tiles and puts the Taiwan term first.
 - Settings → Licences renders `LICENSES.md`. Settings → Data exports the review log as CSV for the FSRS optimiser (`domain/srs/revlog.ts`).
 
+### v2-M1 part 1 — HSK 3 words (branch `v2-m1-hsk3-words`)
+- `STAGES = (1, 2, 3)` in `pipeline/paths.py` (was `STAGES_IN_V1`). 961 words, 899 characters in total, 300 handwriting characters. HSK 1–2 output is unchanged.
+- Words without a lesson have no `lessonId`. `content.taughtWords` counts only taught words, for "words learned" totals.
+
 ## 2. Verification status
 
 **Working (automated):**
@@ -194,7 +199,7 @@ Written 2026-12-13 at the end of the overnight run that finished v1. `SPEC.md` a
 
 **Content (`app/public/content/v1/`):**
 - `manifest.json` (counts, sources, packs)
-- `hsk1.json` and `hsk2.json` (`{words, characters, lessons, sentences, grammar}`; a sentence has `tokensTrad` when a tile differs in traditional)
+- `hsk1.json`, `hsk2.json` and `hsk3.json` (`{words, characters, lessons, sentences, grammar}`; a sentence has `tokensTrad` when a tile differs in traditional; HSK 3 has words and characters but no lessons yet)
 - `syllables.json`, `strokes/{codepoint-hex}.json` (with `ARPHICPL.TXT`)
 - `fonts/` (`fonts.css`, 4 × woff2, `OFL.txt`)
 - `audio/{cn,syllables,packs}/`
@@ -223,12 +228,39 @@ Written 2026-12-13 at the end of the overnight run that finished v1. `SPEC.md` a
 ## 4. Exact pickup point
 
 **Yours, before tagging v1.0.0:**
-1. Open and merge the three PRs in order (§0).
+1. Open and merge the M14–M16 PRs in order (§0). Tag v1.0.0 **before** merging the v2 branch.
 2. Do the restore drill (`LIVE_TESTING.md` G13) and the checks only a person can do (section 3).
 3. Confirm the app code licence (MIT).
 4. Then: `git tag v1.0.0` and `git push origin v1.0.0`.
 
-**Next build work: ROADMAP v2-M1, HSK 3 content.** It works like M14, on a branch from `m16-hardening` (or `main` once it is merged).
+**Next build work: finish ROADMAP v2-M1, HSK 3 content.** Part 1 (words, characters, glosses, word audio) is done on `v2-m1-hsk3-words`. Still to write, on a branch from it:
+- `lessons/hsk3.yaml`: about 120 lessons with all **961** words. Lesson numbers restart at 1 in the file; the global index continues from 155.
+- `grammar/hsk3.yaml`: from the level 3 rows of `hsk30-grammar.csv` (row 131 onwards).
+- `sentences/hsk3/*.yaml`: at least 5 per lesson, every new word in at least 2 sentences within 4 lessons, known words only.
+- HSK 3 entries in `tw_variants.yaml`, then audio (`tts` → `audio` → `emit`).
+- Update the HSK 3 chapter text in `Path.tsx` and the pack name in `AudioSettings.tsx`, and add HSK 3 to `e2e/path.spec.ts` and `test_curriculum.py`.
+
+**What worked for HSK 2:**
+- Write the whole lesson plan first. The plan stage fails while any word is unplaced, so list the leftovers with a short script and place them before writing sentences.
+- Watch the component rule: 近 needs 斤, 够 and 狗 need 句, 油 needs 由. One character can force a whole word into an early lesson.
+- Write sentences in batches of about 24 lessons, 10–16 each, and run `plan` then `sentences` after each batch. Filter the errors to the lessons written so far.
+- Homographs in sentences need `simp|pinyin`, except that a bare word now means its lowest-level reading: 了 is le, so write `了|liao3` for the other one.
+- Trial runs add sentence IDs to `registry/ids.json`. Before committing, restore that file from git and run `pipeline all` once, so it holds only final sentences.
+- Read `reports/convert-review.md`, and fix real errors in `trad_overrides.yaml`.
+
+### Ready-to-paste prompt for the next session
+```
+Read HANDOFF.md, SPEC.md, ROADMAP.md and LIVE_TESTING.md in D:\Hanzi Studio\hanzi-studio. Keep
+Ponytail full active. Finish ROADMAP v2-M1 on a new branch v2-m1-hsk3-lessons, created from
+v2-m1-hsk3-words (or from main if it is merged). Follow HANDOFF §4: author lessons/hsk3.yaml
+(~120 lessons, all 961 words, component-first rule), grammar/hsk3.yaml (official level 3 rows),
+sentences/hsk3/*.yaml (>= 5 per lesson, every new word in >= 2 sentences within 4 lessons, only
+known words) and HSK 3 tw_variants, in batches with the validator after each. Make
+`uv run pipeline all` pass, generate audio (tts -> audio -> emit), check Path unlocks HSK 3 after
+HSK 2 and extend the e2e. Run all checks (typecheck, lint, vitest, playwright, ruff, pytest,
+pipeline determinism), do a Ponytail review of the diff, fix what it finds, commit, push and open
+a PR. Keep HANDOFF.md, LIVE_TESTING.md and OVERNIGHT_REPORT.md current.
+```
 
 ### v2 notes for later milestones
 - **v2-M2 (personal weights)** needs about 1,000 real reviews. The CSV export is ready.

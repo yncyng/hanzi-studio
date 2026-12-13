@@ -24,9 +24,10 @@ def built():
 def test_snapshot_counts(built):
     words, chars, _ = built
     assert sum(w["hsk3"] == 1 for w in words) >= 506
-    assert len(words) == 1265  # 1,256 source words + 9 homograph splits (reports/readings.md)
-    assert len(chars) == 598
-    assert sum(c["handwriting"] for c in chars) == 297
+    # Source words plus homograph splits (reports/readings.md): 1,256 + 9 in HSK 1–2, 953 + 8 in HSK 3.
+    assert [sum(w["hsk3"] == s for w in words) for s in (1, 2, 3)] == [511, 754, 961]
+    assert len(chars) == 899
+    assert sum(c["handwriting"] for c in chars) == 300
 
 
 def test_validator_passes_and_catches_missing_strokes(built):
@@ -47,6 +48,7 @@ def test_known_readings(built):
         ("行", "xing2"),
         ("得", "de5"),
         ("得", "de2"),
+        ("行", "hang2"),
         ("吧", "ba5"),
     ]:
         assert key in by

@@ -113,6 +113,8 @@ export type Content = {
   lessons: Lesson[]; // global order
   lessonById: Map<string, Lesson>;
   sentencesByWord: Map<string, Sentence[]>;
+  /** Words some lesson teaches: HSK 3 words are listed before their lessons exist. */
+  taughtWords: number;
   syllables: Syllable[];
 };
 
@@ -147,6 +149,7 @@ export function indexContent(manifest: Manifest, bundles: StageBundle[], syllabl
     lessons,
     lessonById: new Map(lessons.map((l) => [l.id, l])),
     sentencesByWord,
+    taughtWords: [...words.values()].filter((w) => w.lessonId).length,
     syllables,
   };
 }
