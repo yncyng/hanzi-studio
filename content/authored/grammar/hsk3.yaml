@@ -1,0 +1,416 @@
+# HSK 3 grammar points (CC0). Same format as hsk1.yaml. `official` is the row number in the HSK 3.0
+# grammar outline (ivankra/hsk30 hsk30-grammar.csv, level 3 = rows 131–211).
+points:
+  duration:
+    official: [181, 182]
+    title: "Verb + 了 + time — how long"
+    pattern: "Subject + Verb + 了 + duration (+ Object); … + 已经 + duration + 了"
+    explanation: >-
+      Put the length of time after the verb to say how long something went on. To say how long ago
+      something happened and is still true, put the time at the end: 他来中国三年了 means "he has been in
+      China for three years".
+    examples: ["我 等 了 他 半 个 小时 。 | I waited for him for half an hour.", "他 来 中国 已经 三 年 了 。 | He has been in China for three years now."]
+  gan-xuyao:
+    official: [133, 134]
+    title: "敢 and 需要 — dare and need"
+    pattern: "Subject + (不) 敢 / 需要 + Verb"
+    explanation: >-
+      敢 (gǎn) means "to dare": 不敢 is "not dare to". 需要 (xūyào) means "to need" and can take a verb or a
+      noun: 需要休息 "need to rest", 需要钱 "need money".
+    examples: ["我 不 敢 一 个 人 去 。 | I don't dare to go alone.", "你 需要 休息 。 | You need to rest."]
+  separable-verbs:
+    official: [135, 136]
+    title: "Separable verbs — 见面, 帮忙, 结婚"
+    pattern: "Verb part + 了 / 过 / number + Object part"
+    explanation: >-
+      Some two-character verbs are really a verb plus its object, such as 见面 (see + face) and 帮忙 (help +
+      business). 了, 过 and amounts go between the two parts: 见过两次面, 帮他一个忙. They can't take
+      another object directly: say 跟他见面, not 见面他.
+    examples: ["我们 见 过|guo5 两 次 面 。 | We've met twice.", "你 能 帮 我 一 个 忙 吗 ？ | Could you do me a favour?"]
+  ba-disposal:
+    official: [157, 184]
+    title: "把 — doing something to something"
+    pattern: "Subject + 把 + Object + Verb + where / result"
+    explanation: >-
+      把 moves the object in front of the verb, so you can say what happens to it: where it goes, or what
+      state it ends up in. The verb never stands alone; it needs something after it, such as 到桌子上 or 完.
+    examples: ["请 把 书 放到 桌子 上 。 | Please put the book on the table.", "我 把 作业 写 完 了 。 | I've finished my homework."]
+  bei-passive:
+    official: [157, 185]
+    title: "被 — the passive"
+    pattern: "Thing + 被 (+ Doer) + Verb + result"
+    explanation: >-
+      被 makes a passive sentence: the thing affected comes first and the doer after 被. It is mostly
+      used for things that went wrong. In speech, 叫 and 让 can replace 被, but then the doer must be said.
+    examples: ["我 的 皮包 被 人 拿 走 了 。 | My bag has been stolen.", "杯子 被 他 打破 了 。 | The cup was broken by him."]
+  weile:
+    official: [150, 153, 156, 202]
+    title: "为了 and 由 — for, in order to, by"
+    pattern: "为了 + goal，Subject + Verb；… 由 + person + Verb"
+    explanation: >-
+      为了 (wèile) gives a purpose, usually at the start: "in order to". 为 (wèi) means "for someone".
+      由 says who is responsible: 由你决定 "it's up to you to decide".
+    examples: ["为了 学 好 汉语 ， 他 每 天 都 读书 。 | To learn Chinese well, he studies every day.", "这 件 事 由 你 决定 。 | It's up to you to decide this."]
+  chule:
+    official: [158, 168]
+    title: "除了……(以外) — except, besides"
+    pattern: "除了 A (以外)，B 都 / 还 / 也 ……"
+    explanation: >-
+      With 都 in the second part, 除了 means "except": A is left out. With 还 or 也, it means "besides":
+      A is included and there is more.
+    examples: ["除了 他 ， 大家 都 来 了 。 | Everyone came except him.", "除了 汉语 ， 我 还|hai2 学 英语 。 | Besides Chinese, I'm also learning English."]
+  measure-words-3:
+    official: [139, 141, 163]
+    title: "More measure words — 双, 张, 群, 种"
+    pattern: "Number + Measure word + Noun; Measure word doubled = every one"
+    explanation: >-
+      双 is a pair, 张 a flat thing, 群 a group or flock, 种 a kind, 只 an animal, 支 a pen or a team.
+      Doubled, a measure word means "every one": 个个 "each and every one".
+    examples: ["我 买 了 一 双 鞋 。 | I bought a pair of shoes.", "那里 有 一 群 羊 。 | There's a flock of sheep over there.", "他们 个 个 都 很 高兴 。 | Every one of them is happy."]
+  emphasis-shi:
+    official: [207, 208]
+    title: "是 for emphasis; a rising question"
+    pattern: "Subject + 是 + Adjective / Verb；statement + ？"
+    explanation: >-
+      A stressed 是 before an adjective or verb means "really is": 他是很忙 "he really is busy". A plain
+      statement said with a rising voice becomes a question, often showing surprise.
+    examples: ["他 是 很 忙 ， 不 是 不 想 来 。 | He really is busy; it's not that he doesn't want to come.", "你 也 知道 这 个 消息 ？ | You know about this too?"]
+  youyu-yinci:
+    official: [155, 160, 201]
+    title: "由于……，因此…… — due to …, therefore …"
+    pattern: "由于 + reason，(所以 / 因此) + result"
+    explanation: >-
+      由于 is a more formal 因为. 因此 means "therefore" and starts the result. Both are common in writing
+      and on the news.
+    examples: ["由于 下雨 ， 我们 没 去 公园 。 | Because of the rain, we didn't go to the park.", "他 病 了 ， 因此 没 来 上班 。 | He was ill, so he didn't come to work."]
+  qishi-queshi:
+    official: [149]
+    title: "其实, 确实, 并 — tone adverbs"
+    pattern: "Subject + 其实 / 确实 / 并不 + Verb"
+    explanation: >-
+      These adverbs add the speaker's attitude. 其实 "actually" corrects what someone thinks. 确实
+      "really, indeed" agrees. 并不 / 并没 "not at all" denies something firmly. 根本 and 绝对 work the
+      same way: 根本不 "not at all", 绝对 "absolutely".
+    examples: ["其实 我 不 喜欢 吃 鱼 。 | Actually, I don't like fish.", "这 个 问题 确实 很 难 。 | This question really is hard.", "我 并 不 认识 他 。 | I don't actually know him at all."]
+  prefixes-suffixes:
+    official: [131, 132]
+    title: "Prefixes and suffixes — 老-, 小-, 第-, -头, -子, -家"
+    pattern: "老 / 小 / 第 + …；… + 头 / 子 / 家 / 们 / 儿"
+    explanation: >-
+      Some characters only build words. 第 makes ordinal numbers (第二). 老 and 小 go before family
+      names in friendly speech (老王, 小李). -头 and -子 make nouns (木头, 桌子), -家 names an expert
+      (画家, 作家) and -们 makes people plural (我们).
+    examples: ["这 张 桌子 是 木头 的 。 | This table is made of wood.", "画家 和 作家 都 来 了 。 | The painter and the writer both came."]
+  topic-comment:
+    official: [183]
+    title: "Topic + subject + description"
+    pattern: "Topic + Subject + Adjective / Verb"
+    explanation: >-
+      Chinese can put a topic first and then a whole small sentence about it: 他身体很好 is literally
+      "he — body very good". English uses "his" or "in" instead.
+    examples: ["他 身体 很 好 。 | He's in good health.", "她 个子 很 高 。 | She's tall."]
+  cengjing-conglai:
+    official: [144]
+    title: "曾经 and 从来 — once, never"
+    pattern: "Subject + 曾经 + Verb + 过；Subject + 从来 + 不 / 没 + Verb"
+    explanation: >-
+      曾经 says something happened at some time in the past, usually with 过. 从来 goes with a negative:
+      从来不 "never (as a habit)", 从来没 + 过 "have never once". 早已 means "long ago, already".
+    examples: ["我 曾经 去 过|guo5 北京 。 | I've been to Beijing before.", "他 从来 不 喝 酒 。 | He never drinks."]
+  zicong:
+    official: [151, 169]
+    title: "自从 and 从……起 — since, from … on"
+    pattern: "自从 + past event，……；从 + time + 起，……"
+    explanation: >-
+      自从 marks a point in the past from which something has been true. 从……起 marks a start, often in the
+      future: 从明天起 "from tomorrow on".
+    examples: ["自从 来 了 中国 ， 他 每 天 都 说 汉语 。 | Since coming to China, he speaks Chinese every day.", "从 今天 起 ， 我 不 喝 酒 了 。 | From today on, I'm not drinking any more."]
+  comparison-4:
+    official: [188]
+    title: "More comparisons with 比"
+    pattern: "A + Verb + 得 + 比 B + Adj；A 比 B + 早 / 多 + Verb + amount；A 不比 B + Adj"
+    explanation: >-
+      To compare how people do something, use 得: 他跑得比我快. To say by how much, put 早, 晚, 多 or 少 before
+      the verb and the amount after it. 不比 means "not more … than", roughly "about as".
+    examples: ["他 跑 得|de5 比 我 快 。 | He runs faster than me.", "我 比 他 早 来 十 分钟 。 | I came ten minutes earlier than him.", "这 个 不 比 那 个 贵 。 | This one isn't any dearer than that one."]
+  pivot-2:
+    official: [187]
+    title: "叫, 派, 请, 让 — getting someone to do something"
+    pattern: "Subject + 叫 / 派 / 请 / 让 + Person + Verb"
+    explanation: >-
+      The person in the middle is both the object of the first verb and the doer of the second. 派 is "to
+      send (on a job)", 请 "to ask politely or invite", 叫 and 让 "to tell, to have".
+    examples: ["老板 派 他 去 北京 。 | The boss sent him to Beijing.", "妈妈 叫 我 去 买 菜 。 | Mum told me to go and buy vegetables."]
+  shouxian-ranhou:
+    official: [194]
+    title: "首先……，然后…… — first …, then …"
+    pattern: "首先 + step 1，然后 + step 2"
+    explanation: >-
+      首先 "first of all" starts a list of steps or points; 然后 "then" gives the next one. 其次 "secondly"
+      is used for points in a talk.
+    examples: ["首先 ， 我 想 谢谢 大家 。 | First of all, I'd like to thank everyone.", "我们 首先 讨论 这 个 问题 ， 然后 再 吃饭 。 | First we'll discuss this question, and then we'll eat."]
+  zhiyou-cai:
+    official: [160, 200]
+    title: "只有……，才…… — only if …"
+    pattern: "只有 + condition，(Subject) 才 + result"
+    explanation: >-
+      只有……才 says the condition is the only way: without it, no result. Compare 只要……就 from HSK 2,
+      where the condition is enough.
+    examples: ["只有 努力 ， 才 能 成功 。 | Only by working hard can you succeed.", "只有 你 才 能 帮 我 。 | Only you can help me."]
+  yaoshi-jiu:
+    official: [160, 199]
+    title: "要是……，就…… — if …"
+    pattern: "要是 + condition，(Subject) 就 + result"
+    explanation: >-
+      要是 is a spoken word for "if", like 如果. 就 comes after the subject of the second part.
+    examples: ["要是 明天 下雨 ， 我们 就 不 去 了 。 | If it rains tomorrow, we won't go.", "要是 有 问题 ， 就 给 我 打电话 。 | If there's a problem, call me."]
+  bujin-erqie:
+    official: [143, 160, 195, 196]
+    title: "不仅……，而且 / 还…… — not only … but also"
+    pattern: "不仅 / 不光 + A，而且 / 还 + B；…，并且 …"
+    explanation: >-
+      不仅 and 不光 mean "not only"; the second part adds more with 而且, 还 or 也. 并且 "and also" joins
+      two actions or facts. 仅, 仅仅 and 光 alone mean "only, just".
+    examples: ["他 不仅 会 说 汉语 ， 还|hai2 会 写 汉字 。 | Not only can he speak Chinese, he can write characters too.", "这 家 店 不光 便宜 ， 而且 很 干净 。 | This shop is not only cheap but also clean."]
+  compound-directional:
+    official: [177]
+    title: "Verb + 上来 / 下去 / 出来 — direction complements"
+    pattern: "Verb + 上 / 下 / 进 / 出 / 回 / 过 / 起 + 来 / 去"
+    explanation: >-
+      After a verb, the first part gives the direction (up, down, in, out, back, over), and 来 or 去 says
+      whether it moves towards or away from the speaker: 走下来 "walk down (here)", 拿出来 "take out".
+    examples: ["他 从 楼上 走 下来 了 。 | He walked down from upstairs.", "请 把 书 拿 出来 。 | Please take your books out."]
+  approx-numbers:
+    official: [148, 204]
+    title: "大概, 左右, 两三 — about, around"
+    pattern: "大概 / 大约 + number；number + 左右；两三 / 三四 + measure"
+    explanation: >-
+      大概 and 大约 go before a number, 左右 after it. Two neighbouring numbers together also mean "about":
+      两三个 "two or three". 恐怕 "I'm afraid, probably" is a guess about something unwelcome.
+    examples: ["他 大概 三 十 岁 。 | He's about thirty.", "我们 等 了 两 三 个 小时 。 | We waited two or three hours.", "会议 五 点 左右 结束 。 | The meeting ends around five."]
+  degree-adverbs-3:
+    official: [142]
+    title: "比较, 更加, 相当 — rather, even more, quite"
+    pattern: "Subject + 比较 / 更加 / 相当 + Adjective"
+    explanation: >-
+      比较 "fairly, rather" is milder than 很. 更加 "even more" is a stronger 更. 相当 "quite, very" is a
+      little formal. 还 can also mean "fairly": 还可以 "not bad".
+    examples: ["今天 比较 冷 。 | It's rather cold today.", "他 比 以前 更加 努力 了 。 | He's working even harder than before.", "这 个 问题 相当 难 。 | This question is quite hard."]
+  ganjin-like:
+    official: [144]
+    title: "立刻, 赶紧, 连忙 — at once, hurry"
+    pattern: "Subject + 立刻 / 赶紧 / 赶快 / 连忙 + Verb"
+    explanation: >-
+      立刻 "immediately". 赶紧 and 赶快 "hurry up and …", also in commands. 连忙 "hastily" only
+      describes what someone did, never a command.
+    examples: ["下雨 了 ， 我们 赶紧 回家 吧 。 | It's raining — let's hurry home.", "他 听到 消息 ， 立刻 来 了 。 | He came at once when he heard the news."]
+  tongchang-wangwang:
+    official: [145]
+    title: "通常, 往往, 总是 — usually, often, always"
+    pattern: "Subject + 通常 / 往往 / 总是 + Verb"
+    explanation: >-
+      通常 "usually" describes a normal habit. 往往 "tends to" describes what typically happens under some
+      condition. 总是 and 总 mean "always", sometimes with a complaint.
+    examples: ["我 通常 七 点 起床 。 | I usually get up at seven.", "周末 他 往往 在 家 休息 。 | At weekends he tends to rest at home."]
+  ge-mei-renhe:
+    official: [137, 138]
+    title: "各, 每, 任何; 谁都, 什么都 — every, any"
+    pattern: "各 / 每 / 任何 + noun；question word + 都 / 也 + Verb"
+    explanation: >-
+      各 "each, various" and 每 "every" go before nouns; 任何 "any" usually comes with 都 or a negative.
+      A question word with 都 or 也 means "any-" or "every-": 谁都 "anyone", 什么都不 "nothing at all".
+    examples: ["各位 ， 欢迎 你们 ！ | Welcome, everyone!", "谁 都 可以 参加 。 | Anyone can take part.", "他 什么 都 不 想 吃 。 | He doesn't want to eat anything."]
+  huxiang-jinliang:
+    official: [147]
+    title: "互相, 尽量, 亲自 — each other, as much as possible, in person"
+    pattern: "Subject + 互相 / 尽量 / 亲自 + Verb"
+    explanation: >-
+      互相 and 相互 "each other" come before the verb. 尽量 "as far as possible". 亲自 "in person,
+      oneself".
+    examples: ["我们 应该 互相 帮助 。 | We should help each other.", "我 会 尽量 早 一点儿 来 。 | I'll try to come a bit earlier.", "这 件 事 他 亲自 去 办 了 。 | He went and dealt with it himself."]
+  you-you:
+    official: [193]
+    title: "又……又…… — both … and …"
+    pattern: "Subject + 又 + A + 又 + B"
+    explanation: >-
+      又……又 joins two adjectives or verbs that are both true at the same time.
+    examples: ["这 家 饭馆 又 便宜 又 好吃 。 | This restaurant is cheap and tasty.", "他 又 坚强 又 乐观 。 | He's strong and optimistic."]
+  degree-complements:
+    official: [179]
+    title: "得很, 极了, 死了 — extremely"
+    pattern: "Adjective + 得很 / 极了 / 死了"
+    explanation: >-
+      These endings make an adjective or a feeling much stronger. 死了 "to death" is casual and usually
+      for unpleasant feelings.
+    examples: ["我 紧张 极了 。 | I was extremely nervous.", "累 死 了 ！ | I'm dead tired!", "今天 冷 得|de5 很 。 | It's very cold today."]
+  kanqilai:
+    official: [165, 166]
+    title: "看起来, 看上去 — it looks"
+    pattern: "Subject + 看起来 / 看上去 + description"
+    explanation: >-
+      Both say how something seems from what you can see.
+    examples: ["这 个 菜 看起来 很 好吃 。 | This dish looks tasty.", "他 看上去 很 累 。 | He looks tired."]
+  potential-complements:
+    official: [178]
+    title: "Verb + 得 / 不 + result — can, can't"
+    pattern: "Verb + 得 / 不 + result；Verb + 得了 / 不了"
+    explanation: >-
+      得 or 不 between a verb and its result says whether the result is possible: 看得见 "can see", 看不见
+      "can't see". 不了 (liǎo) means "can't manage": 吃不了 "can't eat it all".
+    examples: ["这么 多 菜 ， 我 吃 不 了|liao3 。 | I can't eat all these dishes.", "黑板 上 的 字 你 看 得|de5 见 吗 ？ | Can you see the characters on the blackboard?"]
+  verb-phrases-as-nouns:
+    official: [162, 173, 174, 175]
+    title: "Whole phrases as subject, object or description"
+    pattern: "[Verb phrase] + 很 + Adj；Verb + [Verb phrase]；[Verb phrase] + 的 + Noun"
+    explanation: >-
+      A verb phrase can be the subject (学汉语很有意思), the object (喜欢跟朋友吃饭) or describe a noun
+      with 的 (他写的书), with no extra word like English "-ing" or "that".
+    examples: ["学 汉语 很 有意思 。 | Learning Chinese is interesting.", "我 喜欢 跟 朋友 一起 吃饭 。 | I like eating with friends."]
+  verb-copying:
+    official: [189]
+    title: "Repeating the verb — 说汉语说得很好"
+    pattern: "Subject + Verb + Object + Verb + 得 / 了 + …"
+    explanation: >-
+      A verb can't have both an object and a complement after it, so the verb is said twice: once with
+      its object, once with the complement.
+    examples: ["他 说 汉语 说 得|de5 很 好 。 | He speaks Chinese very well.", "我 等 你 等 了 半天 。 | I've been waiting for you for ages."]
+  yifangmian:
+    official: [192]
+    title: "一方面……，另一方面…… — on the one hand …"
+    pattern: "一方面 + A，另一方面 + B"
+    explanation: >-
+      Gives two sides or two reasons. The second part often has 也 or 又.
+    examples: ["一方面 我 想 去 ， 另一方面 又 没有 时间 。 | On the one hand I want to go; on the other I have no time.", "一方面 要 学习 ， 另一方面 也 要 休息 。 | You need to study, but you also need to rest."]
+  yue-yue:
+    official: [172]
+    title: "越 A 越 B — the more … the more …"
+    pattern: "Subject + 越 + A + 越 + B"
+    explanation: >-
+      B grows as A grows. Compare 越来越 from HSK 2, which only says "more and more".
+    examples: ["雨 越 下 越 大 。 | The rain is getting heavier and heavier.", "他 越 说 越 高兴 。 | The more he talked, the happier he got."]
+  verb-measures:
+    official: [140, 180]
+    title: "How many times — 次, 遍, 顿, 眼, 口"
+    pattern: "Verb + 了 + number + 次 / 遍 / 眼 + (Object)"
+    explanation: >-
+      The number of times goes after the verb. 遍 is "from start to finish", 眼 a look, 口 a mouthful, 顿 a
+      meal or a scolding. A pronoun object comes before the count: 看了他一眼.
+    examples: ["他 看 了 我 一 眼 。 | He glanced at me.", "这 本 书 我 看 了 三 遍 。 | I've read this book three times."]
+  result-complements-2:
+    official: [176]
+    title: "Verb + 到 / 住 / 走 — results"
+    pattern: "Verb + 到 / 住 / 走 (+ Object)"
+    explanation: >-
+      到 says the goal was reached, 住 that something is held firmly, 走 that it went away.
+    examples: ["球 被 他 抓住 了 。 | He caught the ball.", "他 把 书 拿 走 了 。 | He took the book away."]
+  yihuir-yihuir:
+    official: [190, 191]
+    title: "一会儿……一会儿……；也……也……"
+    pattern: "一会儿 + A，一会儿 + B；也 + A，也 + B"
+    explanation: >-
+      一会儿……一会儿 "one moment …, the next …" describes quick changes. 也……也 lists two things that are
+      both true.
+    examples: ["天气 一会儿 冷 ， 一会儿 热 。 | The weather is cold one moment and hot the next.", "他 也 会 唱歌 ， 也 会 跳舞 。 | He can sing, and he can dance too."]
+  x-shi-x:
+    official: [198]
+    title: "A 是 A，就是 / 不过…… — it's A all right, but …"
+    pattern: "Adjective + 是 + Adjective，就是 / 不过 + problem"
+    explanation: >-
+      Admits that something is true, then adds a "but". 就是 here means "it's just that".
+    examples: ["这 件 衣服 好看 是 好看 ， 就是 太 贵 了 。 | This jacket looks nice all right, but it's too expensive.", "这 个 菜 好吃 是 好吃 ， 不过 有点儿 贵 。 | This dish is tasty all right, but a bit dear."]
+  bushi-jiushi:
+    official: [197]
+    title: "不是 A，就是 B — either A or B"
+    pattern: "不是 + A，就是 + B"
+    explanation: >-
+      One of the two is true; there is no third choice.
+    examples: ["他 不 是 在 家 ， 就是 在 公司 。 | He's either at home or at the office.", "周末 我 不 是 看 书 ， 就是 看 电影 。 | At weekends I either read or watch films."]
+  dou-le:
+    official: [209]
+    title: "都……了 — already (so late, so much)"
+    pattern: "都 + time / amount + 了"
+    explanation: >-
+      都……了 means "already" and shows that the speaker finds it late, a lot or surprising.
+    examples: ["都 十 二 点 了 ， 快 睡觉 吧 。 | It's already twelve — go to bed.", "你 都 十 八 岁 了 ， 应该 自己 做 。 | You're eighteen already; you should do it yourself."]
+  yi-ye-bu:
+    official: [171, 205]
+    title: "一……也不 / 一点儿也不 — not … at all"
+    pattern: "一 + Measure + Noun + 也 / 都 + 不 / 没 + Verb；一点儿也不 + Adjective"
+    explanation: >-
+      "Not even one" makes a strong negative. 一点儿也不 + adjective means "not at all".
+    examples: ["我 一点儿 也 不 累 。 | I'm not tired at all.", "他 一 句 话 也 没 说 。 | He didn't say a single word."]
+  chao-xiang:
+    official: [152, 154]
+    title: "朝 and 向 — towards"
+    pattern: "朝 / 向 + direction / person + Verb"
+    explanation: >-
+      Both mean "towards". 向 can also mark the person you learn from or ask: 向他学习 "learn from him".
+    examples: ["他 朝 我 笑 了 笑 。 | He smiled at me.", "我们 要 向 他 学习 。 | We should learn from him."]
+  serial-verbs-2:
+    official: [186]
+    title: "Two verbs in a row — how and why"
+    pattern: "Subject + Verb 1 (+ Object) + Verb 2 (+ Object)"
+    explanation: >-
+      The first action can be the way of doing the second (坐飞机去 "go by plane"), or the second can be the
+      purpose of the first (去超市买东西 "go to the supermarket to shop").
+    examples: ["我 坐 飞机 去 北京 。 | I'm flying to Beijing.", "他 去 超市 买 东西 了 。 | He went to the supermarket to buy things."]
+  bu-a-bu-b:
+    official: [164]
+    title: "不 A 不 B — neither … nor …"
+    pattern: "不 + A + 不 + B"
+    explanation: >-
+      With two opposites, it means "just right": 不大不小. It can also mean "neither one nor the other".
+    examples: ["这 件 衣服 不 大 不 小 ， 正 合适 。 | This jacket is neither too big nor too small; it's just right.", "水 不 冷 不 热 。 | The water is neither cold nor hot."]
+  le-jiu:
+    official: [203]
+    title: "Verb 1 + 了 + … 就 + Verb 2 — as soon as"
+    pattern: "Subject + Verb 1 + 了 (+ Object) + 就 + Verb 2"
+    explanation: >-
+      The second action happens right after the first is done.
+    examples: ["我 下 了 班 就 回家 。 | I go home as soon as I finish work.", "他 吃 了 饭 就 走 了 。 | He left right after eating."]
+  zai-again-2:
+    official: [146]
+    title: "先……再…… — first …, then …"
+    pattern: "先 + Verb 1，再 + Verb 2"
+    explanation: >-
+      再 can mean "and only then": the second action waits until the first is done. It also refers to the
+      future, unlike 又.
+    examples: ["先 预习 ， 再 上课 。 | Prepare first, then go to class.", "你 吃 了 饭 再 走 吧 。 | Eat before you go."]
+  dui-laishuo:
+    official: [170]
+    title: "对……来说 — for, as far as … is concerned"
+    pattern: "对 + person + 来说，……"
+    explanation: >-
+      Gives the point of view: what follows is true for that person.
+    examples: ["对 我 来 说 ， 写作 很 难 。 | For me, writing is hard.", "对 他 来 说 ， 这 不 是 问题 。 | For him, this isn't a problem."]
+  daodi-nandao:
+    official: [149, 206]
+    title: "到底 and 难道……吗 — on earth; surely not"
+    pattern: "到底 + question；难道 + statement + 吗？；不是……吗？"
+    explanation: >-
+      到底 in a question means "on earth, after all" and shows impatience. 难道……吗 and 不是……吗 are
+      rhetorical questions: they expect the listener to agree.
+    examples: ["你 到底 去 不 去 ？ | Are you going or not?", "难道 你 不 知道 吗 ？ | Surely you knew?", "这 不 是 你 的 书 吗 ？ | Isn't this your book?"]
+  youdeshi:
+    official: [167]
+    title: "有的是 — plenty of"
+    pattern: "Noun + 有的是；Place + 有的是 + Noun"
+    explanation: >-
+      有的是 means "there's plenty, no shortage".
+    examples: ["时间 有的是 ， 别 急 。 | There's plenty of time; don't rush.", "这样 的 书 图书馆 里 有的是 。 | The library has plenty of books like this."]
+  colloquial-3:
+    official: [161, 210, 211]
+    title: "哈哈；A 就 A 吧；A 什么"
+    pattern: "A + 就 + A (+ 一点儿) + 吧；Verb / Adj + 什么 (啊)"
+    explanation: >-
+      哈哈 is laughter. A就A吧 accepts something that isn't ideal: "so be it". A什么 is a mild objection:
+      急什么 "what's the rush?".
+    examples: ["哈哈 ， 太 好玩儿 了 ！ | Ha ha, that's so fun!", "贵 就 贵 一点儿 吧 。 | So it's a bit dear — never mind.", "急 什么 啊 ？ | What's the rush?"]
+  anzhao:
+    official: [159]
+    title: "按, 按照 — according to"
+    pattern: "按 / 按照 + rule / plan + Verb"
+    explanation: >-
+      按照 says what you follow: a plan, a rule or what someone said. 按 is shorter and is also used
+      before one-character words.
+    examples: ["请 按照 老师 说 的 做 。 | Please do as the teacher says.", "大家 按 名单 排队 。 | Everyone queue in the order of the list."]

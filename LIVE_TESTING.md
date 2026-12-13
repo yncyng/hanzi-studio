@@ -1,4 +1,4 @@
-# Live testing: Hanzi Studio v1 (M1–M16)
+# Live testing: Hanzi Studio v1 (M1–M16) and v2-M1
 
 A manual test pass as a real learner. Allow about 90 minutes. Work from top to bottom: later steps use the lesson and cards you make in earlier ones.
 
@@ -237,8 +237,30 @@ Use the test profile only: G1 marks all of HSK 1 as finished.
   - **Expected:** the app still opens, and lessons still work. Recordings need their pack from **Settings** → **Audio**.
 - [ ] **G13. Restore drill (needed for v1.0).** Do F5 again, but import yesterday's `hanzi-studio-YYYY-MM-DD.json.gz` from your **backup folder** instead of an export.
   - **Expected:** Today, Path and Stats match what they were when that backup was written.
-- [ ] **G14. HSK 3 words** (only on branch `v2-m1-hsk3-words`). In **Library**, choose "HSK 3".
-  - **Expected:** 961 words, such as 把, 比较 and 环境. Their pages have meanings, stroke drawings and sound. **Path** says the HSK 3 lessons are being written.
+- [ ] **G14. HSK 3 words.** In **Library**, choose "HSK 3".
+  - **Expected:** 961 words, such as 把, 比较 and 环境. Their pages have meanings, stroke drawings and sound.
+
+### H. New in v2-M1: HSK 3 lessons 🆕
+
+Branch `v2-m1-hsk3-lessons` (or `main` once its PR is merged). Use the test profile only: H1 marks HSK 1 and 2 as finished.
+
+- [ ] **H1. Skip to HSK 3.** With `hs.dev` on (G1), paste this in the **Console** and press `Enter`:
+
+  ```js
+  await __hanzi.store.append(...__hanzi.content.lessons.filter((l) => l.stage < 3).map((l) => ({ type: 'lesson.complete', payload: { lessonId: l.id } })));
+  ```
+- [ ] **H2. HSK 3 unlocks.** Open **Path** and scroll to HSK 3.
+  - **Expected:** "0 / 118 lessons". Lesson 156, "Let's start", is "Available", and the rest are "Locked".
+- [ ] **H3. An HSK 3 lesson.** Do lesson 156 from start to finish.
+  - **Expected:** it works like an HSK 2 lesson, with a grammar note on how long something lasts (等了他半个小时). Every word and sentence has a recording.
+- [ ] **H4. Grammar notes.** In **Library**, open 把, 被 and 除了, then go to their lessons (159, 160 and 162) from Path.
+  - **Expected:** each lesson has one grammar note with a pattern and two or three examples.
+- [ ] **H5. Taiwan terms.** Set **Region** to "Taiwan" and open 空调, 互联网 and 身份证 in **Library**.
+  - **Expected:** 冷氣, 網際網路 and 身分證 come first. 关系 shows the Taiwan reading guānxì. Set **Region** back to "Global".
+- [ ] **H6. HSK 3 audio pack.** In **Settings** → **Audio**, the pack is called "HSK 3 words and sentences". Download it.
+  - **Expected:** it finishes, and HSK 3 sentences play with no network.
+- [ ] **H7. Read 30 sentences.** In **Library**, open any 30 HSK 3 words and read their example sentences.
+  - **Expected:** the Chinese sounds natural and the English matches it. Note anything odd in section 4 with the lesson number.
 
 ## 3. Checks only a person can do ⏳
 

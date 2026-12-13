@@ -11,9 +11,9 @@
     "hsk2.sentences": 1508,
     "hsk2.words": 754,
     "hsk3.characters": 301,
-    "hsk3.grammar": 0,
-    "hsk3.lessons": 0,
-    "hsk3.sentences": 0,
+    "hsk3.grammar": 53,
+    "hsk3.lessons": 118,
+    "hsk3.sentences": 1991,
     "hsk3.words": 961
   },
   "generatedAt": "2026-12-12",
@@ -29,8 +29,8 @@
       "id": "hsk2-audio"
     },
     {
-      "bytes": 3785460,
-      "files": 961,
+      "bytes": 20599228,
+      "files": 2952,
       "id": "hsk3-audio"
     },
     {

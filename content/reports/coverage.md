@@ -12,9 +12,9 @@ Emitted words exceed source words where one source entry has two official HSK re
 (homographs such as 得 dé / de); see `readings.md`.
 
 - Characters: 899 (all with stroke data: True)
-- Traditional form differs: 1194 words
-- Taiwan readings: 56 words
-- Taiwan terms: 49 words
+- Traditional form differs: 1196 words
+- Taiwan readings: 79 words
+- Taiwan terms: 61 words
 - With etymology: 801 characters
 
 ## Taiwan readings
@@ -74,7 +74,30 @@ Emitted words exceed source words where one source entry has two official HSK re
 - 月亮 yue4 liang5 → yue4 liang4
 - 照顾 zhao4 gu5 → zhao4 gu4
 - 这时候 zhe4 shi2 hou5 → zhe4 shi2 hou4
+- 本事 ben3 shi5 → ben3 shi4
 - 成熟 cheng2 shu2 → cheng2 shou2
+- 打听 da3 ting5 → da3 ting1
+- 大夫 dai4 fu5 → dai4 fu1
+- 底下 di3 xia5 → di3 xia4
+- 工夫 gong1 fu5 → gong1 fu1
+- 功夫 gong1 fu5 → gong1 fu1
+- 姑娘 gu1 niang5 → gu1 niang2
+- 关系 guan1 xi5 → guan1 xi4
+- 后面 hou4 mian5 → hou4 mian4
+- 基本上 ji1 ben3 shang5 → ji1 ben3 shang4
+- 价钱 jia4 qian5 → jia4 qian2
+- 结实 jie1 shi5 → jie2 shi2
+- 困难 kun4 nan5 → kun4 nan2
+- 老太太 lao3 tai4 tai5 → lao3 tai4 tai4
+- 力量 li4 liang5 → li4 liang4
+- 麻烦 ma2 fan5 → ma2 fan2
+- 任务 ren4 wu5 → ren4 wu4
+- 生意 sheng1 yi5 → sheng1 yi4
+- 消息 xiao1 xi5 → xiao1 xi2
+- 行李 xing2 li5 → xing2 li3
+- 要是 yao4 shi5 → yao4 shi4
+- 值得 zhi2 de5 → zhi2 de2
+- 主意 zhu3 yi5 → zhu3 yi4
 
 ## Traditional forms that differ from the source list (OpenCC s2tw is used)
 
@@ -83,7 +106,7 @@ Emitted words exceed source words where one source entry has two official HSK re
 - 云 → 雲 (source: 云)
 - 准 → 準 (source: 准)
 - 占 → 佔 (source: 占)
-- 只 → 只 (source: 秖)
+- 只 → 隻 (source: 秖)
 - 台 → 臺 (source: 台)
 - 后 → 後 (source: 后)
 - 周 → 週 (source: 周)
@@ -100,9 +123,11 @@ Emitted words exceed source words where one source entry has two official HSK re
 - 照 → 照 (source: 炤)
 - 系 → 系 (source: 係)
 - 考 → 考 (source: 攷)
+- 背 → 揹 (source: 背)
 - 药 → 藥 (source: 葯)
 - 表 → 錶 (source: 表)
 - 裤子 → 褲子 (source: 袴子)
 - 证 → 證 (source: 証)
 - 那里 → 那裡 (source: 那裏)
+- 钟 → 鐘 (source: 鍾)
 - 面 → 麵 (source: 面)

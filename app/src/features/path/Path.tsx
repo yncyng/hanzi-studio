@@ -7,7 +7,7 @@ import { LessonNode, type LessonState } from '../../design/components/LessonNode
 const CHAPTERS = [
   { stage: 1, title: 'HSK 1', sub: '≈ 500 words · the foundations' },
   { stage: 2, title: 'HSK 2', sub: '≈ 750 words · everyday life' },
-  { stage: 3, title: 'HSK 3', sub: '≈ 950 words · arrives in v2' },
+  { stage: 3, title: 'HSK 3', sub: '≈ 960 words · the wider world' },
 ];
 
 export function Path() {
@@ -33,32 +33,28 @@ export function Path() {
                 {ch.title} <span className="text-base text-ink-700">· {ch.sub}</span>
               </h2>
               <span className="text-sm text-ink-700 tabular-nums">
-                {lessons.length ? `${done} / ${lessons.length} lessons` : 'Locked'}
+                {done} / {lessons.length} lessons
               </span>
             </div>
             <hr className="rule-gold mb-2 mt-3" />
-            {lessons.length === 0 ? (
-              <p className="py-4 text-ink-700">The words are in the Library already. Lessons are being written.</p>
-            ) : (
-              <div className="grid grid-cols-2 gap-x-10">
-                {lessons.map((l) => {
-                  const state = stateOf(l.id, l.wordIds);
-                  return (
-                    <LessonNode
-                      key={l.id}
-                      index={l.index}
-                      title={l.title}
-                      state={state}
-                      preview={l.wordIds
-                        .slice(0, 6)
-                        .map((w) => content.words.get(w)!.simp)
-                        .join(' ')}
-                      onOpen={() => nav(state === 'available' ? `/lesson/${l.id}` : `/library?lesson=${l.id}`)}
-                    />
-                  );
-                })}
-              </div>
-            )}
+            <div className="grid grid-cols-2 gap-x-10">
+              {lessons.map((l) => {
+                const state = stateOf(l.id, l.wordIds);
+                return (
+                  <LessonNode
+                    key={l.id}
+                    index={l.index}
+                    title={l.title}
+                    state={state}
+                    preview={l.wordIds
+                      .slice(0, 6)
+                      .map((w) => content.words.get(w)!.simp)
+                      .join(' ')}
+                    onOpen={() => nav(state === 'available' ? `/lesson/${l.id}` : `/library?lesson=${l.id}`)}
+                  />
+                );
+              })}
+            </div>
           </section>
         );
       })}

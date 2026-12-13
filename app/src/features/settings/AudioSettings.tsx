@@ -7,7 +7,7 @@ import { Section } from './Settings';
 const NAMES: Record<string, string> = {
   'hsk1-audio': 'HSK 1 words and sentences',
   'hsk2-audio': 'HSK 2 words and sentences',
-  'hsk3-audio': 'HSK 3 words',
+  'hsk3-audio': 'HSK 3 words and sentences',
   syllables: 'Syllables (tone drills)',
 };
 
