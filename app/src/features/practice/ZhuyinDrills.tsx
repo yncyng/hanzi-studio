@@ -176,6 +176,7 @@ export function ZhuyinType({ word, onResult }: { word: Word; onResult: (r: Zhuyi
       <HanziDisplay simp={word.simp} trad={word.trad} region={region} />
       <div className="text-ink-700">{word.meanings[0]}</div>
       <div
+        role="group"
         aria-label="Your answer"
         lang="zh-TW"
         className="min-h-14 min-w-[320px] whitespace-pre border-b border-gold-500 pb-2 text-center font-hanzi text-3xl text-ink-900"
@@ -187,7 +188,7 @@ export function ZhuyinType({ word, onResult }: { word: Word; onResult: (r: Zhuyi
           {zhuyin}
         </span>
       )}
-      <div className="flex flex-col items-center gap-1.5" aria-label="大千 keyboard">
+      <div className="flex flex-col items-center gap-1.5" role="group" aria-label="大千 keyboard">
         {ROWS.map((row, r) => (
           <div key={r} className="flex gap-1.5">
             {row.map(([code, g]) => (

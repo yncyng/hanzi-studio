@@ -25,7 +25,7 @@ export function Onboarding() {
   };
 
   return (
-    <div className="mx-auto min-w-[1280px] max-w-[880px] px-10 py-12">
+    <main className="mx-auto min-w-[1280px] max-w-[880px] px-10 py-12">
       <BrandMark />
       <h1 className="mt-10 font-hanzi text-3xl text-ink-900">Welcome to Hanzi Studio</h1>
       <p className="mt-2 text-ink-700">Five quick steps, then your first lesson.</p>
@@ -101,6 +101,6 @@ export function Onboarding() {
       <div className="mt-10">
         <Button onClick={finish}>Start studying</Button>
       </div>
-    </div>
+    </main>
   );
 }

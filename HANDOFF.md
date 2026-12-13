@@ -1,17 +1,23 @@
 # Hanzi Studio — Session handoff
 
-Written 2026-12-12 at the end of an overnight autonomous run. `SPEC.md` and `ROADMAP.md` remain the source of truth; `RESEARCH.md` records the implementation choices.
+Written 2026-12-13 at the end of the overnight run that finished v1. `SPEC.md` and `ROADMAP.md` remain the source of truth; `RESEARCH.md` records the implementation choices, and `OVERNIGHT_REPORT.md` lists everything this run did.
 
-**Where things stand:** M0–M13 are built and tested. M14 (HSK 2 content), M15 (optional zhuyin) and M16 (hardening/release) are left. The app is **studyable for HSK 1**: lessons, all four card types, writing, audio, sentences, tone drills, weak spots, Library, Stats and Taiwan mode.
+**Where things stand:** v1 is built: **M0–M16 are complete in code and pass every automated check.** HSK 1 and 2 can be studied end to end. `v1.0.0` is **not tagged**: ROADMAP M16 wants your restore drill first (`LIVE_TESTING.md` G13).
 
 ---
 
 ## 0. Branches and merging (read first)
 
-**Everything (M0–M13 and the review fixes) is merged to `main`** through [PR #1](https://github.com/yncyng/hanzi-studio/pull/1). Start new work on a branch from `main`; the old milestone branches are history.
+| Branch | Base | Contents | PR |
+|---|---|---|---|
+| `m14-hsk2-content` | `main` | HSK 2 content and audio | pushed, **PR not opened** |
+| `m15-zhuyin` | `m14-hsk2-content` | Zhuyin & 大千 module | pushed, **PR not opened** |
+| `m16-hardening` | `m15-zhuyin` | Hardening, release checks, these docs | pushed, **PR not opened** |
 
-- CI (`.github/workflows/ci.yml`) runs on `push` to `main` and on `pull_request`. It passed on PR #1, including the check that the pipeline output is identical on Linux.
-- Everything CI runs was run locally and passes (re-run after the third round of review fixes): typecheck, lint, 128 Vitest tests, build, 14 Playwright e2e tests, ruff, 31 pytest tests, and `pipeline all` reproducing the committed content byte for byte.
+- **Why no PRs:** `gh` isn't installed on this PC and GitHub isn't signed in in the app's browser. `OVERNIGHT_REPORT.md` §2 has one link per PR that opens GitHub's form already filled in.
+- **CI hasn't run on these branches yet**: it runs on pull requests and on `main`. Everything CI runs passed locally.
+- **Merge in order**: M14, then M15, then M16. After merging one, change the next PR's base to `main`.
+- Earlier work (M0–M13 and the review fixes) is on `main` through PRs [1](https://github.com/yncyng/hanzi-studio/pull/1), [2](https://github.com/yncyng/hanzi-studio/pull/2) and [3](https://github.com/yncyng/hanzi-studio/pull/3).
 
 ## 1. Completed work
 
@@ -98,11 +104,30 @@ Written 2026-12-12 at the end of an overnight autonomous run. `SPEC.md` and `ROA
 - Region presentation, pinyinTW acceptance, TW notes and the trad-reading card, with an e2e test that switching region leaves card state identical.
 - The **BreezyVoice trial is pending** (`content/reports/breezyvoice.md`).
 
+### M14 — HSK 2 content
+- `lessons/hsk2.yaml`: **92 lessons** with all 754 words. `grammar/hsk2.yaml`: **50 points**. `sentences/hsk2/*.yaml`: 1,508 sentences in the app, grammar examples included.
+- `authored/meanings.yaml` (new): learner glosses that **replace** the CC-CEDICT list where its first sense misleads (药 "leaf of the iris"). It covers HSK 1 words too.
+- `tw_variants.yaml`: 55 words now have a Taiwan reading, and 49 a Taiwan term. 面, 周 and 表 have traditional overrides (麵, 週, 錶).
+- The convert stage also checks that each word's own traditional form is in the sentence. That found 11 wrong conversions the round trip missed, 4 of them in HSK 1.
+- Cards for homographs (长, 得, 还 …) show a cue: the meaning on reading cards, the pinyin on meaning cards.
+- 1,508 new Kokoro clips; nothing is missing.
+
+### M15 — zhuyin & 大千
+- `domain/zhuyin/zhuyin.ts` (symbols, key map, mastery, planning) and `features/practice/ZhuyinDrills.tsx`. Route `/practice/zhuyin/:mode` (`symbol` | `spell` | `type`).
+- It unlocks when every HSK 1 lesson is complete. A symbol is mastered at 10 right out of its last 10 (the spec says "above 90%"). Scores live in `toneStats` under keys like `Zㄅ`.
+
+### M16 — hardening
+- Saving a review copies rows instead of the whole state: about 5 ms with the full deck (was 35). Handlers must **replace** values inside a row, never change them in place; `tests/replay.test.ts` freezes the state to enforce that.
+- A rebuild of 100k events takes 2.8 s (was 27 s): the weak-item rule scanned the whole deck on every failed review.
+- `tests/perf.test.ts` and `e2e/release.spec.ts` check the §19 budgets, axe on every route, offline use and the restore drill.
+- Tracing has a character card and audio. Taiwan mode has traditional tiles and puts the Taiwan term first.
+- Settings → Licences renders `LICENSES.md`. Settings → Data exports the review log as CSV for the FSRS optimiser (`domain/srs/revlog.ts`).
+
 ## 2. Verification status
 
 **Working (automated):**
-- Unit tests (128): domain rules for §7.2, §7.3, §7.4, §8.3, §11.3, §13, §14, search, retention, IDs, and replay determinism.
-- E2E (14, `app/e2e/`):
+- Unit tests (137): domain rules for §7.2, §7.3, §7.4, §8.3, §11.3, §13, §14, search, retention, IDs, and replay determinism.
+- E2E (24, `app/e2e/`):
   - shell and routes; the styleguide
   - export → fresh profile → import
   - onboarding → lesson 1 (all characters traced with synthetic strokes) → a review session with override
@@ -114,20 +139,25 @@ Written 2026-12-12 at the end of an overnight autonomous run. `SPEC.md` and `ROA
   - library search for 妈
   - a seeded 30-day history in Stats
   - an audio pack works offline
-  - the Taiwan toggle
+  - the Taiwan toggle, traditional tiles and the Taiwan term
+  - HSK 2 unlocking after HSK 1, and the homograph cue
+  - the zhuyin module: all three drills, completion, no review events
+  - tracing audio, the review-log export, the Licences page
+  - axe on 20 routes, offline use, the restore drill, the load and card-transition budgets
 
 **Not verified / rough edges:**
 - **Manual checks are still yours:** R5 (Edge remembers the backup folder after restarts), R6 (Intuos reports `pointerType: 'pen'`), and an Audio QA listening pass for Kokoro (R3). Kokoro is the voice for all sentences and every multi-reading word.
 - Synthetic e2e strokes use mouse events. A real pen was never tested.
 - Paused lessons and sessions keep their place only until the tab closes or reloads (in memory). A lesson paused during its sentence step restarts that step.
 - If a save fails, a red banner stays up until dismissed. Reopening the lesson or card repeats the lost answer; reloading instead loses a paused lesson's place.
-- The manual test pass is `LIVE_TESTING.md`; its bug log (section 4) should be read before M14 starts.
-- Taiwan mode gaps against SPEC §12.1: sentence tiles stay simplified, and a Taiwan term (打车 → 叫車) shows only as a note, not first.
+- The manual test pass is `LIVE_TESTING.md`; new steps are marked 🆕.
+- Nobody has listened to the 1,508 HSK 2 clips. Their lengths look normal, which is all a machine check can say.
+- The HSK 2 sentences, grammar notes and glosses were written and checked by Claude only. ROADMAP M14 asks you to skim the lesson plan and sample 30 sentences.
+- The TW voice is still undecided (`content/reports/breezyvoice.md`), so Taiwan mode uses the CN voice.
 - The onboarding audio step is text only; packs are downloaded in Settings → Audio.
 - The font CSS path is pinned to `/content/v1/` in `index.html` (a `shortcut:` comment marks it); move it to the loader when the content version bumps.
 - Today's "Weak spots" and "Sentences" done-thresholds (10 and 8 attempts) are my choice; the spec gives none.
 - New card types (listening, writing) appear in the queue after due reviews, not by retrievability, because new cards have none.
-- `PracticeKind` gained `word-reading` and `word-listen` for weak-word drills. SPEC §6.3 does not list them yet: **update SPEC §6.3 in the M14 PR.**
 - Prettier is not run in CI (lint, typecheck, tests and build are).
 
 **Code review (2026-12-12):** findings 1–13 and 15 are fixed.
@@ -138,7 +168,6 @@ Written 2026-12-12 at the end of an overnight autonomous run. `SPEC.md` and `ROA
   - "I knew that" also undoes the weak-word mark and the tone mistakes.
   - "New words per day" pauses new lessons on Today. Words marked as known don't count, and Path still lets the learner run ahead.
   - The audio stage stops on any download error except 404, before it replaces the clips.
-- **Still open, for M16 (finding 14):** `EventStore` copies the whole state on every save (≈ 35 ms with 4,092 cards; the §19 budget is 50 ms per card change), and a rebuild of 100k events would take ≈ 18 s against a 5 s budget.
 
 ## 3. Architecture and state snapshot
 
@@ -165,8 +194,8 @@ Written 2026-12-12 at the end of an overnight autonomous run. `SPEC.md` and `ROA
 
 **Content (`app/public/content/v1/`):**
 - `manifest.json` (counts, sources, packs)
-- `hsk1.json` and `hsk2.json` (`{words, characters, lessons, sentences, grammar}`; HSK 2 has words and characters but no lessons yet)
-- `syllables.json`, `strokes/{codepoint-hex}.json`
+- `hsk1.json` and `hsk2.json` (`{words, characters, lessons, sentences, grammar}`; a sentence has `tokensTrad` when a tile differs in traditional)
+- `syllables.json`, `strokes/{codepoint-hex}.json` (with `ARPHICPL.TXT`)
 - `fonts/` (`fonts.css`, 4 × woff2, `OFL.txt`)
 - `audio/{cn,syllables,packs}/`
 
@@ -180,35 +209,28 @@ Written 2026-12-12 at the end of an overnight autonomous run. `SPEC.md` and `ROA
 - Fonts: Noto Serif SC/TC (hanzi; serif-sc also carries Latin), Noto Sans SC, Noto Sans.
 
 **Routes:**
-- In the sidebar layout: `/`, `/path`, `/practice`, `/library`, `/library/:id`, `/stats`, `/settings`, and dev-only `/dev/styleguide` and `/dev/audio`.
-- Full-screen: `/welcome`, `/lesson/:id`, `/session/:block` (`reviews` | `writing`), `/practice/sentences`, `/practice/weak`, `/practice/tones/:mode`, `/practice/write/:charId`.
+- In the sidebar layout: `/`, `/path`, `/practice`, `/library`, `/library/:id`, `/stats`, `/settings`, `/licences`, and dev-only `/dev/styleguide` and `/dev/audio`.
+- Full-screen: `/welcome`, `/lesson/:id`, `/session/:block` (`reviews` | `writing`), `/practice/sentences`, `/practice/weak`, `/practice/tones/:mode`, `/practice/zhuyin/:mode`, `/practice/write/:charId`.
 
 **Pipeline commands** (on this PC, use the uv path from `CLAUDE.md`):
 - `uv run pipeline all`: deterministic; does not touch audio.
-- `uv sync --extra tts && uv run pipeline tts && uv run pipeline audio && uv run pipeline emit`: regenerates audio (Kokoro takes ~75 min on CPU; ffmpeg via `winget install Gyan.FFmpeg`). The audio stage refuses to run without the TTS index.
+- `uv sync --extra tts && uv run pipeline tts && uv run pipeline audio && uv run pipeline emit`: regenerates audio (only new text is generated, at about 45 clips a minute on an idle CPU; ffmpeg via `winget install Gyan.FFmpeg`). The audio stage refuses to run without the TTS index.
+
+**`shortcut:` markers left in the code:**
+- `app/index.html`: the font CSS path is pinned to content v1. Move it to the content loader when the content version bumps.
+- `domain/progress/activity.ts`: an interval that starts idle and gets input counts from its start (at most one extra 5 s tick).
 
 ## 4. Exact pickup point
 
-**Next: ROADMAP M14 — HSK 2 content** (deadline: before you reach HSK 1 lesson ~55). Files to create:
-- `content/authored/lessons/hsk2.yaml`: ≈ 94 lessons covering all 754 HSK 2 words. Use `simp|pinyin` for homographs (得, 长, 倒, 头). Lesson indices continue globally after HSK 1.
-- `content/authored/grammar/hsk2.yaml`: patterns from the 82 official level-2 rows (`content/cache/src/hsk30-grammar`, Level 2).
-- `content/authored/sentences/hsk2/*.yaml`: ≥ 5 per lesson. The validator enforces known-words-only and coverage. Sentences may use HSK 1 words.
-- HSK 2 entries in `tw_variants.yaml`.
-- Then run `pipeline all`, `tts`, `audio` and `emit`.
-- Path should unlock HSK 2 once HSK 1 is complete. It already shows lessons by stage in global order. Check the 'available' logic across the stage boundary.
-- Also: add `word-reading`/`word-listen` to SPEC §6.3, and open a PR into `main`.
+**Yours, before tagging v1.0.0:**
+1. Open and merge the three PRs in order (§0).
+2. Do the restore drill (`LIVE_TESTING.md` G13) and the checks only a person can do (section 3).
+3. Confirm the app code licence (MIT).
+4. Then: `git tag v1.0.0` and `git push origin v1.0.0`.
 
-After that: M16 (restore drill, performance budgets, axe checks, the Settings → Licences page rendering `LICENSES.md`, an offline-install test, the README, an FSRS export for the v2 optimiser), and optionally M15 (zhuyin).
+**Next build work: ROADMAP v2-M1, HSK 3 content.** It works like M14, on a branch from `m16-hardening` (or `main` once it is merged).
 
-### Ready-to-paste prompt for the next session
-```
-Read HANDOFF.md, SPEC.md and ROADMAP.md in D:\Hanzi Studio\hanzi-studio. Work on branch
-m14-hsk2-content, created from an up-to-date main. Execute ROADMAP M14: author
-content/authored/lessons/hsk2.yaml (~94 lessons, all 754 HSK 2 words, component-first rule),
-grammar/hsk2.yaml (from the 82 official level-2 rows), sentences/hsk2/*.yaml (>= 5 per lesson,
-every new word in >= 2 sentences within 4 lessons, only known words), and HSK 2 tw_variants. Make
-`uv run pipeline all` pass, then generate audio (tts → audio → emit), check Path unlocks HSK 2 after
-HSK 1, add an e2e for that, update SPEC §6.3 with the word-reading/word-listen practice kinds,
-run all checks (typecheck, lint, vitest, playwright, ruff, pytest, pipeline determinism), commit,
-push and open a PR. Keep HANDOFF.md current.
-```
+### v2 notes for later milestones
+- **v2-M2 (personal weights)** needs about 1,000 real reviews. The CSV export is ready.
+- **v2-M3 (dark theme):** the spec names the look but not the colour values. Agree on them first.
+- **v2-M4 onwards** needs a Supabase project, which only you can approve creating.

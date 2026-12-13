@@ -5,22 +5,31 @@ import { useKeys } from '../../app/useKeys';
 import { wordAudio } from '../../audio/sources';
 import { AudioButton } from '../../design/components/AudioButton';
 import { Button } from '../../design/components/Button';
+import { HanziDisplay } from '../../design/components/HanziDisplay';
 import { Pinyin } from '../../design/components/Pinyin';
-import type { Character } from '../../domain/content/types';
+import type { Character, Word } from '../../domain/content/types';
 import { writingRating } from '../../domain/srs/ratings';
 import { useApp } from '../../app/AppData';
 import { playWord, type Answer } from '../exercises/CardExercises';
+import { CharFacts } from './CharFacts';
 import { WritingPad, type WritingPadHandle, type WriteResult } from './WritingPad';
 
-/** The most common word that teaches a character: gives the prompt its pinyin and meaning. */
+/**
+ * A character's prompt: its own word if it is one (`word`), else the first word that teaches it (`first`). Earliest
+ * lesson, not most common: the most common one may not have been taught yet.
+ */
 export function useCharPrompt(char: Character) {
   const { content } = useApp();
-  const words = [...content.words.values()].filter((w) => w.charIds.includes(char.id));
+  const lessonOf = (w: Word) => content.lessonById.get(w.lessonId ?? '')?.index ?? Infinity;
+  const words = [...content.words.values()]
+    .filter((w) => w.charIds.includes(char.id))
+    .sort((a, b) => lessonOf(a) - lessonOf(b) || 0);
   const single = words.find((w) => w.simp === char.char);
-  const word = single ?? words.sort((a, b) => (a.freqRank ?? 1e9) - (b.freqRank ?? 1e9))[0];
+  const word = single ?? words[0];
   const idx = word ? [...word.simp].indexOf(char.char) : -1;
   return {
     word,
+    first: words[0],
     syllable: word && idx >= 0 ? word.pinyin.split(' ')[idx]! : '',
     meaning: single?.meanings[0] ?? char.definition ?? word?.meanings[0] ?? '',
   };
@@ -82,7 +91,43 @@ export function WriteCardExercise({
   );
 }
 
-/** EX-TRACE: trace with the outline; returns the result (a practice attempt, never an FSRS review). */
+/** Beside the tracing pad: what the character means and sounds like, in a word the learner knows. */
+function CharCard({ char, word, onPlay }: { char: Character; word: Word; onPlay: () => void }) {
+  const { region, toneColors } = usePrefs();
+  const pinyin = region === 'taiwan' && word.pinyinTW ? word.pinyinTW : word.pinyin;
+  return (
+    <aside className="flex w-[320px] flex-col gap-4 rounded-md border border-gold-500 bg-paper-100 p-5">
+      <div>
+        <Pinyin
+          numbered={pinyin.split(' ')[[...word.simp].indexOf(char.char)] ?? pinyin}
+          toneColors={toneColors}
+          className="text-2xl"
+        />
+        <div className="text-lg text-ink-900">{char.definition ?? word.meanings[0]}</div>
+      </div>
+      {word.simp !== char.char && (
+        <div className="border-t border-paper-200 pt-3">
+          <HanziDisplay simp={word.simp} trad={word.trad} region={region} size="inline" />
+          <Pinyin numbered={pinyin} toneColors={toneColors} className="ml-3 text-base" />
+          <div className="text-ink-700">{word.meanings[0]}</div>
+        </div>
+      )}
+      <div>
+        <Button variant="secondary" keyHint="R" onClick={onPlay}>
+          Hear it again
+        </Button>
+      </div>
+      <div className="border-t border-paper-200 pt-3">
+        <CharFacts char={char} />
+      </div>
+    </aside>
+  );
+}
+
+/**
+ * EX-TRACE: trace with the outline; returns the result (a practice attempt, never an FSRS review). The word that
+ * first teaches the character plays when the character opens, and again on R.
+ */
 export function TraceExercise({
   char,
   onDone,
@@ -92,21 +137,29 @@ export function TraceExercise({
   onDone: (r: WriteResult) => void;
   size?: number;
 }) {
-  const { leniency } = usePrefs();
+  const { leniency, region } = usePrefs();
+  const word = useCharPrompt(char).first;
+  const hear = () => word && playWord(word, region);
+  useEffect(() => {
+    if (word) playWord(word, region);
+  }, [word, region]);
   const pad = useRef<WritingPadHandle>(null);
   const [mode, setMode] = useState<'animate' | 'trace'>('animate');
-  useKeys({ u: () => pad.current?.undo(), h: () => pad.current?.hint() });
+  useKeys({ u: () => pad.current?.undo(), h: () => pad.current?.hint(), r: hear });
   return (
     <div className="flex flex-col items-center gap-4">
-      <WritingPad
-        key={mode}
-        ref={pad}
-        char={char.char}
-        mode={mode}
-        size={size}
-        leniency={leniency}
-        onComplete={onDone}
-      />
+      <div className="flex items-start gap-10">
+        <WritingPad
+          key={mode}
+          ref={pad}
+          char={char.char}
+          mode={mode}
+          size={size}
+          leniency={leniency}
+          onComplete={onDone}
+        />
+        {word && <CharCard char={char} word={word} onPlay={hear} />}
+      </div>
       <div className="flex gap-3">
         {mode === 'animate' ? (
           // Keyed, or React turns it into "Undo stroke" with the focus still on it, and Space undoes instead of continuing.

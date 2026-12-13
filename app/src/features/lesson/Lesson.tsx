@@ -22,6 +22,7 @@ import { srs } from '../../data/ctx';
 import { MeaningExercise, playWord, ReadingExercise, type Answer } from '../exercises/CardExercises';
 import { SentenceStep } from '../sentences/SentenceExercises';
 import { SessionFrame } from '../session/Session';
+import { CharFacts } from '../writing/CharFacts';
 import { TraceExercise } from '../writing/WriteExercises';
 import { WritingPad } from '../writing/WritingPad';
 
@@ -34,40 +35,13 @@ type Step =
   | { kind: 'sentences' }
   | { kind: 'done' };
 
-/** Components and etymology hint for a character (§9.1). */
 function CharNote({ char }: { char: Character }) {
-  const { content } = useApp();
-  const e = char.etymology;
-  const parts = [...char.decomposition].filter((c) => content.charByHanzi.has(c) && c !== char.char);
   return (
     <div className="flex items-start gap-4 rounded-md border border-gold-500 bg-paper-100 p-3">
       <WritingPad char={char.char} mode="animate" size={140} />
-      <div className="text-sm text-ink-900">
-        <div className="font-hanzi text-2xl">{char.char}</div>
-        <div className="text-ink-700">
-          {char.strokeCount} strokes · radical {char.radical}
-        </div>
-        {parts.length > 0 && (
-          <div>
-            Parts: <span className="font-hanzi">{parts.join(' + ')}</span>
-          </div>
-        )}
-        {e?.hint && (
-          <div className="mt-1 max-w-[260px] text-ink-700">
-            {e.type}: {e.hint}
-          </div>
-        )}
-        {e?.semantic && (
-          <div className="text-ink-700">
-            meaning part <span className="font-hanzi">{e.semantic}</span>
-            {e.phonetic && (
-              <>
-                {' '}
-                · sound part <span className="font-hanzi">{e.phonetic}</span>
-              </>
-            )}
-          </div>
-        )}
+      <div>
+        <div className="font-hanzi text-2xl text-ink-900">{char.char}</div>
+        <CharFacts char={char} />
       </div>
     </div>
   );
@@ -76,6 +50,7 @@ function CharNote({ char }: { char: Character }) {
 function IntroCard({ word, lesson, onNext }: { word: Word; lesson: LessonT; onNext: () => void }) {
   const { content } = useApp();
   const { region, pron, toneColors } = usePrefs();
+  const tw = region === 'taiwan' ? word.twVariant : undefined; // the Taiwan term leads in Taiwan mode (§12.1)
   useEffect(() => playWord(word, region), [word, region]);
   useKeys({ ' ': onNext, r: () => playWord(word, region) });
   // A Set, because words like 谢谢 repeat a character.
@@ -88,14 +63,20 @@ function IntroCard({ word, lesson, onNext }: { word: Word; lesson: LessonT; onNe
   return (
     <div className="grid grid-cols-[1fr_1fr] gap-12">
       <div className="flex flex-col items-center gap-5">
-        <HanziDisplay simp={word.simp} trad={word.trad} region={region} size="hero" />
+        <HanziDisplay simp={(tw ?? word).simp} trad={(tw ?? word).trad} region={region} size="hero" />
+        {tw && <Pinyin numbered={tw.pinyin} toneColors={toneColors} className="text-3xl" />}
+        {tw && (
+          <div className="text-ink-700">
+            Mainland: <span className="font-hanzi text-lg">{word.simp}</span>
+          </div>
+        )}
         <div className="flex items-center gap-4">
           <Pinyin
             numbered={region === 'taiwan' && word.pinyinTW ? word.pinyinTW : word.pinyin}
-            zhuyin={word.zhuyin}
+            zhuyin={region === 'taiwan' && word.zhuyinTW ? word.zhuyinTW : word.zhuyin}
             display={pron}
             toneColors={toneColors}
-            className="text-3xl"
+            className={tw ? 'text-xl' : 'text-3xl'}
           />
           <AudioButton src={wordAudio(word, region)} text={word.simp} keyHint="R" />
         </div>
@@ -110,7 +91,7 @@ function IntroCard({ word, lesson, onNext }: { word: Word; lesson: LessonT; onNe
           </div>
         )}
         {word.sandhiNote && <div className="text-sm text-ink-700">{word.sandhiNote}</div>}
-        {word.twVariant && (
+        {word.twVariant && !tw && (
           <div className="text-sm text-ink-700">
             TW: <span className="font-hanzi-tc">{word.twVariant.trad}</span> ({word.twVariant.pinyin})
           </div>

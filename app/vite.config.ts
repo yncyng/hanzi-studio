@@ -38,7 +38,7 @@ export default defineConfig({
       },
     }),
   ],
-  server: { port: PORT, strictPort: true },
+  server: { port: PORT, strictPort: true, fs: { allow: ['..'] } }, // the Licences page reads ../LICENSES.md
   preview: { port: PORT, strictPort: true },
   test: {
     environment: 'node',

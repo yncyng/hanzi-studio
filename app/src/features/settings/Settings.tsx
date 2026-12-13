@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { Link } from 'react-router';
 import { PageHeader } from '../../app/Layout';
 import { useApp, useProjection } from '../../app/AppData';
 import { Banner } from '../../design/components/Banner';
@@ -11,6 +12,7 @@ import {
   importBackup,
   runDailyBackup,
 } from '../../data/backup';
+import { fsrsRevlog } from '../../domain/srs/revlog';
 import { studyDay } from '../../domain/studyDay';
 import { StudySettings } from './StudySettings';
 import { AudioSettings } from './AudioSettings';
@@ -40,7 +42,7 @@ const today = () => {
 };
 
 function DataSection() {
-  const { store, persisted, backup } = useApp();
+  const { content, store, persisted, backup } = useApp();
   useProjection();
   const [msg, setMsg] = useState<string | null>(null);
   const [folder, setFolder] = useState<string | null>(null);
@@ -127,6 +129,21 @@ function DataSection() {
           Import…
         </Button>
       </Row>
+      <Row label="Review log for the FSRS optimiser (CSV)">
+        <Button
+          variant="secondary"
+          onClick={act(async () => {
+            const csv = fsrsRevlog(
+              await store.db.events.orderBy('ts').toArray(),
+              (id) => content.words.get(id)?.charIds,
+            );
+            downloadBlob(new Blob([csv], { type: 'text/csv' }), `hanzi-studio-revlog-${today()}.csv`);
+            return 'Review log downloaded.';
+          })}
+        >
+          Export review log
+        </Button>
+      </Row>
       <Row label="Flagged sentences and words (for the next authoring pass)">
         <Button
           variant="secondary"
@@ -172,6 +189,11 @@ export function Settings() {
             <li key={s}>{s}</li>
           ))}
         </ol>
+      </Section>
+      <Section title="Licences">
+        <Link to="/licences" className="text-lacquer-700 underline">
+          Sources, licences and attributions
+        </Link>
       </Section>
     </div>
   );

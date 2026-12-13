@@ -6,6 +6,8 @@ import type { AppEvent, Facet, ProjectionState } from '../events/types';
 import type { Srs } from './scheduler';
 import { cardId, lessonCards, stabilityUnlocks, type UnlockSettings } from './unlock';
 
+const FACETS: Facet[] = ['meaning', 'reading', 'listening', 'writing', 'tradReading'];
+
 function settingsOf(s: ProjectionState): UnlockSettings {
   return {
     tradReading: s.settings.tradReading?.value === true,
@@ -43,10 +45,9 @@ function toneObservations(tones: [number, number][] = []): [key: string, ok: boo
 function updateWeak(s: ProjectionState, itemId: string, rating: number, ts: number, t: Touched) {
   const existing = s.weakItems[itemId];
   if (rating <= 2) {
-    const reasons = weakTriggers(
-      Object.values(s.cards).filter((c) => c.itemId === itemId),
-      ts,
-    );
+    // By id, not a scan of the deck: a rebuild does this for every failed review.
+    const cards = FACETS.map((f) => s.cards[cardId(f, itemId)]).filter((c) => !!c);
+    const reasons = weakTriggers(cards, ts);
     if (reasons.length) {
       const w = (s.weakItems[itemId] ??= { itemId, reasons: [], since: ts });
       w.reasons = [...new Set([...w.reasons, ...reasons])];
